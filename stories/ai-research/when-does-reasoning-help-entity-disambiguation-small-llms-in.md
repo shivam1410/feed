@@ -5,10 +5,10 @@ source: "HF Trending Papers"
 url: "https://huggingface.co/papers/2611.30334"
 authors: ["Samy Haffoudhi", "Fabian M Suchanek", "Nils Holzenberger"]
 date: "2026-11-22T19:00:00.000Z"
-score: 35
+score: 30
 guid: "2611.30334"
 image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30334.png"
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-29T21:07:39+05:30"
 ---
 
 Reasoning-based candidate selection in small language models for entity disambiguation yields negligible in-domain gains but becomes decisive under true zero-shot domain shift, with reranker uncertainty and shift explaining when the paradigms disagree.

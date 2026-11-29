@@ -8,7 +8,7 @@ date: "2026-11-23T19:00:00.000Z"
 score: 40
 guid: "2611.33457"
 image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.33457.png"
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-29T21:07:39+05:30"
 ---
 
 Play2Evolve uses AI agents to iteratively playtest, diagnose, and improve generated games through initialization, refinement, and evolution stages, enhancing functionality, visuals, and gameplay quality.

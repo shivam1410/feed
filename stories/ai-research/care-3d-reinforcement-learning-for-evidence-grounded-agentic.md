@@ -8,7 +8,7 @@ date: "2026-11-22T19:00:00.000Z"
 score: 45
 guid: "2611.29969"
 image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.29969.png"
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-29T21:07:39+05:30"
 ---
 
 CARE-3D is a reinforcement post-training framework that combines supervised fine-tuning, Group Relative Policy Optimization, counterfactual evidence attribution, and group coverage sampling to improve adaptive grounded 3D reasoning and tool use.

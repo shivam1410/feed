@@ -8,7 +8,7 @@ date: "2026-11-24T19:00:00.000Z"
 score: 30
 guid: "2611.34079"
 image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34079.png"
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-29T21:07:39+05:30"
 ---
 
 WorldBridge generates coherent and controllable 3D worlds from scattered, low-overlap images by encoding references into a global scene context and using attention and latent-reference consistency optimization.

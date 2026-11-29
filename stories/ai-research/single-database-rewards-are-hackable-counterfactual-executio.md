@@ -8,7 +8,7 @@ date: "2026-11-24T19:00:00.000Z"
 score: 40
 guid: "2611.34363"
 image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34363.png"
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-29T21:07:39+05:30"
 ---
 
 A counterfactual-database reward for reinforcement learning text-to-SQL agents reduces full payment to buggy queries and reward hacks, though training with its mean form did not improve in-domain accuracy in a controlled GRPO comparison.

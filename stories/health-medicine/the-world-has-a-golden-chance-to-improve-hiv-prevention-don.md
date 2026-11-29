@@ -8,7 +8,7 @@ date: "2026-11-25"
 score: 40
 guid: "10.1038/d41586-026-03809-2"
 image: ""
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-29T21:07:39+05:30"
 ---
 
 Generic versions of an effective HIV drug have been approved, and an HIV vaccine is on the horizon. Now is no time for funders to take their foot off the pedal.

@@ -5,10 +5,10 @@ source: "Schneier on Security"
 url: "https://www.schneier.com/blog/archives/2026/11/formal-verification-of-the-signal-protocol-using-ai.html"
 authors: ["Bruce Schneier"]
 date: "2026-11-17T12:06:37Z"
-score: 75
+score: 70
 guid: "https://www.schneier.com/?p=72949"
 image: ""
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-29T21:07:39+05:30"
 ---
 
-Google DeepMind used agentic AI to mathematically prove several key guarantees of the Signal protocol. This is called formal verification. The proof-of-concept took just four weeks. The cryptography protects messages on platforms like Signal, Google Messages and WhatsApp, so this is a second independent check on it. The work also showcases a new AI framework called AlphaProof Code.
+Google DeepMind used agentic AI to mathematically prove key security guarantees of the Signal protocol. This is called formal verification. The proof-of-concept took just four weeks. The same protocol guards messages on Google Messages and WhatsApp, so the result independently backs up that cryptography. The work also showcases a new AI framework called AlphaProof Code. The write-up calls it a landmark for both cryptography and AI.

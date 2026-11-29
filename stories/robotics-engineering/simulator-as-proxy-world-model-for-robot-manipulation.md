@@ -8,7 +8,7 @@ date: "2026-11-23T19:00:00.000Z"
 score: 35
 guid: "2611.32786"
 image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.32786.png"
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-29T21:07:39+05:30"
 ---
 
 SimPWM uses a parameter-free simulator as a proxy to generate robot videos and simulated states, revealing that video models follow arm motion more reliably than object dynamics and often ignore simulated object state.

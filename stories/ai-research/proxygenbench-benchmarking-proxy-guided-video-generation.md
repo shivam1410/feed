@@ -8,7 +8,7 @@ date: "2026-11-24T19:00:00.000Z"
 score: 30
 guid: "2611.34457"
 image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34457.png"
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-29T21:07:39+05:30"
 ---
 
 A benchmark assesses how well video generators follow animated 3D blockouts while preserving structure, filling missing content, correcting proxy artifacts, and binding multimodal conditions to the correct entities and events.

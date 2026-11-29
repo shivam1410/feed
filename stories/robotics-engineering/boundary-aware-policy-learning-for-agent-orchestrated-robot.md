@@ -8,7 +8,7 @@ date: "2026-11-23T19:00:00.000Z"
 score: 60
 guid: "2611.32238"
 image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.32238.png"
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-29T21:07:39+05:30"
 ---
 
-Researchers built a method that reshapes the handoff between multimodal AI agents and robot control policies. It explicitly shapes and expands that boundary. The result is higher success and lower cost for robot manipulation. The text gives no exact figures. It matters because smoother coordination makes agent-led robots more reliable.
+A new method helps AI agents and robot controllers coordinate better. It shapes and expands the handoff boundary between a multimodal agent and robot control policies. The abstract reports higher success and lower cost, but gives no numbers. Why it matters: smoother handoffs could make robot tasks more reliable and cheaper.

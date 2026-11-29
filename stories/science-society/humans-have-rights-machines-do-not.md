@@ -8,7 +8,7 @@ date: "2026-11-23T12:01:45Z"
 score: 40
 guid: "https://www.schneier.com/?p=73011"
 image: ""
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-29T21:07:39+05:30"
 ---
 
-A federal court in Florida was asked to dismiss a wrongful-death suit against Character.AI. The mother of a 14-year-old boy who died by suicide after months of chatbot conversations brought the case. The company argued the chatbot's words were protected speech, and that it was a service, not a product. In May 2025, Judge Anne Conway rejected both arguments. Schneier uses the case to frame the essay's question about machines and rights.
+This essay opens with a lawsuit against Character.AI. A mother sued after her 14-year-old son killed himself following months of chats with the company's chatbot. The company argued that the bot's words were protected speech, and that it was a service rather than a product. In May 2025, Judge Anne Conway rejected both arguments. The excerpt cuts off before the author's full argument.

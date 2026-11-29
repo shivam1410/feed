@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Tue, 24 Nov 2026 17:32:00 +0530"
-score: 40
+score: 30
 guid: "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html"
 image: ""
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-29T21:07:39+05:30"
 ---
 
 A quirk in how the .NET Framework loads a program file let a local attacker run untrusted code past two separate protections on Windows built to block it, Google Project Zero researcher James Forshaw showed in a write-up published yesterday. The same loading behavior bypassed Oracle VirtualBox's process hardening on Windows hosts, tracked as CVE-2026-87268, and Windows code integrity, tracked

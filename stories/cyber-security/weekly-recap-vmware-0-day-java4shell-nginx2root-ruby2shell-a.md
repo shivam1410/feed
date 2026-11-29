@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Mon, 23 Nov 2026 20:40:48 +0530"
-score: 20
+score: 30
 guid: "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html"
 image: ""
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-29T21:07:39+05:30"
 ---
 
 A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That's partly why they work. Attackers don't always need to break down a door. Sometimes they just use one that's already open. This week's stories show how quickly a small opening can turn into a much bigger mess. One breach helps attackers reach another target. Tools people rely

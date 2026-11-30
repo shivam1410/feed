@@ -8,7 +8,7 @@ date: "2026-11-25"
 score: 95
 guid: "10.1038/d41586-026-03835-0"
 image: ""
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-11-30T19:04:20+05:30"
 ---
 
-Mathematicians are reacting with awe, anxiety and opportunity. The field's biggest unsolved problem has now been solved, following AI breakthroughs. Many feel both excited and uneasy about what comes next. The article sums up the mood as mixed, with no further detail.
+Mathematicians are both thrilled and uneasy. Following AI breakthroughs, the community reports the solution of the field's biggest unsolved problem. Reactions mix awe, anxiety and opportunity. The article is short, so it mostly captures the mood. It matters because it shows AI reshaping even the most abstract science.

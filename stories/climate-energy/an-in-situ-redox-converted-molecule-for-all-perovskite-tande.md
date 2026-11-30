@@ -8,7 +8,7 @@ date: "2026-11-25"
 score: 50
 guid: "10.1038/s41586-026-11465-9"
 image: ""
-generated: "2026-11-29T21:07:39+05:30"
+generated: "2026-11-30T19:04:20+05:30"
 ---
 
 An in situ redox-converted molecule for all-perovskite tandem solar cells

@@ -8,7 +8,7 @@ date: "2026-11-27T22:02:20Z"
 score: 15
 guid: "https://www.schneier.com/?p=72975"
 image: ""
-generated: "2026-11-29T21:07:39+05:30"
+generated: "2026-11-30T19:04:20+05:30"
 ---
 
 The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.

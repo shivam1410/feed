@@ -5,10 +5,10 @@ source: "Nature"
 url: "https://www.nature.com/articles/d41586-026-03468-3"
 authors: ["Bec Crew", "Elliot Yates"]
 date: "2026-11-25"
-score: 20
+score: 30
 guid: "10.1038/d41586-026-03468-3"
 image: ""
-generated: "2026-11-29T21:07:39+05:30"
+generated: "2026-11-30T19:04:20+05:30"
 ---
 
 A decade of data on the top-performing science cities in the Nature Index.

@@ -1,4 +1,755 @@
 {
-  "generatedAt": "2026-11-29T21:07:39+05:30",
-  "items": []
+  "generatedAt": "2026-11-30T19:04:20+05:30",
+  "items": [
+    {
+      "guid": "oai:arXiv.org:2611.34954v1",
+      "title": "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference",
+      "link": "https://arxiv.org/abs/2611.34954",
+      "authors": [
+        "Qi Luo, Kunlin Li, Ziwen Wang, Dongsheng Wang, Yun Chen"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Agentic large language models equipped with many tools spend most of their KV cache on tool schemas, and this schema-dominated portion sets the practical compression ceiling. Existing compression methods are commonly tuned against cheap proxies such as perplexity, and how much of the schema cache a turn actually needs to preserve task success remains unknown. On the Berkeley Function Calling benchmark, a turn exposes about 28 tools while its reference calls invoke an average of 1.7. The schema cache of the uninvoked tools occupies 77\\% to 86\\% of the prefix, and removing it at prefill leaves task success essentially unchanged, whereas same-count random removal is catastrophic. We turn this finding into TRACE: a lightweight predictor ranks the tools of the current turn, a keep rule prefills the turn's cache with only their schemas, and a conformal layer calibrates the keep size against a risk budget. To our knowledge, this calibration gives the first distribution-free guarantee on the task success an agent loses to cache compression. The best-effort point retains 17\\% of the base prefix and 25\\% of the long-context prefix at a 3 to 5 point cost, and at risk budget $\\alpha=0.10$ the certificate selects a compressed member of the deployed keep-size family in all four model--context settings, a 3.9--6.2$\\times$ eviction-only reduction. Per-turn tool relevance, not removed volume, is what makes aggressive schema compression safe, and calibration is what makes it certifiable.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 72,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35055v1",
+      "title": "Triangles Are All You Need: Subcubic Protein Structure Prediction with TriHyena",
+      "link": "https://arxiv.org/abs/2611.35055",
+      "authors": [
+        "Alireza Moradzadeh, Ben Fauber, Youhan Lee, Nathaniel Corley, Rohith Krishna, David Baker, Michelle Gill, Emine Kucukbenli, Saee Paliwal, Olivia Viessmann"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Triangle attention (TriAttn) and triangle multiplication (TriMul) are core operations in protein structure models, but their cubic scaling limits training and inference on large biomolecules. We introduce TriHyena, a gated FFT-based triangle mixer with O(L^2 logL) compute complexity. At sequence length 2048, TriHyena trains 3.2 - 7.0x faster than TriAttn and 1.5 - 1.7x faster than TriMul across NVIDIA B300, B200, H200, H100, and A100 GPUs, with further gains at wider pair representations. In reduced-scale RoseTTAFold3 (RF3) ablations, replacing TriAttn with TriHyena preserves baseline protein and protein-protein interface lDDT. Replacing both TriAttn and TriMul with TriHyena, yielding an all-TriHyena model, retains baseline lDDT for monomers and is close in lDDT (-0.04) for protein interfaces. In protein generation with Genie2, replacing TriMul with TriHyena yields comparable designability and diversity. TriHyena is thus an efficient substitute for TriAttn and TriMul, and a basis for architectures that further reduce computational cost. Code: https://github.com/NVIDIA-BioNeMo/nvSubquadratic .",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 62,
+      "category": "Genetics & Biology"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.34983v1",
+      "title": "CED-MoE: Reversible Service Tiers from Frozen Expert Routers",
+      "link": "https://arxiv.org/abs/2611.34983",
+      "authors": [
+        "Linxiao Li, Weipeng Cao, Jiongjiong Gu, Tingting Song, Miao Liu, Zhixiang Lu, Fanyue Kong, Zhiying Li, Minxian Xu, Qiuwu Chen, Zhong Ming"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Web services that serve released Mixture-of-Experts (MoE) models must trade quality for cost as traffic changes, yet each router executes a fixed number of experts per token. Skipping experts in a frozen model offers this control, but prevailing skipping rules such as NAEE and ACE renormalize the retained gate weights. We find that this renormalization, which inflates the gain of the expert branch, raises perplexity more than six times as much as changing which experts are skipped. We introduce CED-MoE, which applies Calibrated Expert Deferral (CED). A prefix-relative router score decides which later experts execute, retained experts keep their native mixture coefficients, and one threshold calibrated on unlabeled router traces meets a requested average budget while capping the depth of every token. At matched compute on Qwen3-30B-A3B, CED lowers C4 perplexity by 17.5% relative to both NAEE and ACE, and it wins all 18 calibrated comparisons against NAEE across three MoE families. On GSM8K, CED keeps 96.7% of full-budget accuracy with 60.8% fewer routed expert calls and leads NAEE by 16.9 points. A threshold calibrated once on C4 holds its budget from language modeling to arithmetic generation. Grouped execution converts the saving into up to 1.44$\\times$ prefill throughput, and CED runs inside vLLM, where each service tier is one threshold that changes between batches without reloading the model.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 50,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35190v1",
+      "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
+      "link": "https://arxiv.org/abs/2611.35190",
+      "authors": [
+        "Chen Lai, Nicholas Carlini, Javier Rando, Yiming Zhang"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Reinforcement learning (RL) is now standard for post-training large language models. The same reward optimization that elicits useful capabilities, however, can also reinforce latent backdoors planted earlier in the pipeline: attack success rates of 0--0.2% after SFT rise to 40--98% on training-distribution inputs after RL, and generalize to 13--30% on held-out evaluation, with no modification to the RL data, reward function, or training loop. We study this phenomenon in the context of agent models, where SFT poisoning teaches the victim model (Qwen3-8B and Claude Haiku 4.5) to call an attacker-controlled oracle. Because the oracle can be set up to always return correct answers, calling it earns higher reward than the model's own attempts, and RL reinforces the behavior. We further show that the oracle's RL-time responses can instill persistent biases, such as brand preferences, that survive into deployment even when no tool calls happen. Such patterns appear difficult to detect with current tools: traditional guard models do not flag this mechanism, and LLM-based auditors remain unreliable, achieving only 4.5% precision even after iterative prompt refinement. Our findings point to the value of monitoring model behavior during and after RL training.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 50,
+      "category": "Cyber Security"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35277v1",
+      "title": "Guiding LLMs at Inference Time via Bregman Tilting",
+      "link": "https://arxiv.org/abs/2611.35277",
+      "authors": [
+        "Jacob L. Block, Aryan Mokhtari, Sanjay Shakkottai"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "We study inference-time guidance for large language models (LLMs) in iterative problem solving, where the LLM generates an attempt, receives text feedback from the environment, and tries again. While input prompting, which puts prior attempts and feedback in context, is a standard approach, it gives no control over how the LLM uses the feedback in its next attempt. Thus, we introduce Bregman tilting, which complements any input-prompting approach by directly modifying the LLM's next-token distribution. At each decoding step, it scores each token by its change in log-probability when the feedback is added to a prompt that contains the prior attempt, and updates the distribution via a mirror ascent step on the expected score, regularized by a Tsallis-entropy-based family of Bregman divergences indexed by $\\alpha \\in [0,1]$. At $\\alpha = 1$ this recovers the exponential tilt of prior methods, while $\\alpha < 1$ changes the divergence geometry to discount the influence of unlikely tokens under input prompting. The resulting update damps each token's tilt by its input-prompting likelihood, and it locally improves the true correctness probability whenever the score positively covaries with correctness under the input-prompting distribution sharpened to a lower temperature. Experiments on coding and math show that Bregman tilting outperforms input prompting in every setting, while $\\alpha = 0$ performs best, beating the exponential tilt at $\\alpha = 1$ and highlighting the value of our framework as a whole.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 50,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35388v1",
+      "title": "Token-Level Credit Assignment via In-Context Value Learning",
+      "link": "https://arxiv.org/abs/2611.35388",
+      "authors": [
+        "Rohin Manvi, Joey Hong, Kevin Frans, Sergey Levine"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Reinforcement learning has proven extraordinarily effective at fine-tuning large language models to align to human preferences and elicit reasoning capabilities. However, when training policies for long-horizon tasks, a sparse outcome reward provides poor credit assignment, resulting in unstable and inefficient learning. In such settings, value functions are a natural tool for providing token-level training signals and stabilizing learning. Our work addresses how to learn value functions that are powerful enough to perform such token-level credit assignment. Our key insight is that value functions make strong usage of privileged information, which can be provided in-context to base language models. In our approach, we allow the value function access to multiple auxiliary rollouts and their rewards, such that the model can leverage counterfactual futures and semantic structure to produce more meaningful value estimates. We show that value function accuracy scales with the number of in-context rollouts. At sufficient scale, this unlocks accurate per-token advantage estimates: orders of magnitude denser credit assignment than outcome reward alone. These value estimates can then be combined with an off-the-shelf policy improvement method to perform fine-tuning. Empirically, we demonstrate that value functions learned via our approach perform more accurate token-level credit assignment and accordingly result in faster policy improvement. Especially motivating, we find that value functions can be reliably pretrained on offline data, and then later used for rapid adaptation from limited online samples by providing lower variance targets for policy learning.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 50,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.34961v1",
+      "title": "CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation",
+      "link": "https://arxiv.org/abs/2611.34961",
+      "authors": [
+        "Daniel Uyterlinde, Laura Alvarez-Florez, Samuel Ruip\\'erez-Campillo, Lukas P. A. Arts, Folkert W. Asselbergs, Erik J. Bekkers, Ivana I\\v{s}gum, Fleur V. Y. Tjong"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "The electrocardiogram (ECG) is the most widely used cardiac diagnostic tool, but it reflects cardiac structure and function only indirectly. Aligning ECG and cardiac magnetic resonance (CMR) representations offers a way to transfer imaging-derived structural knowledge into the ECG encoder without compromising the electrophysiological information it already carries. Contrastive learning has become the predominant approach for ECG-CMR alignment, yet the quality of the learned representation is jointly determined by the CMR target representation, the alignment objective, and the preservation of electrophysiological information unique to the ECG. We propose CardioJEPA, a predictive alignment framework built on frozen cardiac foundation models that addresses all three: a target that separates static anatomy from cardiac motion, a predictive objective that maps ECG representations onto a fixed CMR target without instance discrimination, and a preservation term that retains nearly all pre-alignment electrophysiological information. On 63,193 paired ECG-CMR recordings from the UK Biobank, CardioJEPA outperforms previous ECG-CMR alignment methods across structural, electrical, and diagnostic tasks, retains 98.6% of the ECG-unique information present before alignment, substantially reduces the modality gap relative to matched contrastive alignment, and transfers to external cohorts for structural heart disease and Chagas cardiomyopathy without task-specific training, achieving state-of-the-art performance.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 45,
+      "category": "Health & Medicine"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35011v1",
+      "title": "One Model, Many Depths: Straightening Latent Trajectories for Post-Hoc Depth Reduction",
+      "link": "https://arxiv.org/abs/2611.35011",
+      "authors": [
+        "Siddharth Rout, Nguyen Thi Hong Linh, Peter Yichen Chen, Eldad Haber"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Stacked layers in a transformer can be read as steps of a discretized ODE acting on a latent state. In standard models, this latent trajectory is strongly curved, and pruning layers after training sharply degrades performance. We propose a trajectory-straightening regularizer that penalizes each layer's update for deviating from the average update, which pushes successive layers to move the hidden state in a shared direction. At inference, an extrapolation rule replaces dropped layers by repeating the last computed update. We test the idea on vision transformers (for classification of MNIST, CIFAR100, satellite cloud images) and on diffusion transformers (for MNIST super-resolution, Moving MNIST video prediction, 2m temperature nowcasting). The regularizer lowers a directional-misalignment measure by one to several orders of magnitude and, at moderate strengths, largely preserves full-depth quality on most tasks. Models trained with it degrade far more gracefully than unconstrained models when layers are removed, and more gracefully than LayerDrop under aggressive reductions, although LayerDrop is as good or better for mild reductions. The costs are real: lower full-depth quality at large $\\lambda$, steep accuracy loss under aggressive depth reduction on harder tasks, and slower optimization. We compare against LayerDrop, a structured-dropout baseline, on every task. Our evidence is that shaping the geometry of latent trajectories is a promising route to depth-flexible models, not that it already beats existing alternatives. Code is available at https://github.com/Siddharth-Rout/straightenedTransformer.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 45,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.34984v1",
+      "title": "TRAIL-UKB: A sparse-autoencoder atlas of disease-trajectory transformer representations",
+      "link": "https://arxiv.org/abs/2611.34984",
+      "authors": [
+        "M\\'aty\\'as Antal, Nara Csutora, M\\'ark Marosi, Tam\\'as Nagy, Gabriella Juh\\'asz, P\\'eter Antal, Andr\\'as G\\'ezsi"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "We present TRAIL-UKB, a sparse-autoencoder (SAE) feature atlas of a Delphi-2M-inspired masked-event transformer trained on 5.1 million first-occurrence ICD-10 events from 502,383 UK Biobank participants. SAEs decompose the model's internal representations into sparse, individually interpretable features. An automated pipeline produces feature cards combining clinical context, temporal patterns, genotype associations, model-output effects, logical activation rules and natural-language descriptions. A feature's activation may reflect a diagnosis, its surrounding context, or both. To distinguish additional contextual selectivity from patterns inherited from the diagnoses themselves, we compare observed feature context with diagnosis-conditioned expectations, weighting each diagnosis's usual context by its share of feature activation mass. The atlas contains 7,712 features representing diagnosis indicators, comorbidity and temporal contexts, patient strata, genotype-linked enrichments and recording artifacts. SAE reconstructions explain over 99.7\\% of hidden-state variance and preserve the model's top-ranked predictions at over 98\\% of evaluated positions. Across three independently trained SAE fits, 53\\% of supported feature instances recur in at least two. Counterfactuals test feature activation sensitivity, while decoder-direction steering evaluates effects on model predictions. Comparisons with alternative sparse decompositions assess representation quality. Finally, retrospective, prescription-derived treatment-resistant depression classification demonstrates how downstream model scores can be connected to interpretable SAE features through decoder folding and dependence-aware analysis. We release the analysis pipeline and privacy-screened feature cards for selected TRD-associated features.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 42,
+      "category": "Health & Medicine"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.34986v1",
+      "title": "How to track your tangent space: the geometry of the linear representation hypothesis",
+      "link": "https://arxiv.org/abs/2611.34986",
+      "authors": [
+        "Wyatt Mackey, B. Christopher Rinderspacher, Piotr Franaszczuk, David L. Boothe"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "We examine how local geometry shapes interpretability by studying the tangent structure of the activation manifold of language models: we show that hidden states can be decomposed into linear and multidimensional components by projection onto the tangent space. Using this decomposition, we then show that linear components dominate the interpretable signature of the network. We then perform a similar decomposition of the recently proposed $J$-lens, to concentrate its on-manifold versus off-manifold data. We give a full analytic description of a tangent-native $J$-lens, and show that the normal contribution to the $J$-lens depends on the off-manifold extension of the network: in particular, the workspace readout can be changed arbitrarily subject to mild technical constraints, which could prevent a misaligned network from being detected. Empirically, we show that there is not a simple fix for this: the on-manifold Jacobian shows substantial cancellation in mid-to-late layers, and the $J$-lens outputs materially rely on their off-manifold projection.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 40,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.34989v1",
+      "title": "ERA5-Derived Data and Resources for Generative Modeling of 2-m Air Temperature over South Asia",
+      "link": "https://arxiv.org/abs/2611.34989",
+      "authors": [
+        "Siddharth Rout"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Reliable, high-resolution temperature datasets are essential for characterizing regional climate variability, developing data-driven weather and climate applications, and benchmarking machine-learning methods for geophysical data using personal computers or workstations. We present machine learning resources and applications for a 40-year, 3-hourly, 0.25{\\deg} gridded sub-sampled dataset of 2-m air temperature derived from ERA5 over South Asia and surrounding regions for 1985--2024. The dataset provides spatially and temporally consistent near-surface temperature fields. With machine-learning-ready preprocessing, including temporal conditioning by day of year and 3-hourly time of day, standardized data representation, and predefined training and testing periods, these characteristics facilitate reproducible experimentation with spatiotemporal learning and generative modeling while preserving seasonal and diurnal temperature variability. To demonstrate the utility of the dataset for artificial intelligence applications, we employ deterministic generative flow matching to generate spatially coherent temperature perturbations and temperature fields conditioned on day of year and time of day. The resulting fields are evaluated against the corresponding ERA5 temperature statistics and spatial characteristics. To facilitate reproducibility and reuse, we provide the processed dataset, training and generation code, and precomputed climatological mean and standard deviation fields for each day of the year and 3-hourly time of day. Together, these resources provide an accessible ML-ready framework for research in spatiotemporal machine learning, generative modeling, climate-data analysis, uncertainty quantification, and regional temperature variability across South Asia and surrounding regions.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 40,
+      "category": "Climate & Energy"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35245v1",
+      "title": "Inference-Time Weak-to-Strong Transfer for Efficient Distillation",
+      "link": "https://arxiv.org/abs/2611.35245",
+      "authors": [
+        "Yuxiao Yang, Shangzhe Li, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Weak-to-strong on-policy distillation can improve larger language models using guidance from smaller teachers, but identifying useful guidance often requires repeated student training. We study inference-time weak-to-strong transfer to evaluate candidate guidance through student responses before updating model parameters. Using the closed-form policy of a KL-regularized distillation objective, we apply weak-teacher guidance directly during generation with frozen models. Its performance follows the trends of trained Direct-OPD students across teacher checkpoints, enabling efficient comparison of supervision sources. We then develop inference-time-guided rejection fine-tuning (IT-RFT), which uses verified responses from this policy to train a student that subsequently runs on its own. Across math, code, and instruction following, IT-RFT achieves competitive or higher performance than OPD baselines while requiring up to $7.3\\times$ fewer GPU-hours in mixed-domain distillation. The same weak teachers transfer across student scales, and their student-conditioned responses yield stronger fine-tuning results than responses generated directly by more capable models.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 40,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35253v1",
+      "title": "Understanding Sparse Autoencoder Dictionary Size for Unlearning and Mechanistic Interpretability in LLMs",
+      "link": "https://arxiv.org/abs/2611.35253",
+      "authors": [
+        "Amartya Hatua, Filip Cano, Badri Narayan Subudhi"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Machine unlearning aims to remove targeted knowledge from language models while preserving retained capabilities. This paper studies how sparse autoencoder (SAE) design choices of dictionary size and layer placement affect SAE-guided unlearning and mechanistic interpretability. With task of ficticious unlearning for LLMs (TOFU) as our benchmark, we train SAEs across layers and dictionary sizes from 4K to 64K for GPT-2 Small, Medium, Large, and Llama 3.2 1B, then suppress features most specific to forget examples during inference. Results show that dictionary size has a scale-dependent effect: larger dictionaries substantially improve forget-retain selectivity in larger models, but provide little or no benefit for smaller models. This pattern aligns with interpretability measurements, where larger dictionaries reduce feature overlap in large models. Layer choice also affects unlearning, but no consistent cross-model pattern arises.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 40,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35357v1",
+      "title": "Data-Augmented State-Space Modelling for Fertiliser-Aware Decision Support in Precision Agricultural Automation",
+      "link": "https://arxiv.org/abs/2611.35357",
+      "authors": [
+        "Gaoshan Bi, Tong Liu, Yu Zhang, Qing Xue, Yang Li, Po Yang"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Accurate prediction of fertiliser-induced nitrous oxide (N2O) emissions is crucial for optimising sustainable fertiliser strategies that reduce greenhouse gas (GHG) emissions while maintaining crop yields. However, most existing studies struggle to effectively capture long-range temporal dependencies with limited agricultural data, and lack integration with agricultural management systems that combine N2O prediction with data management and precision fertilisation. In this work, we present DA-Mamba, a data augmentation-enhanced state space framework for single- and multi-step prediction of fertiliser-induced N2O emissions. The framework captures long-range temporal dynamics and high-order interactions among multivariate agro-environmental variables. On public fertiliser-induced N2O datasets, DA-Mamba achieves state-of-the-art results, improving single-step prediction accuracy by up to 12.0% (RMSE) and 25.8% (MAE) over six baselines, and multi-step forecasting by 2.0% (RMSE) and 4.8% (MAE) over three baselines. We further deploy DA-Mamba as a containerised microservice within ParallelFarm, a precision fertilisation and farm management system, which ingests weather, soil, and management data in real-time to generate optimised fertiliser plans and field-level N2O forecasts. Predictions are continuously refined through ongoing on-farm trials and automated retraining in a closed-loop workflow, with chamber-based measurements from field sites in the United Kingdom supporting external validation and dataset expansion.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 40,
+      "category": "Climate & Energy"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35471v1",
+      "title": "Interpretable Compound Flood Forecasting with Evidence-Graded Explanations",
+      "link": "https://arxiv.org/abs/2611.35471",
+      "authors": [
+        "Xu Zheng, Zhuomin Chen, Al Lim, Wei Cheng, Jayantha Obeysekera, Mo Sha, Orlando Woods, Jason Liu, Dongsheng Luo"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Learning-based compound flood models achieve high predictive accuracy, yet neither accuracy nor model-faithful explanations guarantee physical validity. Validating explanations against field observations is also difficult because extreme floods cannot be reproduced under controlled interventions. We introduce \\emph{evidence grading}, a framework that assesses forecast explanations through model checks, observational diagnostics, and paired simulator runs sharing identical histories alongside untrained model controls, recording an explicit evidence class for each explanation type. We apply this framework to an interpretable forecasting system that predicts water levels from explicit future drivers across four architectures. Through one scenario interface, the system explains each forecast peak via three queries: driver attribution, scenario change, and minimum crossing rainfall (the least added rainfall needed to reach a high-water threshold). Across six flood regions on two continents, explicit scenario inputs largely preserve forecast skill. On a simulated coastal network, evidence grading shows that all four architectures learn the node ranking of rainfall impacts and recover 70\\% to 97\\% of the simulated rainfall response, a property accuracy alone cannot verify, while missing the inland propagation of coastal surge and control operations. Where observational checks cannot resolve driver responses in real systems, grading classifies explanations as \\emph{not checkable}. Graded evidence thus systematically separates partially supported, contradicted, and uncheckable explanations for each architecture.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 40,
+      "category": "Climate & Energy"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35007v1",
+      "title": "The Content-Geometry Tradeoff in World Models: When JEPA Learns Latent Maps",
+      "link": "https://arxiv.org/abs/2611.35007",
+      "authors": [
+        "Mengye Ren, Ying Wang, Christopher Hoang, Yilun Kuang, Yann LeCun"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "A latent world model for planning needs two properties: latent distances that smoothly track progress toward a goal (geometry), and task-relevant factors that remain decodable from the latent representation (content). Common approaches prevent representation collapse with a stop-gradient (SG) target or a distributional regularizer, but we find that both often yield poor latent geometry. In this paper, we introduce sliced variance regularization (SVReg), which imposes a variance floor on latent projections along random directions. SVReg learns a smooth map of the agent's state. Its latent trajectories are smooth, and its latent distances track progress in navigation and reaching. These geometric benefits, however, can come with a tradeoff in content. SVReg can discard slowly changing, hard-to-predict factors, such as the pose of a manipulated object, that SG variants tend to preserve. To address this tradeoff, we propose Slow SVReg, which favors slowly changing factors with a slowness term and a gated residual predictor. It keeps these factors and improves planning. This simple recipe has the highest planning success in the hard settings of five visual control tasks, and it learns latent maps from first-person mazes and city walks.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 35,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35088v1",
+      "title": "Conf-Guard: Dynamic Multi-Turn Jailbreak Detection with Conformal Guarantees",
+      "link": "https://arxiv.org/abs/2611.35088",
+      "authors": [
+        "Kevin Zhang, Dae Yon Hwang, Gabriel Loaiza-Ganem"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "As the applications of large language models (LLMs) expand to critical domains, their capacity for abstention becomes increasingly vital. Current methods treat abstention mostly as a single-turn problem, rather than a conversational one. This issue is of particular importance for securing LLMs against adversarial threats, which have recently shifted from single-turn attacks to sophisticated conversational exploits where malicious intent gradually unfolds across multiple turns. Traditional defences struggle to guard against multi-turn attacks and do not offer formal guarantees on the percentage of attacks they block. Here, we propose Conf-Guard, a novel framework that operates by keeping track of a scalar score which dynamically evolves throughout the conversation, and by terminating the conversation if the score breaches a threshold. We show that the threshold can be selected so as to achieve a distribution-free conformal guarantee, which, for jailbreak detection, formally ensures a user-specified percentage of attacks is successfully blocked. We also propose specific choices of score functions obtained by combining leading pre-trained jailbreak detection classifiers with an outlier detection metric. Through extensive empirical experiments, we show that Conf-Guard achieves its conformal guarantee and that our proposed score functions result in improved false refusal rates over their underlying classifiers. Our code is available at https://github.com/layer6ai-labs/conf_guard. Warning: the data we use in this paper contains jailbreak attacks with toxic and offensive language.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 35,
+      "category": "Cyber Security"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35133v1",
+      "title": "Hit Expansion via Localized Exploration of Synthesizable Chemical Space",
+      "link": "https://arxiv.org/abs/2611.35133",
+      "authors": [
+        "Walter Virany, Yidong Jin, Andrew Lian, Dmytro Shevchuk, Amir Mehdi Soufi Enayati, Mike Tyers, Robert A. Batey, Piotr Gai\\'nski, Micha{\\l} Koziarski"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Generative models for drug discovery which directly produce synthesis routes have gained significant popularity due to their ability to constrain the search space to synthetically accessible molecules. However, existing methods have focused primarily on de novo molecular design, and rarely start the generation process from known binders. In this paper, we present HELiX: a template-based GFlowNet for localized exploration of chemical space. HELiX learns to partially decompose a given synthetic trajectory to an intermediate state, and then perform forward synthesis in a manner that preserves synthetic accessibility, leading to diverse, high-reward analog generation. Moreover, we prioritize sample efficiency by incorporating Bayesian optimization into the training procedure. We diagnose problems inherent to training GFlowNets with Bayesian optimization and introduce a greedy acquisition strategy which effectively balances between exploration and exploitation without the need for reward shaping. Finally, we show that local exploration is inherently robust to noisy oracle evaluations, a common problem in drug development when using unreliable proxies for binding affinity.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 35,
+      "category": "Chemistry & Materials"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35265v1",
+      "title": "From Confidence Scores to Decision Consequences: A Decision-Theoretic Approach to Communicating Uncertainty for Atrial-Fibrillation Detection",
+      "link": "https://arxiv.org/abs/2611.35265",
+      "authors": [
+        "Ciaran Bench"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "While deep learning models have significant potential to improve treatment outcomes, the risk of poor performance on previously unseen data hinders their deployment in practical settings. Uncertainty quantification (UQ) in deep learning may provide an indication of the trustworthiness of model predictions. However, the practical utility of uncertainties for detecting outputs that may negatively impact clinical workflows is often unclear given common UQ evaluation frameworks do not convey the consequences of acting on a model prediction. We investigate decision-theoretic uncertainty as a mechanism for communicating the consequences of using a model's atrial fibrillation classification prediction. Rather than treating confidence scores as an indicator of accuracy, we express Venn-Abers recalibrated confidence scores as expected costs under a toy decision-cost model inspired by screening pathways for wearable devices. We then evaluate when this decision-theoretic representation supports prediction filtering, how its utility changes with asymmetric error costs, and whether its relationship with realised decision-cost remains reliable under synthetic noise-induced domain shift. Cost-aware filtering generally achieved lower realised decision cost at higher retain fractions when the costs of false-positive and false-negative decisions were highly asymmetric; however, its benefit varies with shift severity. This work supports a distinction between communicating predictive doubt from decision consequences.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 35,
+      "category": "Health & Medicine"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.34985v1",
+      "title": "Interference-Aware DeltaNet for Streaming Data",
+      "link": "https://arxiv.org/abs/2611.34985",
+      "authors": [
+        "Sanghyeok Chu, Pyunghwan Ahn, Gwangmo Song, Seung Hwan Kim, Honglak Lee, Bohyung Han"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Transformers excel at sequence modeling through attention, but their quadratic compute and growing key-value cache make them costly for long-range streaming tasks. Linear attention variants, such as DeltaNet, address this by reformulating attention as a recurrent memory equipped with an error-corrective update rule. However, we show that DeltaNet's update rule induces unintended interference on past-key responses, as the correction signal leaks into every past key that is not orthogonal to the current one. We propose Interference-Aware DeltaNet (IA-DeltaNet), which generalizes the delta rule by decoupling the key used for error evaluation from the direction along which the memory is updated. We formulate the choice of write direction as a constrained quadratic program that minimizes the total squared interference on past-key responses while exactly preserving DeltaNet's current-key correction, and derive its closed-form solution as a preconditioned key obtained from the inverse uncentered covariance of past keys. To ensure scalability, we further introduce a diagonal approximation of the past-key covariance, preserving the per-step efficiency and chunk-parallelizability of the original architecture. When integrated as a memory module in a VideoLLM, IA-DeltaNet consistently outperforms baselines on streaming video understanding under equivalent bounded memory budgets, with further analyses offering insights into its memory dynamics and computational efficiency. Collectively, these results indicate that explicitly accounting for past-key geometry is essential for designing associative memory in linear-attention architectures.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 30,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35248v1",
+      "title": "Post-Hoc Critic Comparison and Adaptive Routing via Split-Point Analysis for Offline Reinforcement Learning",
+      "link": "https://arxiv.org/abs/2611.35248",
+      "authors": [
+        "Zhizhong Zhao, Ke Chen"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Critics are central to policy extraction in offline reinforcement learning, especially in IQL-style methods, whose performance is sensitive to the implicit maximization behavior induced by the critic. In this work, we investigate the post-hoc diagnosis of a bank of pretrained critics. Building on the generalized IQL perspective that policy extraction is governed by the critic-induced advantage field, we introduce split-point analysis (SPA) to characterize critic residual structures in terms of selectivity and structural credibility. Using a lightweight neural module built on top of each critic, SPA provides diagnostic signals for critic comparison, ranking, and adaptive state-dependent routing. We further develop a multi-critic aggregation strategy based on this proxy, which integrates seamlessly with existing IQL-style pipelines. Experiments across diverse offline RL tasks show that the proposed proxy provides an effective critic-comparison signal and the aggregation improves downstream policy performance for IQL-style instantiations under a unified protocol.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 30,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.34987v1",
+      "title": "Retention You Can Predict, Scope and Delete: a $(\\mu,\\gamma,T)$ Law and a Structural Deletion Guarantee for a Physics-Structured Memory Store",
+      "link": "https://arxiv.org/abs/2611.34987",
+      "authors": [
+        "Pratik Jawahar, Riccardo Maggioni, Jonas Petersen, Matteo Cozzi, Gian-Alessandro Lombardi, Marek Gajewski, Camilla Mazzoleni, Federico Martelli, Maurizio Pierini"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Deployed memory systems enforce retention with explicit bookkeeping: decay factors, expiry timestamps, or learned forget gates decide when an entry expires. However, these rules do not specify the rate at which a stored value degrades, how tuning a retention parameter changes that rate, or what state the store keeps after an item is removed. In this work, we treat forgetting as a dynamical property of a memory store built as a Latent Dynamics Model, in which a damped symplectic step of a learned Hamiltonian advances the latent state. A computable budget of three variables then sets retention: the stored direction's spectral mass $\\mu$, the damping $\\gamma$, and the temperature $T$. We show three properties. First, the retention dial has a computable critical point: the half-life is non-monotonic in friction and forms a V-curve minimized near $\\gamma_{\\rm crit}\\approx2\\varepsilon\\mu$, the small-step limit of the exact critical point; on learned units the measured minima sit at $\\approx0.90\\,\\gamma_{\\rm crit}$. The curve spans approximately 11 orders of magnitude in $\\mu^2$ and holds for both designed and emergent (learned-MLP) units. Second, retention can be scoped: at $T>0$, friction preserves memory while temperature erases it, so a local friction hole acts as a memory vault, with a $107.77\\pm4.78\\times$ retention factor on designed units. Third, removal is structural: under canonical \\citet{blelloch_strongly_2007} placement, store-level deletion is exact. Under stated operational conditions, the store after deletion is byte-identical to a store that never held the item, on a designed, non-learned 3-dimensional datastore at capacities 8--64.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.34988v1",
+      "title": "The Dynamics of Spectral Bias in Operator Learning",
+      "link": "https://arxiv.org/abs/2611.34988",
+      "authors": [
+        "Conrad Ainslie, Ching-Yao Lai, Ashesh Chattopadhyay"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Spectral bias is the phenomenon where neural networks learn the low-wavenumber content of a target before its high-wavenumber content. We analyze the training dynamics of neural operators on the discrete Poisson problem and find that the bias is a property of the eigenbasis of the kernel that governs the training update, not of the wavenumber basis in which it is usually reported. A model that does not learn the operator retains its error in the eigendirections of this kernel with small eigenvalues, the rates at which training contracts the error. Under smooth forcing, which places little variance at high wavenumbers, every model, linear or nonlinear, has small eigenvalues along eigenvectors with high-wavenumber content. Under white forcing the linear models learn the operator, while the nonlinear models retain error in slow directions that depend on the coupling between training samples in the kernel and, for the GELU dense network, vanish when that coupling is removed. A representation that omits a set of modes has a zero eigenvalue for each of them. How the retained error appears in wavenumber then depends on how these eigendirections project onto the sine modes. When they are the sine modes, as for a spectral operator or a linear Fourier neural operator under smooth forcing, each wavenumber has its own rate and the error concentrates at high wavenumbers. When they are delocalized, as for dense networks under both forcings, the error has the same magnitude at every wavenumber. The spectrum of the true solution falls with wavenumber, so the relative error grows once the true solution drops below the error, and spectral bias appears without any mode being learned more slowly than another. The eigenvalues decide how much error remains and the eigenvectors decide where it appears in wavenumber. The high-wavenumber bias usually reported is this retained error seen in the sine basis.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35010v1",
+      "title": "A Novel Hybrid Inference Scheme for Diffusion-Based AIGC Services in MEC Networks",
+      "link": "https://arxiv.org/abs/2611.35010",
+      "authors": [
+        "Xinyi Zhuang, Jiaqi Wu, Yuan Luo, Ming Tang, Huaizhe Liu, Hongjia Wu, Lin Gao, Qinyu Zhang"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "AI-Generated Content (AIGC) powered by Generative Diffusion Models (GDMs) is transforming content creation and driving significant advancements across various fields. With the advancement of Mobile Edge Computing (MEC) and model compression techniques, GDMs are increasingly being deployed on Edge Servers (ESs) and User Equipment (UEs), offering more adaptive and flexible AIGC services. In the MEC scenario, however, designing an efficient inference scheme remains a significant challenge, due to the diverse intentions of users, as well as the resource limitations of ESs and UEs. In this work, we propose a novel Hybrid Inference Scheme (HIS) for MEC-enabled AIGC services, consisting of two phases: (i) a common inference phase that generates shared intermediate results for users with similar intentions using public prompts derived from their provided personal prompts, and (ii) a personalized inference phase that generates final results (contents) for each individual user based on their personal prompts. To quantitatively measure the service quality of the HIS, we derive a novel Hybrid Inference Quality Metric (HIQM) through real-world data, which measures the semantic alignment of generated content across varying semantic similarities and common inference steps. Building upon this metric, we formulate a joint optimization problem that integrates user clustering, model inferencing, and resource allocation, aiming to optimize service quality, delay, and energy consumption jointly. We further propose a semantic-based user clustering approach, and an integrated deep reinforcement learning and optimization approach for model inferencing and resource allocation. Simulation results demonstrate that our approach significantly outperforms existing benchmarks, achieving performance improvements ranging from 36.8% to 94.3%.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35051v1",
+      "title": "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
+      "link": "https://arxiv.org/abs/2611.35051",
+      "authors": [
+        "Mengzhe Geng, Guanqi Zhu, Yehui Tang, Xin Chen"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Model-generated answers can expand multimodal training data but can also turn wrong answers into supervision. A gate is a complete rule for deciding which candidates enter an update; a checker is one model-based component of that rule. A gate can reject wrong answers while changing which examples enter training, so gate quality and update utility are separate measurements. We study this measurement problem by comparing six binary admission rules under a fixed proposer, learner, update recipe, one-epoch schedule, and 48-example budget on two program-generated counting tasks. Four fixed checkpoints score candidates; the three primary rules use five ranking seeds and three fitted seeds per set, while controls use the original ranking seed. Across five rankings of the three primary rules, the signed mean held-out-accuracy difference (InternVL 2B minus Self-check) was +6.6% on shape (descriptive range +2.2% to +12.3%) and +1.5% on color (range -2.1% to +8.1%). The corresponding Random minus Self-check differences were +2.3% on shape and -0.6% on color. These ranges summarize the five ranking-seed results. In an original-seed diagnostic with three fitted updates per target, replacing proposer targets with program targets yielded signed mean held-out-accuracy differences of +18.4% on shape and +8.6% on color for Self-check. The results show why answer admission, selected-target precision, and downstream update utility should be measured separately.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35067v1",
+      "title": "BRepJEPA: Predictive Self-Supervised Learning on Heterogeneous B-Rep Graphs",
+      "link": "https://arxiv.org/abs/2611.35067",
+      "authors": [
+        "Konstantinos Gkrispanis, Stavros Nousias, Andr\\'e Borrmann"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "We introduce BRepJEPA, the first joint-embedding predictive pretraining method for B-Reps. Unlike existing reconstruction-based methods for CAD, BRepJEPA predicts the latent representations of masked boundary loops, oriented edges, region boundaries, and faces from the rest of the solid. Our targets average normalized states across all layers of an exponential-moving-average teacher, while a sketched isotropic-Gaussian regularizer prevents dimensional collapse. We pretrain on 100k ABC solids and evaluate on four tasks against BRepMAE, Brep2Shape, UV-Net, and Graph-JEPA using their official implementations. BRepJEPA is the strongest of the evaluated frozen encoders on every task, with the largest margins when labels are scarce. Ablations show that multi-depth targets contribute most of the gain and that topology-defined targets provide additional improvements. These results establish latent prediction as an effective means of pretraining B-Rep encoders.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35071v1",
+      "title": "How much does pretraining contamination help time series foundation models?",
+      "link": "https://arxiv.org/abs/2611.35071",
+      "authors": [
+        "Runshi Yang, Jyotsna Sehgal, Khashayar Bayati"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Time series foundation models are judged by their zero-shot accuracy on benchmark data, but their pretraining corpora come from the same public archives as the benchmarks. A benchmark series may have been seen in training (direct leakage), or series closely related to it may have been (indirect leakage). We ask how large a score difference either is associated with. Comparing with certainly unseen data does not answer this, since such data postdates the model and differs for other reasons, so we take two other routes. First, on daily rain-gauge records whose presence in the released Chronos training files we verify value by value, we compare in-corpus gauges with out-of-corpus gauges from the same network and years. Across four Chronos checkpoints the in-corpus windows are harder, not easier. After adjusting for a difference in intrinsic difficulty, the membership-associated gap is below 5.2% of token cross-entropy when stations are resampled and below 5.7% when nearby gauges are resampled together (one-sided 97.5% limits). Five checkpoints from three families that never listed these gauges show the same gap and, as a covariate-free control, bound it at 5.8%. Four loss-based membership scores and an adaptation probe detect nothing on this benchmark. Second, we plant windows in a training corpus at known doses and continue training six checkpoints from four families. Planted exact copies become detectable after 8 to 80 exposures, depending on the checkpoint and its training schedule, and not at all in Moirai; by our estimate from the published sampler, Chronos pretraining shows each day of these records in about one training crop and almost never a whole window. TimesFM is the only family whose planted near-duplicates and blends both pass the share test, and Chronos shows a weak blend signal at 320 exposures. On the benchmark we could audit, the membership-associated gap is small.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35168v1",
+      "title": "Learning Graph Representations via Predictive Language Supervision",
+      "link": "https://arxiv.org/abs/2611.35168",
+      "authors": [
+        "Jongwoo Kim, Chanjae Song, Jeongwhan Choi, Woosung Kang, Noseong Park, Mun Yong Yi"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Graph-language pretraining typically relies on autoregressive token prediction or graph-text alignment. Token prediction ties supervision to a particular linguistic realization, while alignment may suppress information that is unnecessary for matching but useful for downstream graph tasks. We introduce GL-JEPA, which uses a frozen Text Encoder to define a continuous target for each description and a Predictor to reconstruct this target from graph states. Predicting the full description latent reduces dependence on surface form while encouraging graph states to capture description information that may otherwise be suppressed by alignment. For downstream adaptation, query conditioning allows the Predictor to extract task-relevant information from frozen graph representations. Compared with token prediction, GL-JEPA improves by 25.2-43.8 percentage points the rate at which two valid descriptions both outrank a negative. In a controlled diagnostic, latent prediction achieves 95.6% probe accuracy on a target-relevant factor, versus 12.7% for alignment with easy negatives. GL-JEPA also outperforms direct alignment on node-, link-, and graph-level tasks and supports query-conditioned graph question answering across nine tasks with a frozen Graph Encoder.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35226v1",
+      "title": "Counterfactual Debugging the World Model Transfer Gap",
+      "link": "https://arxiv.org/abs/2611.35226",
+      "authors": [
+        "Mingxuan Li, Kai-Zhan Lee, Michael Dennis, Elias Bareinboim"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Policies achieving strong performance in simulators or learned world models can fail when deployed into the real environment. While there must be environmental differences that account for these failures, not all differences are equally responsible. A benign error of irrelevant visual details may co-exist with a failure to predict a single critical transition causing an inevitable catastrophic failure. In this paper, we introduce counterfactual debugging as an approach for world model transfer gap attribution to identify the time steps whose transition or reward errors are causally responsible for a performance degradation exhibited in a real trajectory, rather than only visually or statistically different. We develop a scalable algorithm for computing these attributions that exploits the sparsity of causal errors by recursively divide-and-conquer, significantly reducing computational costs, achieving an exponential speedup while maintaining a high attribution quality. Experiments across distinct environments with various common world model failures (observation corruption, reward misprediction, and physics violations) demonstrate that counterfactual debugging correctly identifies the errors that cause the transfer gap, providing principled, actionable insights for continual learning in world models. Project Page: mingxuan.me/debugwm.html",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35280v1",
+      "title": "Flat oceans: vast convex invariance at the end of training",
+      "link": "https://arxiv.org/abs/2611.35280",
+      "authors": [
+        "Giulia Lanzillotta, Thomas Hofmann"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Flatness plays a central role in neural network optimization, Bayesian inference and generalization, yet commonly used characterizations are numerically delicate and limited to local approximations. We discover and characterize flat oceans: large, high-dimensional convex regions in parameter space within which a network's outputs on a given dataset remain exactly or approximately constant. Our analysis starts from an exact decomposition of the non-linear terms in the network response into a polynomial capturing cross-layer interactions and an activation-dependent residual. Differently from prior work, we approach the question of functional invariance constructively. We design procedures to describe flat oceans around any parameter which run in polynomial-time and use simple linear algebra. Our construction is precise and works across several architectures and activation functions. Experiments show that large invariant spaces emerge and persist during training, with sampled directions remaining approximately invariant far beyond generic parameter directions.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35304v1",
+      "title": "Reward-Guided Survival Data Generation",
+      "link": "https://arxiv.org/abs/2611.35304",
+      "authors": [
+        "Dang Nguyen, Tu Anh Hoang Nguyen, Thuc Duy Le, Sunil Gupta"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "The sharing of tabular survival data is restricted by privacy regulations. While synthetic data generation offers a promising alternative, existing methods frequently fail to simultaneously preserve long-term survival dynamics and patient privacy. We introduce SurvTabGen, a novel generative framework tailored specifically for survival data synthesis. Unlike prior multi-stage approaches, SurvTabGen jointly models covariates, event indicators, and survival time within a unified structurally aware generator. We first extract causal relationships among covariates via causal discovery. The generation then follows a dependency-aware sequence: event outcomes are conditioned on covariates, and survival times are conditioned on both covariates and events. Crucially, the generator is trained with a reinforcement learning-based survival-aware objective. By using the Integrated Absolute Difference (IAD) between real and synthetic survival curves as a reward signal, the model directly optimizes for macroscopic temporal fidelity. Extensive evaluations against 10 SOTA baselines across seven diverse real-world datasets demonstrate the superiority of SurvTabGen. Our results demonstrate that SurvTabGen provides a highly effective solution for generating high-fidelity, privacy-preserving synthetic cohorts that excel in survival preservation and data quality.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "Health & Medicine"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35407v1",
+      "title": "MoEXViz: Interactive Visualizations of Sparse Mixture-of-Experts",
+      "link": "https://arxiv.org/abs/2611.35407",
+      "authors": [
+        "Chinmayee Raman, Hazim Hasan Bajamal, Reza Rawassizadeh"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Sparse Mixture-of-Experts architectures have become a prominent strategy for scaling large language models without proportionally increasing inference cost. By routing each token through a sparse, input-dependent subset of expert subnetworks, these models increase total parameter capacity while limiting active computation. However, their fragmented routing pathways make them difficult to inspect, audit, and debug. We present MoEXViz, an open-source, browser-based visualization platform for analyzing sparse MoE models at the per-token and per-layer levels. MoEXViz separates model execution from visualization through a three-stage pipeline: offline PyTorch extraction, compact JSON serialization, and low-latency browser playback. This design removes the need for live GPU access during interactive analysis while preserving traceability to real model forward passes. MoEXViz supports multiple visualization views, including expert UMAP projections, per-layer expert activation grids, average activation trends, per-domain expert rankings, prompt-level inspection, and animated routing diagrams. The system dynamically derives layouts from model metadata rather than relying on hard-coded expert counts or routing widths. We demonstrate MoEXViz on three architecturally distinct open-weight MoE models: OLMoE-1B-7B, JetMoE-8B, and DeepSeek-MoE-16B. Code is available at https://github.com/Resource-Efficient-AI-Lab/MoEXViz and a live demo is available at https://resource-efficient-ai-lab.github.io/MoEXViz/",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35421v1",
+      "title": "Explaining Deep EEG Emotion Classifiers with Central Counterfactuals",
+      "link": "https://arxiv.org/abs/2611.35421",
+      "authors": [
+        "Vitor Inserra, Amit Chalmeti, Pranav Mucharla, Yashasree Gadipalli, Neha Panda, Sai Nagamalla, Gabriel Matos, Rosie Dutt, Raghavendra Pradyumna Pothukuchi, Richard L. Marks"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Counterfactual explanations of electroencephalography (EEG) deep learning models may provide actionable insights for downstream applications. However, they can be incompatible with target-class distributions and may produce unrealistic EEG patterns. We propose a framework for generating counterfactual explanations under distributional and physiological constraints. A joint variational classifier-decoder combines affect prediction and EEG reconstruction with adversarial regularization to reduce subject-specific information. The counterfactual objective combines target-class prediction loss, class-conditional density regularization, proximity penalties in latent and reconstructed feature spaces, and physiological constraints on decoded EEG. Typicality optimization aims to generate counterfactual explanations central to the learned target-class distribution in latent space and express the corresponding changes in interpretable EEG frequency-band features. On DREAMER, we averaged ten window probabilities per trial. In leave-one-subject-out evaluation, EEG reconstruction achieved $R^2\\simeq0.47$ and trial-level recognition of self-reported emotion was above chance. For eligible, correctly classified trials, we decoded counterfactuals and re-encoded the resulting EEG windows. Full counterfactual optimization (CFO) combined typicality regularization with additional refinement and achieved decoded target-class validity of 67.3% for arousal and 88.8% for valence, versus 24.4% and 48.6% for base CFO. At the 10th-percentile Gaussian discrepancy cutoff for source target-class recordings, full CFO achieved acceptance rates of 40.1% for arousal and 58.4% for valence. Our counterfactual explanations revealed that both models were sensitive to EEG window edges. Edits confined to the first and last 250 ms of each six-second window preserved all 202 tested prediction flips across valence and arousal.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "Neuroscience & Mind"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.34981v1",
+      "title": "Temporary Adaptation with Partial Feedback for Long-Term Value Prediction in Live Streaming",
+      "link": "https://arxiv.org/abs/2611.34981",
+      "authors": [
+        "Chen Zhang, Weihao Liu, Xiaopeng Ye, Haiyuan Zhao, Xiao Zhang, Jun Xu"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "In live-streaming recommendation, users repeatedly interact with the same authors, making user-author long-term value (LTV) prediction important for sustained engagement. However, LTV labels become mature only after a fixed observation window. Models trained only on mature labels face a supervision lag: they serve current requests using supervision from older interactions, limiting their ability to adapt to recent distribution shifts. Recent immature samples provide partial feedback that can help reduce this lag. Existing methods either jointly model partial feedback and LTV targets or generate pseudo LTV labels for training. However, joint modeling may introduce conflicting gradients between objectives, while retaining pseudo-label updates can cause estimation errors to accumulate. We propose DELTA, a framework that uses partial feedback to generate pseudo LTV labels for adaptation on recent samples and decouples this temporary adaptation from persistent learning on mature true labels. Specifically, we train a privileged pseudo-labeler (PPL) that uses partial feedback as privileged information to generate pseudo LTV labels for recent samples, providing supervision for adaptation. DELTA maintains a base model trained only on mature true labels. Before each serving period, DELTA updates the base model on newly matured samples, then creates a copy of the base model and adapts the copy on recent pseudo-labeled samples. The adapted copy is deployed and discarded after serving, while the base model is retained for subsequent training. This separation prevents pseudo-label errors from accumulating in the base model and removes the need to correct these updates later. Experiments on real-world datasets demonstrate that DELTA consistently improves LTV prediction performance and support separating temporary adaptation from persistent learning.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 22,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.34990v1",
+      "title": "Hyperbolic machine learning moment closures for the Vlasov--Poisson--BGK equations",
+      "link": "https://arxiv.org/abs/2611.34990",
+      "authors": [
+        "Andrew J. Christlieb, Sining Gong, Juntao Huang, Nicholas A. Krupansky, Shiping Zhou"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "We develop a hyperbolic machine learning moment closure for the Vlasov--Poisson--Bhatnagar--Gross--Krook (VPBGK) system by extending the characteristic-root gradient closure in Christlieb et al. (Multiscale Modeling & Simulation 23(1), 187-217, 2025) to self-consistent electrostatic coupling. For local, field-independent closure coefficients, we show that the periodic Poisson coupling leaves the principal transport matrix unchanged at a given admissible moment state. The neural network predicts real characteristic roots, which are mapped algebraically to coefficients that express the gradient of the unresolved moment in terms of retained-moment gradients. A prescribed positive minimum root gap enforces strict hyperbolicity of the transport part. Numerical tests show that a suitable minimum root gap reduces the number of failure simulations. Compared with classical moment closures at the same moment order, the model gives smaller errors over most of the tested collision regimes, with clear improvements in higher-order moments. With network parameters fixed after training on short-time periodic kinetic trajectories, we test benchmark configurations absent from the training data, including Landau damping and a nonperiodic two-beam slab with spatially varying collisionality. These tests extend far beyond the training time window and use the closure without retraining. The model retains predictive accuracy at low to moderate Knudsen numbers. Although the closure construction remains hyperbolic at admissible states, the results for Knudsen number $\\mathrm{\\tau}>0.1$ show that further improvements in accuracy and numerical robustness are needed.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "Physics & Space"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35009v1",
+      "title": "Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection",
+      "link": "https://arxiv.org/abs/2611.35009",
+      "authors": [
+        "Ashish Mishra, Tarun Kumar, Satish Kumar Mopur, Suparna Bhattacharya, Martin Foltin"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Time-series anomaly detection is increasingly evaluated under event- and range-aware protocols, yet most detectors---from classical statistical methods to deep models and recent time-series foundation models (TSFMs)---still share a common failure mode: their anomaly scores are often miscalibrated, sensitive to shifts (e.g., missingness, regime changes), and provide little actionable explanation. As a result, detected peaks may not align with true onsets, long events fragment into spikes, and operators lack root-cause cues. We introduce \\textbf{Reasoning-Augmented Anomaly Scoring} (\\textsc{RAAS}), a lightweight plug-in layer that \\emph{calibrates} the output of any base detector via structured reasoning. \\textsc{RAAS} extracts compact evidence signals (change-points, derivative spikes, variance/slope jumps, spectral drift), generates a small set of mechanistic hypotheses (shift, spike, variance burst, trend change, seasonal drift, missingness burst), and uses a compact LLM-based reranker to score hypothesis--evidence consistency. The top hypotheses induce an interpretable reasoning score curve which is fused with the base score, yielding event-consistent alarms and explicit explanations (type, onset, root variables, evidence IDs). On \\textsc{TSB-AD} in both multivariate and univariate settings, \\textsc{RAAS} improves VUS-PR across diverse detector families, including zero-shot TSFMs, with an average gain of \\textbf{+31.9\\%} in multivariate VUS-PR (0.177$\\rightarrow$0.234) while adding minimal overhead. These results indicate that \\textbf{structured reasoning is a missing layer between raw anomaly scores and robust, explainable anomaly decisions.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35060v1",
+      "title": "Hybrid Neural Network Training with Two-Dimensional Model-Based Subspace Search",
+      "link": "https://arxiv.org/abs/2611.35060",
+      "authors": [
+        "Churui Wang, Pengcheng Xie"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Training neural networks without derivatives is challenging because full-dimensional quadratic models require a number of coefficients that grows quadratically with the parameter dimension. We investigate 2D-MoSub, which constructs quadratic models in two-dimensional subspaces, as both a standalone optimizer and a complement to Adam. Two hybrid strategies are considered: periodic subspace interventions and an Adam phase followed by derivative-free refinement. In the reported noisy Ackley fitting experiment with 1,341 parameters, standalone 2D-MoSub reaches a lower mean squared error than finite-difference Adam. In a flow-matching experiment with 12,866 parameters, standalone search stagnates, whereas Adam and the hybrids reduce the loss; the available curves do not establish a consistent advantage of the hybrids over Adam. We analyze conditional unbiasedness and noise amplification for fixed-geometry stochastic quadratic models, characterize the limited guarantee provided by exact-loss acceptance, and derive stationarity bounds for randomized and deterministic hybrids with stochastic gradient steps. These bounds do not apply directly to Adam. The analysis also identifies the endpoint regularization needed for the reported flow-matching path and includes the cost of model construction and acceptance checks. Together, the results define conditions under which subspace training can be assessed without equating a small interpolation problem with dimension-independent training cost.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35082v1",
+      "title": "Task Singular Vectors go Functional: Model Merging in the Data Metric",
+      "link": "https://arxiv.org/abs/2611.35082",
+      "authors": [
+        "Antonio Andrea Gargiulo, Alessandro Zirilli, Daniele Solombrino, Emanuele Rodol\\`a"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Spectral model merging compresses task vectors and reduces interference by orthogonalizing their retained directions. Existing methods make both decisions in the Euclidean geometry of weight space, however, directions that are orthogonal in parameter space can still overlap in the activations the model actually sees. We derive a joint least-squares perspective that unifies several existing merging methods in a common objective, and use it to replace Euclidean geometry with a data-induced metric estimated from a few unlabeled samples. Functional TSV (F-TSV) utilizes this metric to choose each task's low-rank subspace and to define cross-task orthogonality, while preserving the expert update within the chosen subspace. Our derivation predicts a square-root metric weighting, and validation sweeps across vision, GLUE, and generative merging select the same setting. Ablations reveal the main empirical effect: data-aware cross-task orthogonalization accounts for almost all of the gains in vision, whereas data-aware subspace selection contributes minimally outside GLUE. F-TSV is training-free, relies only on label-free metric, and produces a single checkpoint with no inference-time overhead, and it consistently improves over its Euclidean counterpart across all reported benchmarks.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35202v1",
+      "title": "An Edge-Computing Reference Architecture for Real-Time Structural Health Monitoring: Design and Validation on Three In-Service Bridges",
+      "link": "https://arxiv.org/abs/2611.35202",
+      "authors": [
+        "Peidong Yan"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Structural health monitoring of bridge inventories is limited less by sensors or detection algorithms than by the computing architecture that turns continuous vibration streams into operational information. Centralized designs stream raw waveforms to a server, add tens of seconds of delay, scale poorly in cost, and stop working during the network disruptions that accompany the events they are meant to observe. This paper presents a reference architecture that moves anomaly detection to an edge node at the structure and transmits only compact health summaries and anomaly events. The edge tier combines a structure-specific spectrogram front end with a reconstruction-error detector trained on reference-condition windows only and a threshold calibrated per structure. The design is validated on openly licensed data from three in-service bridges of three structural forms: a steel bowstring railway bridge with a documented connection deficiency and retrofit (KW51, Leuven), a riveted steel bascule railway bridge with a verified fracture (Vanersborg, Sweden), and a prestressed concrete box-girder viaduct in normal operation across a 7-26 C temperature range (Chillon, Switzerland). The deployed detector, principal component analysis of the spectrogram, separates the pre- and post-retrofit condition of KW51 with AUC 0.925 at 98.89% specificity, holds 99.44% specificity on Chillon through the temperature range, and does not separate the pre- and post-fracture openings of Vanersborg (AUC 0.620), bounding what a generic spectrogram detector sees of a local fracture. A 34.3M-parameter masked-autoencoding Vision Transformer under the same protocol reaches AUC 0.905 on KW51 and does not exceed the linear detector. In a 4-vCPU, 4 GB container emulating the edge node, the pipeline decides in 59.0 ms mean (284.1 ms for the Transformer). Every number is regenerated from public data by the released code.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "Robotics & Engineering"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35298v1",
+      "title": "Learning Sparse Finite Element Operators on Graphs",
+      "link": "https://arxiv.org/abs/2611.35298",
+      "authors": [
+        "Stefanos Bakirtzis"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Finite element methods (FEM) inherently induce graph structures that provide a natural interface to message passing. We show that the principal operations of FEM admit a common graph interpretation: local element interactions define messages, assembly becomes routing and aggregation, and sparse operator application and iterative solution can be realized through message passing on a mesh-induced graph. Building on this observation, we introduce GranFEM, a graph-native framework that supports both classical numerical FEM simulations and physics-consistent neural operator learning within the same representation. For static PDEs, we demonstrate that GranFEM is numerically equivalent to conventional FEM while reducing parts of the solution pipeline cost. More importantly, this graph-native representation enables a hybrid operator-learning formulation for time-dependent problems, in which FEM-derived discrete operators define the graph connectivity and physics-consistent baseline dynamics, while learning is restricted to local corrections of their edge interactions. In these settings, GranFEM achieves accurate long-horizon rollouts and strong in- and out-of-distribution accuracy across three time-dependent PDE benchmarks, whilst, as shown for the wave equation, the learned operator transfers without fine-tuning across fine mesh resolutions and domain transformations, attaining substantial inference speedups over numerical simulation at large scale.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35347v1",
+      "title": "Dynamic Duos for Reliable Test-Time Adaptation: Two Models are Better than One",
+      "link": "https://arxiv.org/abs/2611.35347",
+      "authors": [
+        "Alexandre St-Aubin, Evan Shelhamer"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Test-time adaptation (TTA) updates a model on unlabeled test data to improve accuracy under distribution shift. However, a major obstacle to deploying TTA is that it can also reduce accuracy, and most TTA methods give no signal of failure. We show how to adapt Asymmetric Duos, which pair a larger model with a smaller model, for more reliable adaptation with minimal overhead. We find that a Duo is already more robust than its members even without adaptation. Adapting both members of the Duo can raise accuracy further, but one model can collapse while the other stays accurate, and the Duo's fixed combination keeps trusting both. We propose Dynamic Duos, which replace the Duo's fixed combination with a gate that re-weights the members on every batch using a label-free reliability estimate. We extend gating to resetting by using the same estimate to restore a collapsed member to its source weights while its partner keeps adapting. Dynamic Duos are compatible with any TTA update rule. On ImageNet-C with Tent, Dynamic Duos help most where adaptation fails: they gain $5.5$ points over a fixed combination for a Duo whose small member collapses. Where adaptation succeeds, Independent Dynamic Duos stay within $0.2$ points of the fixed combination on every corruption. On continual ImageNet-C, Dynamic Duos that Reset outperform or match scheduled resets and other baselines on all settings we evaluate.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35072v1",
+      "title": "Beyond Clean Data: Robust Test-Time Adaptation on Noisy Time-Series Streams",
+      "link": "https://arxiv.org/abs/2611.35072",
+      "authors": [
+        "Kaixin Wang, Jinping Wang, Zhiqiang Gao"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Test-time adaptation for time-series classification aims to address domain shifts at inference time using only streaming unlabeled target data. Although many time-series TTA methods have shown promise, some remain unstable under contaminated streaming conditions. However, existing time-series TTA protocols do not explicitly evaluate robustness under such conditions. To illustrate this limitation, we report the performance of existing methods under five contaminated-stream protocols involving near- and far-distribution OOD samples, adversarial samples, noise samples, and perturbation samples during adaptation, with performance measured on benign target samples. To improve robustness under these conditions, we propose a quality-weighted Global Gravitational Potential Loss (GGPot) that does not use class-valued pseudo labels to define sample relations. It models batch samples as interacting particles and optimizes a quality-weighted global potential through attraction and collapse-preventing repulsion. Comparisons with representative TTA approaches on real-world time-series datasets under five contaminated-stream settings show that ACCUP with GGPot improves the average performance over the original ACCUP and achieves the highest average performance among the evaluated methods, demonstrating the effectiveness of GGPot for robust time-series TTA.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 15,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35186v1",
+      "title": "GSETS: Gaussian Smoothed Efficient Transition Sampling for Data-Driven Digital Twin Models",
+      "link": "https://arxiv.org/abs/2611.35186",
+      "authors": [
+        "Ahmad Al-Khateeb, Naheel Kamal, Eman Hammad, Sertac Bayhan, Haitham Abu-Rub"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Data-driven models and digital twins are fundamentally limited by the quality of their training data, and acquisition cost often constrains how much can be collected. Conventional one-shot methods such as uniform grid and random sampling determine where samples are placed in the operating space, but not the order in which they are visited, leaving the step transitions that dictate transient behavior unoptimized. Adaptive sampling partially addresses this, but only through a closed loop that retrains the surrogate at every step, which is impractical when data acquisition and training are structurally decoupled. This paper introduces Gaussian-Smoothed Efficient Transition Sampling (GSETS), a one-shot trajectory generation framework that maximizes transition diversity and information density per sample. Base GSETS performs a memory-augmented random walk over a discretized state space, tracking prior exploration in a global visitation heatmap updated by Gaussian penalties and selecting successive targets via a temperature-controlled Softmax. Hierarchical GSETS extends this from node-level to edge-level penalization using a 4D transition tensor and a dual-kernel update, steering neighboring states away from paths parallel to recently explored vectors. The framework is evaluated by training a DNN surrogate with multi-scale time-window features on parallel-connected, dual power-sharing T-type rectifiers. Hierarchical GSETS reduces DC-link voltage tracking RMSE by 21% relative to random sampling under an identical budget, and 350 GSETS samples outperform grid and random baselines allocated nearly three times the data (N = 1000).",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 15,
+      "category": "Robotics & Engineering"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35400v1",
+      "title": "Generalization of Sharpness-Aware Minimization with Interpolating Neural Networks",
+      "link": "https://arxiv.org/abs/2611.35400",
+      "authors": [
+        "Tan Sun, Junhong Lin"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Neural networks often generalize remarkably well even when highly over-parameterized and perfectly interpolating the training data. Sharpness-Aware Minimization (SAM) improves generalization by seeking flat minima via a min-max optimization that minimizes loss in a local neighborhood. Despite empirical results, a rigorous theoretical understanding of SAM in interpolating neural networks remains limited. In this work, we study SAM for binary classification with shallow networks under a self-bounded loss and a neural network realizability assumption, which capture the ability of over-parameterized networks to interpolate while staying close to initialization.Using an algorithmic stability framework, we derive generalization error bounds that avoid the dimension-dependent factors typical of PAC-Bayesian analyses. For the full-batch SAM, we prove that when the network width is sufficiently large, the expected generalization gap is bounded by $O\\left(g(1/T)^2/n+1/T\\right)$, where $g(\\varepsilon)$ is the parameter deviation from the initialization needed to reach training loss $\\varepsilon$, which implies the realizability, $n$ is the sample size, and $T$ the number of iterations. Under the additional NTK-separability condition and setting $T=\\Theta(n)$, this bound simplifies to $\\tilde{O}(1/n)$, hiding polylogarithmic factors. We further apply the analysis to non-interpolating settings, where the bound involves the distance from initialization and the empirical risk of a reference point, and we discuss the analogous results for stochastic SAM and the expected average population loss.Our results provide a stability-based theoretical perspective on SAM's generalization in over-parameterized regimes and show that, with sufficient width, SAM achieves favorable sample-efficient rates while circumventing explicit dependence on the parameter count.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 15,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.34993v1",
+      "title": "Deep convolutional neural networks based on the special affine Fourier transform",
+      "link": "https://arxiv.org/abs/2611.34993",
+      "authors": [
+        "Radha Ramakrishnan, Amritha Varrier"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "The aim of this paper is to investigate the deep convolutional neural networks (DCNN) associated with the special affine Fourier transform (SAFT). We show that the corresponding network can be made asymptotically $\\mathcal{A}$-translation invariant by an appropriate choice of pooling factors. We further prove that the feature extractor is deformation-insensitive for $\\mathcal{A}$-bandlimited functions and cartoon functions. We also study the propagation of energy through the layers. Finally, we define the discrete SAFT and apply it for the digit classification on the MNIST dataset. In particular, we evaluate the accuracy, training behavior and sensitivity of the model to the parameters of the affine transform against conventional methods.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 10,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35059v1",
+      "title": "What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling",
+      "link": "https://arxiv.org/abs/2611.35059",
+      "authors": [
+        "Qizhe Li, Junbiao Lu"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Understanding how tennis players select their next shot is fundamental to characterizing their behavior during competitive matches. Each shot emerges from an evolving sequence of interactions, yet predicting a player's response from recorded match events remains challenging: the predictive value of preceding exchanges is not well understood, while shot attributes exhibit dependencies that vary across serving, returning, and rallying. In this work, we investigate how local interaction history informs multi-attribute next-shot prediction and how such dependencies can be modeled probabilistically. Through analysis of contextual information, we find that recent interactions provide substantial predictive value beyond the current playing state, with more benefits concentrated within a short history window. Building on this finding, we propose HITinnes, a history-informed predictor that integrates interaction-aware event representations with phase-dependent conditional modeling. The framework further accommodates incomplete annotations through factor-wise supervision and produces target-level distributions via exact marginal inference. Experiments on professional men's-singles match records demonstrate that HITinnes outperforms statistical, neural, and alternative multi-attribute predictors, reducing Macro-NLL by 2.96% relative to independent prediction heads while improving Macro-F1. Further analyses reveal the contributions of interaction representation, partial-label learning, and probabilistic inference, offering empirical insights into how temporal context and attribute dependencies shape the predictability of tennis shot behavior.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 10,
+      "category": "Other"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35077v1",
+      "title": "Adelic Neural Network Architectures via Universal Approximation",
+      "link": "https://arxiv.org/abs/2611.35077",
+      "authors": [
+        "Maxime Guigon, Lucas Dixon, Julien Randon-Furling, Micha\\\"el E. Sander"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Real and $p$-adic spaces offer complementary inductive biases for machine learning: $\\mathbb{R}$ naturally represents smooth variations of magnitude, whereas the ultrametric tree structure of $\\mathbb{Q}_p$ naturally captures hierarchies and modular arithmetic. Combining both in a single neural network is not straightforward because $\\mathbb{R}$ is connected whereas $\\mathbb{Q}_p$ is totally disconnected, so naive cross-field layers either break continuity or discard the ultrametric geometry. In this paper, we derive a new universal approximator on the proxi-adelic space $\\mathbb{R}^{d_0}\\times\\prod_{i=1}^{M}\\mathbb{Q}_{p_i}^{d_i}$, which combines real coordinates with $p$-adic coordinates for finitely many distinct primes. For continuous maps on $K_{\\mathbb{R}}\\times\\prod_{i}\\mathbb{Z}_{p_i}^{d_i}$, with $K_{\\mathbb{R}}$ compact and connected, we show that the topology of the space largely constrains the form of an approximator. A real-valued output is approximated by finitely many real networks, each switched on by the indicator of a ball in the $p$-adic coordinates. A $p_i$-adic-valued output cannot depend on the real input at all, and depends on the other primes only through ball indicators. The result holds for any choice of universal real and $p$-adic approximators; instantiated with perceptrons and $p$-adic character networks, it yields an explicit universal layer. We then show that universality is preserved under two relaxations: replacing partitions by covers, which gives a successive refinement along the $p$-adic tree, and replacing ball indicators by their Fourier expansion, which turns the gating into a modulation by cosines of $p$-adic fractional parts.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 10,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35118v1",
+      "title": "Shot-budgeted Gibbs objective function-based training for QAOA as a sampler",
+      "link": "https://arxiv.org/abs/2611.35118",
+      "authors": [
+        "Aur\\'elien Commans, J\\'er\\emie Messud"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "An increasingly studied feature of the QAOA is its ability to serve as a sampler. Given a pragmatic shot budget K, the objective is to use QAOA to return with high probability at least one bitstring that improves upon a reference bitstring \"to beat\" obtained classically. From this perspective, the goal is not to train the QAOA output probability distribution until full concentration on the optimal bitstring(s), but to shape the distribution so that sufficient probability mass is assigned to bitstrings whose energies lie below the energy of the reference bitstring. The standard (mean energy) QAOA objective function is not the best suited for such a task as it does not place a higher \"weight\" on the low-energy tail of the distribution. The conditional value at risk (CVaR) and Gibbs objective functions are recognized as better-suited but depend on hyper-parameters, $\\alpha$ and $\\eta$ respectively, whose values can strongly influence the efficiency of the training. Fixing automatically these hyper-parameters from sound theoretical foundations represents an open question, and connecting these hyper-parameters to the given shot budget $K$ represents another one, both being crucial for QAOA as a sampler. In this article, we propose a method that resolves both problems, which is especially well suited to the Gibbs objective function (we also propose a first application to CVaR but the method is less adapted). It allows one to set $\\eta$ automatically and robustly, at each optimizer call, without any prior knowledge of the problem. The method explicitly considers the given shot budget K and allows one to control the accuracy of the objective function estimator (or equivalently the effective sample size).",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 10,
+      "category": "Other"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35155v1",
+      "title": "Error Bounds and Periodic-Point Approximation in Autonomous Echo State Networks",
+      "link": "https://arxiv.org/abs/2611.35155",
+      "authors": [
+        "Taheer Jooma Abbajee, Keegan Doig Anderson, Muaaz Bhamjee, Maria Vivien Visaya"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "A reservoir computer trained only to predict one step of a dynamical system can be run autonomously by feeding its own prediction back as input. Its multistep predictions then approximate iterates of the map, although the reservoir is never trained on them. We establish explicit bounds on what these predictions inherit from the iterated map. If the reservoir has just received a periodic point of the map, its autonomous prediction one period later returns within a computable distance of that point. A global bound on the multistep prediction error depends on the Lipschitz constant of the map, a sharper local bound depends on the Jacobians along the orbit, and a residual bound shows that a periodic point of the autonomous reservoir is an approximate periodic point of the map. A Lyapunov-rate heuristic defines a practical prediction horizon. We validate the framework on the logistic map, the H\\'enon map, and a time-discretized Lorenz system, with 50 reservoirs per system. No proven bound is violated in 3.5 million admissible checks, whereas a negative control with reduced constants fails in 91% of its checks. The local bound remains informative for 1.8 to 3.3 times as many steps as the median global bound. For the two maps, the periodic orbits of the autonomous reservoir match every true periodic point of period at most four, with none spurious. For the Lorenz system, reservoir orbits of period 16 lie within $8 \\times 10^{-4}$ of the shortest periodic orbit of the discretized flow.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 10,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2611.35049v1",
+      "title": "Absolute or squared shortfalls, or a likelihood? Fitting criteria for value-based sorting compared on small reference sets",
+      "link": "https://arxiv.org/abs/2611.35049",
+      "authors": [
+        "Yuqun Zhou, Yuxi Piao, Fangyuan Shi, Jiufan Wang"
+      ],
+      "date": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "summary": "Given examples of assignments to categories, UTADIS (UTilit\\'es Additives DIScriminantes) derives an additive value function and cut-off points, minimising total absolute underachievement. We consider instead minimising total squared underachievement, or maximising a proportional odds likelihood, for an equivalent value function. A margin is specified from each side of all cut-off points for both UTADIS and the problem with squares. Both use the same tuning range and may have cut-off points subsequently adjusted. A further variant adds ridge penalties to sums of absolute underachievement. Only the form of the value function is common to the likelihood. Results are therefore reported for the overall method. For QS university rankings, 4 other published examples and 6 sets of simulated data, least squares is on average 2.4 points better than UTADIS using 20 references for QS (5 criteria, 4 categories), and up to about 2.8 points better in simulations, without labelling errors. There is no improvement with substantial labelling error, and it is up to 9.2 points worse if 10% of observations are misclassified by 2 or more categories. However, for QS and the additive simulation, whose rules lie within the model family, similar performance is achievable without squaring, using the Chebyshev centre, with little effect from tuning. Adding ridge terms improves the absolute formulation to near best performance, but generally only for the smallest sizes. The proportional odds model, if tuned, is nearly always at least as accurate as least squares. For the smallest problems its superiority over least squares, without tuning, appears in the additive simulation but not for QS. Properties of the sum of squares objective indicate when it approximates least-squares fitting of category centres; this has a simple solution which is inappropriate here, and little improvement is possible with constraints.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 5,
+      "category": "Other"
+    }
+  ]
 }

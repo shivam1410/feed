@@ -8,7 +8,7 @@ date: "2026-11-27"
 score: 50
 guid: "10.1038/d41586-026-03900-8"
 image: ""
-generated: "2026-11-29T21:07:39+05:30"
+generated: "2026-11-30T19:04:20+05:30"
 ---
 
-Rare neurons taken from living humans are giving researchers a new window into the brain. Because the cells come from living people, scientists can test how they behave in their natural environment. This audio long read explores what these precious samples teach us about being human.
+Researchers are using rare neurons taken from living people. They use these cells to test how brain cells behave in their natural environment. Samples like these are hard to get, which makes them especially valuable.

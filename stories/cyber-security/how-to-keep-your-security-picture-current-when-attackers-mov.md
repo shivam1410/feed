@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Fri, 27 Nov 2026 16:02:18 +0530"
-score: 15
+score: 20
 guid: "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
 Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,

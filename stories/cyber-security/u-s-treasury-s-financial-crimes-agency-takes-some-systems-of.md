@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Wed, 25 Nov 2026 18:00:08 +0530"
-score: 65
+score: 45
 guid: "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
 The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in "unauthorized access to a limited subset of its systems," the bureau said on Tuesday. As a precaution, it has taken some systems offline. The bureau collects suspicious activity reports and other Bank Secrecy Act (BSA) filings from banks and other financial

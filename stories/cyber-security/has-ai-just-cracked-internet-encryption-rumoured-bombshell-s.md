@@ -8,7 +8,7 @@ date: "2026-11-26"
 score: 95
 guid: "10.1038/d41586-026-03875-6"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
-A rumoured breakthrough says AI may be about to crack internet encryption. The worry is public-key cryptography, which sits at the heart of commerce, banking and privacy. Scientists are said to be stunned, but the claim is still unconfirmed.
+Rumours say AI-generated algorithms could soon break public-key cryptography. That technology is central to commerce, banking and privacy online. The claim is still a rumour, so treat it with caution.

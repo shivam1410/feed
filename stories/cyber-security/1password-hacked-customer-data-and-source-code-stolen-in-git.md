@@ -8,7 +8,7 @@ date: "Thu, 26 Nov 2026 16:27:25 +0530"
 score: 60
 guid: "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
 Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. "While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a

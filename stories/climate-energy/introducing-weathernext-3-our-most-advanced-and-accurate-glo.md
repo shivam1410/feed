@@ -5,10 +5,10 @@ source: "DeepMind"
 url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3/"
 authors: ["The WeatherNext team"]
 date: "Thu, 03 Sep 2026 15:00:00 +0000"
-score: 80
+score: 75
 guid: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3/"
 image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/WeatherNext3_Title.max-600x600.format-webp.webp"
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
-WeatherNext 3 is now in Search, Gemini, Maps, Google Maps Platform, and Cloud. DeepMind calls it its most advanced and accurate global weather AI model. The text gives no accuracy numbers, so the details stop there. Why it matters: a stronger forecast model reaches people inside tools they already use.
+Google DeepMind has launched WeatherNext 3, its most advanced global weather AI model. It is now available in Search, Gemini, Maps, Google Maps Platform, and Cloud. The text does not list accuracy numbers. People can reach it through tools they already use.

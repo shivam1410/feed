@@ -8,7 +8,7 @@ date: "2026-11-27"
 score: 60
 guid: "10.1038/d41586-026-03800-x"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
-Wernicke's area is known for handling spoken words. Brain recordings show it also makes a crucial contribution to a related thinking task. The finding adds a new role to a well-known part of the brain.
+Wernicke's area is known for processing spoken words. Brain recordings now show it also makes a crucial contribution to a related thinking task. The article does not name that task.

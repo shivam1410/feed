@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Fri, 27 Nov 2026 14:59:30 +0530"
-score: 40
+score: 45
 guid: "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
 Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. "Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed

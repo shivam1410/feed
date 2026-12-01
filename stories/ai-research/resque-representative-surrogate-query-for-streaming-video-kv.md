@@ -1,0 +1,14 @@
+---
+title: "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression"
+category: "AI Research"
+source: "HF Trending Papers"
+url: "https://huggingface.co/papers/2611.41446"
+authors: ["Daehyeon Choi", "Sangwoo Youn", "Chanho Park", "Jaihoon Kim", "Phillip Y. Lee", "Byung-Kwan Lee", "Minhyuk Sung"]
+date: "2026-11-29T19:00:00.000Z"
+score: 33
+guid: "2611.41446"
+image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41446.png"
+generated: "2026-12-01T19:03:48+05:30"
+---
+
+Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representative Surrogate Query), which directly learns reusable queries to preserve information needed by future questions. We define oracle attention as the attention averaged over possible future questions, whose highest-scoring tokens maximize expected attention retention for a fixed cache. Since this oracle is unavailable, ReSQue constructs target attention by averaging question attention for each calibration video and directly optimizes head-level query vectors to match its distribution. Once learned, these queries are reused across videos and compression rounds, scoring cached keys without additional model or scorer-network forward passes. We evaluate ReSQue on three MLLM backbones and four video QA benchmarks. ReSQue achieves the best or tied-best accuracy in 25 of 27 long-video settings. Further analyses demonstrate closer alignment with future-question attention and efficient streaming compression with low recurring computational overhead.

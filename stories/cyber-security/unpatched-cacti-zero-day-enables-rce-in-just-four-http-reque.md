@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Fri, 27 Nov 2026 11:18:20 +0530"
-score: 50
+score: 40
 guid: "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
 Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. "I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server

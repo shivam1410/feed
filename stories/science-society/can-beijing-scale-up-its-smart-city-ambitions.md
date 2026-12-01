@@ -5,10 +5,10 @@ source: "Nature"
 url: "https://www.nature.com/articles/d41586-026-03470-9"
 authors: ["Hepeng Jia"]
 date: "2026-11-25"
-score: 30
+score: 35
 guid: "10.1038/d41586-026-03470-9"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
 The world’s leading science city is testing AI and intelligent transport at scale, but linking data across its innovation hubs remains a challenge.

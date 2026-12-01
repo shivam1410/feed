@@ -8,7 +8,7 @@ date: "Tue, 24 Nov 2026 18:58:21 +0530"
 score: 35
 guid: "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
 A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION, according to Okta's Threat Intelligence team. The cluster, dubbed O-UNC-053, is characterized by the use of voice phishing (aka vishing) attacks to trick targets into entering credentials in phishing pages and approving

@@ -8,7 +8,7 @@ date: "2026-11-27"
 score: 50
 guid: "10.1038/d41586-026-03849-8"
 image: ""
-generated: "2026-11-29T21:07:39+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
 Voters are demanding greater control over this new technology. Political leaders must respond by keeping humans in charge of AI development.

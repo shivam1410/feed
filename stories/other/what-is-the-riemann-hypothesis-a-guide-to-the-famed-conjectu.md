@@ -5,10 +5,10 @@ source: "Nature"
 url: "https://www.nature.com/articles/d41586-026-03854-x"
 authors: ["Davide Castelvecchi"]
 date: "2026-11-25"
-score: 60
+score: 65
 guid: "10.1038/d41586-026-03854-x"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
-The biggest problem in mathematics has to do with a statistical test familiar to scientists.
+The Riemann hypothesis is often called the biggest problem in mathematics. This guide explains it through a statistical test that scientists will already know. The conjecture is famous for how it rules prime numbers.

@@ -5,10 +5,10 @@ source: "DeepMind"
 url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/"
 authors: ["Oran Kelly"]
 date: "Tue, 24 Nov 2026 19:30:00 +0000"
-score: 75
+score: 70
 guid: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/"
 image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Neon_Sign.max-600x600.format-webp.webp"
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
-Google has launched Humanity's First Exam. It tests how reliable large language models are, using 544 prompts. A Kaggle hackathon accompanies the exam. It matters because reliability, not just raw ability, decides whether people can trust what these models say.
+Google has launched Humanity's First Exam, a test of how reliable large language models are across 544 prompts. The launch also includes a Kaggle hackathon focused on LLM reliability. Reliability is hard to judge when every team uses its own tests. A shared test gives everyone the same yardstick for comparing models.

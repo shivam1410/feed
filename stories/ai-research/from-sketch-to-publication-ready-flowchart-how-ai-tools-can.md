@@ -8,7 +8,7 @@ date: "2026-11-25"
 score: 35
 guid: "10.1038/d41586-026-03513-1"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
 The use of generative AI is a practical way to translate hand-drawn scientific diagrams into digital formats without handing over total control, explains Ensar Aydemir.

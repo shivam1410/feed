@@ -5,10 +5,10 @@ source: "Nature"
 url: "https://www.nature.com/articles/d41586-026-03718-4"
 authors: ["Ewen Callaway"]
 date: "2026-11-25"
-score: 65
+score: 60
 guid: "10.1038/d41586-026-03718-4"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
-Special antibodies are bringing an HIV vaccine within reach. They trigger potent immune responses against many diverse HIV strains. That has excited the field, but major hurdles still remain.
+Super antibodies are bringing a powerful HIV vaccine within reach. They produce potent immune responses against diverse HIV strains, which has energized the field. Major hurdles still remain before a vaccine is ready. Progress is real, but the hurdles are the part to watch.

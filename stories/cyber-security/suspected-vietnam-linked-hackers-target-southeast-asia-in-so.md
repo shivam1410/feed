@@ -8,7 +8,7 @@ date: "Fri, 27 Nov 2026 22:06:11 +0530"
 score: 25
 guid: "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
 A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand

@@ -8,7 +8,7 @@ date: "2026-11-25T12:08:12Z"
 score: 55
 guid: "https://www.schneier.com/?p=72967"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
 Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.

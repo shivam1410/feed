@@ -8,7 +8,7 @@ date: "2026-11-26"
 score: 20
 guid: "10.1038/d41586-026-02752-6"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
 Pamela Yeh found it hard to manage grief and the demands of her work. Here are some steps that helped her to ease the burden.

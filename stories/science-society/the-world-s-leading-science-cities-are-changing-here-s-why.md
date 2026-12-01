@@ -8,7 +8,7 @@ date: "2026-11-25"
 score: 25
 guid: "10.1038/d41586-026-03466-5"
 image: ""
-generated: "2026-11-30T19:04:20+05:30"
+generated: "2026-12-01T19:03:48+05:30"
 ---
 
 Nature Index data reveal the cities that are gaining ground in research, as smart technologies transform how urban centres operate and compete for talent.

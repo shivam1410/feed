@@ -8,7 +8,7 @@ date: "2026-11-25"
 score: 55
 guid: "10.1038/s41586-026-11465-9"
 image: ""
-generated: "2026-12-01T19:03:48+05:30"
+generated: "2026-12-02T22:38:48+05:30"
 ---
 
-Researchers describe an in situ redox-converted molecule for all-perovskite tandem solar cells. The source is only the title, so no results, numbers, or methods are given. Anyone following perovskite solar research should check the full paper for the details.
+This paper covers a molecule for all-perovskite tandem solar cells, made by an in situ redox conversion. The excerpt is only the title, so no results are given.

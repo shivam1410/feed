@@ -1,0 +1,14 @@
+---
+title: "Neural Tensor Tomography: implicit neural fields for X-ray scattering of nanostructured materials"
+category: "Chemistry & Materials"
+source: "arXiv (cs.LG)"
+url: "https://arxiv.org/abs/2612.00272"
+authors: ["Luis Barba, Benjamin B\\'ejar, Marianne Liebi"]
+date: "Wed, 02 Dec 2026 00:00:00 -0500"
+score: 25
+guid: "oai:arXiv.org:2612.00272v1"
+image: ""
+generated: "2026-12-02T22:38:48+05:30"
+---
+
+Small- and wide-angle X-ray scattering tensor tomography recovers non-destructively the orientation of nanostructure inside macroscopic samples, such as collagen fibrils in bone. Three barriers limit their routine use. First, the goniometer cannot reach all sample orientations, which leaves a missing wedge that no measurement constrains. Second, dense angular sampling is costly and time-consuming, so the number of projections, and hence the reconstruction quality, is traded against beamtime. Third, existing algorithms do not perform well across samples, and the lack of a ground truth limits an objective comparison. In this paper, we use computer-vision machinery to address these barriers by recasting the reconstruction as the training of an implicit neural field. Neighboring voxels share the parameters of a network, so directions constrained at one voxel inform the unmeasured directions of its neighbors, which mitigates the missing wedge and lets fewer projections suffice. One configuration, with no symmetry assumption, replaces the choice among algorithms. The resulting method, NeTT, matches or improves on all baselines from \texttt{mumott} on three phantoms with ground truth and four experimental datasets, lowers the orientation error on every phantom, also against baselines with tuned regularization, and reaches the best baseline's accuracy with a fraction of the projections.

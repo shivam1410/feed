@@ -5,10 +5,10 @@ source: "Nature"
 url: "https://www.nature.com/articles/d41586-026-03900-8"
 authors: ["Rachel Fieldhouse", "Benjamin Thompson"]
 date: "2026-11-27"
-score: 50
+score: 40
 guid: "10.1038/d41586-026-03900-8"
 image: ""
-generated: "2026-12-01T19:03:48+05:30"
+generated: "2026-12-02T22:38:48+05:30"
 ---
 
-Rare neurons taken from living people are helping researchers study brain cells. They let scientists test how these cells behave in their natural environment.
+Rare neurons taken from living humans are helping researchers test how brain cells behave in their natural environment.

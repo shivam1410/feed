@@ -8,7 +8,7 @@ date: "2026-11-30"
 score: 10
 guid: "10.1038/s41586-026-11319-4"
 image: ""
-generated: "2026-12-01T19:03:48+05:30"
+generated: "2026-12-02T22:38:48+05:30"
 ---
 
 Publisher Correction: Type 2 immune history trains lung macrophages for viral disease tolerance

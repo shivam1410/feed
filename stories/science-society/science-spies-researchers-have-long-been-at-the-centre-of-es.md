@@ -5,10 +5,10 @@ source: "Nature"
 url: "https://www.nature.com/articles/d41586-026-03771-z"
 authors: ["Elizabeth Gibney"]
 date: "2026-11-30"
-score: 40
+score: 30
 guid: "10.1038/d41586-026-03771-z"
 image: ""
-generated: "2026-12-01T19:03:48+05:30"
+generated: "2026-12-02T22:38:48+05:30"
 ---
 
-Researchers have long been at the centre of espionage. Doubt has been cast on recent accusations involving Nvidia. Even so, stealing scientific knowledge has shaped wars, industries and global rivalries for centuries.
+Doubt has been cast on accusations regarding Nvidia, but theft of scientific knowledge has shaped wars, industries and global rivalries for centuries.

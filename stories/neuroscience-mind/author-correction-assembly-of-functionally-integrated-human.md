@@ -8,7 +8,7 @@ date: "2026-11-30"
 score: 12
 guid: "10.1038/s41586-026-11472-w"
 image: ""
-generated: "2026-12-01T19:03:48+05:30"
+generated: "2026-12-02T22:38:48+05:30"
 ---
 
 Author Correction: Assembly of functionally integrated human forebrain spheroids

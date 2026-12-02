@@ -1,0 +1,14 @@
+---
+title: "The Price of Exact Shapley Values: Lower Bounds by Interaction Order, Deterministic Rules, and ArraySHAP"
+category: "AI Research"
+source: "arXiv (cs.LG)"
+url: "https://arxiv.org/abs/2612.00325"
+authors: ["Gonzalo Uribarri, Antonis Matakos"]
+date: "Wed, 02 Dec 2026 00:00:00 -0500"
+score: 15
+guid: "oai:arXiv.org:2612.00325v1"
+image: ""
+generated: "2026-12-02T22:38:48+05:30"
+---
+
+Shapley values explain a prediction by giving each feature its share, but exact values take the model's output on all $2^n$ coalitions of $n$ features. Far fewer suffice when only small groups of features interact, as in shallow boosted trees. We determine how few. For every method that sees the model through coalition values, even an adaptive one, exact Shapley values need about $n^2/2$ evaluations when at most three features interact and $n^2$ when at most four; exact pairwise interaction indices cost what values cost one order higher. Closed-form rules on the coalitions with few features present or few absent attain these bounds within a factor $1+O(1/n)$. Adding one orthogonal array, a fixed table of balanced coalitions, gives ArraySHAP, deterministic and exact when at most four features interact. When larger groups interact, its squared error at equal cost was 2.8 to over 3,000 times smaller than for the best of 13 sampling and regression estimators in all 32 tabular settings, up to 101 features, and 6.7 and 2.0 times smaller for a text and an image classifier. The same evaluations give pair interaction indices with 8 to 740 times smaller squared error than shapiq's best estimator. Open-source code is available.

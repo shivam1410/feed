@@ -5,10 +5,10 @@ source: "Nature"
 url: "https://www.nature.com/articles/d41586-026-03881-8"
 authors: ["Holly Else"]
 date: "2026-12-02"
-score: 40
+score: 45
 guid: "10.1038/d41586-026-03881-8"
 image: ""
-generated: "2026-12-02T22:38:48+05:30"
+generated: "2026-12-03T19:04:10+05:30"
 ---
 
-Unreviewed papers posted online, called preprints, are surging. Some researchers argue they are the future of science. The article asks how science will deal with the deluge. The source is a single sentence, so there is little more to say.
+Preprints, which are unreviewed papers posted online before peer review, are surging in number. Some researchers argue these unreviewed manuscripts are the future of science. The open question is how the system will cope with the flood.

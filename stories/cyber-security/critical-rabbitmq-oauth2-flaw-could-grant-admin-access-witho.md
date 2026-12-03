@@ -8,7 +8,7 @@ date: "Mon, 30 Nov 2026 17:53:02 +0530"
 score: 40
 guid: "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
 image: ""
-generated: "2026-12-02T22:38:48+05:30"
+generated: "2026-12-03T19:04:10+05:30"
 ---
 
 A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a

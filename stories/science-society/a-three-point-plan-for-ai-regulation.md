@@ -5,10 +5,10 @@ source: "Schneier on Security"
 url: "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html"
 authors: ["Bruce Schneier"]
 date: "2026-12-01T12:02:56Z"
-score: 40
+score: 45
 guid: "https://www.schneier.com/?p=73040"
 image: ""
-generated: "2026-12-02T22:38:48+05:30"
+generated: "2026-12-03T19:04:10+05:30"
 ---
 
-Two authors argue that Democrats still lack a compelling AI plan, even after this month's elections showed voters want change. They say AI is a primary force behind both economic disruption and political corruption. The essay first ran in The Guardian. This excerpt cuts off before the three-point plan itself.
+This essay, co-written with Nathan E. Sanders and first published in The Guardian, argues Democrats lack a compelling AI policy plan. The authors say this month's elections showed voters demand change. They also argue AI is a primary force behind economic disruption and political corruption. That makes the missing plan a real problem. The excerpt cuts off before the three points.

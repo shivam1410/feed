@@ -8,7 +8,7 @@ date: "Fri, 27 Nov 2026 17:19:34 +0530"
 score: 40
 guid: "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
 image: ""
-generated: "2026-12-02T22:38:48+05:30"
+generated: "2026-12-03T19:04:10+05:30"
 ---
 
 Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool ("snipp.codes-team[.]com"), from where a Microsoft-signed installer called "Snipping-Tool.exe" is

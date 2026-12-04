@@ -5,10 +5,10 @@ source: "Schneier on Security"
 url: "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html"
 authors: ["Bruce Schneier"]
 date: "2026-11-25T12:08:12Z"
-score: 42
+score: 55
 guid: "https://www.schneier.com/?p=72967"
 image: ""
-generated: "2026-12-03T19:04:10+05:30"
+generated: "2026-12-04T19:04:14+05:30"
 ---
 
 Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.

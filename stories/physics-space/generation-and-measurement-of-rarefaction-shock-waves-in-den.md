@@ -5,10 +5,10 @@ source: "Nature"
 url: "https://www.nature.com/articles/s41586-026-11310-z"
 authors: ["Piero Colonna", "Chandrasekhar Medipati", "Bertrand Mercier"]
 date: "2026-12-02"
-score: 60
+score: 55
 guid: "10.1038/s41586-026-11310-z"
 image: ""
-generated: "2026-12-03T19:04:10+05:30"
+generated: "2026-12-04T19:04:14+05:30"
 ---
 
-Experiments with dense siloxane vapour have directly shown rarefaction shock waves. Nonclassical gas dynamics theory predicts these waves, and the results back that theory up. The authors suggest the work could open doors for new energy and industrial technologies. The text is brief, so the methods aren't described.
+Experiments with dense siloxane vapour provide direct evidence of rarefaction shock waves, validating nonclassical gas dynamics theory and opening possibilities for innovative energy and industrial technologies.

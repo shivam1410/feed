@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Mon, 30 Nov 2026 21:32:56 +0530"
-score: 35
+score: 25
 guid: "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
 image: ""
-generated: "2026-12-03T19:04:10+05:30"
+generated: "2026-12-04T19:04:14+05:30"
 ---
 
 A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in

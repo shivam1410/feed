@@ -8,7 +8,7 @@ date: "2026-11-30T12:03:55Z"
 score: 30
 guid: "https://www.schneier.com/?p=73022"
 image: ""
-generated: "2026-12-03T19:04:10+05:30"
+generated: "2026-12-04T19:04:14+05:30"
 ---
 
 This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that "Technology is neither good nor bad; nor is it neutral." This is certainly true of AI. It can support human agency. It can also diminish human agency. How much of each comes to pass depends on the affordances of the technology, but mostly on the economic system in which it is embedded. In my book " Rewiring Democracy...

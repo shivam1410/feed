@@ -5,10 +5,10 @@ source: "Nature"
 url: "https://www.nature.com/articles/d41586-026-03613-y"
 authors: ["Carel IJsselmuiden", "Elizabeth Lutge"]
 date: "2026-12-02"
-score: 45
+score: 35
 guid: "10.1038/d41586-026-03613-y"
 image: ""
-generated: "2026-12-03T19:04:10+05:30"
+generated: "2026-12-04T19:04:14+05:30"
 ---
 
-Clinical trials take place where resources are, not where diseases are. Participation is biased towards high-income countries. That affects how well the results apply to other populations, along with health equity and the development of research systems.
+Trials mostly happen where the resources are, not where the diseases are. Participation leans toward high-income countries. The text says this affects how well results generalize, so findings may not carry over to other populations. It also touches health equity and the development of research systems.

@@ -5,10 +5,10 @@ source: "HF Trending Papers"
 url: "https://huggingface.co/papers/2612.02332"
 authors: ["Weihao Tan", "Zhiyuan Hu", "Bairen Yi", "Longtao Zheng", "Yuze Ma", "Wentao Zhang", "Liyuan Tan", "Rundong Wang", "Huihui Li", "Qi Xiong", "Rui Huang", "Hongnan Ma", "Siyuan Li", "Xinrun Wang", "Bo An", "Mengyue Yang", "Yingtian Zou"]
 date: "2026-11-30T19:00:00.000Z"
-score: 65
+score: 60
 guid: "2612.02332"
 image: "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02332.png"
-generated: "2026-12-04T19:04:14+05:30"
+generated: "2026-12-06T19:58:33+05:30"
 ---
 
 We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this two-timescale memory over arbitrarily long sessions while running in real time on a single consumer-grade RTX 5090 GPU shared with the game. Trained on over 10,000 hours of gameplay across 134 games, Lumine 2 is, to our knowledge, the first agent to complete the entire main storylines of modern AAA games, finishing Cyberpunk 2077 in 23.7 hours and Marvel's Spider-Man 2 in about 23 hours. Starting from a fresh account, it completes the Mondstadt storyline of Genshin Impact in 14.3 hours. Notably, it also completes the main storyline of the Cyberpunk 2077: Phantom Liberty expansion, which was never seen during training. Beyond these titles, Lumine 2 delivers strong performance and makes hours of meaningful progress across more than 30 additional games spanning diverse genres, including World of Warcraft, Black Myth: Wukong, The Witcher 3, Diablo IV, and Death Stranding 2, as well as unseen titles such as Honkai: Star Rail and Phantom Blade Zero. Our analysis shows that low-level control is no longer the primary bottleneck; instead, recurring failures point to multimodal memory and in-context learning as the next frontier. We openly release the model weights, gameplay data, training recipe, and inference engine as a shared foundation toward multimodal intelligence living in continuous worlds.

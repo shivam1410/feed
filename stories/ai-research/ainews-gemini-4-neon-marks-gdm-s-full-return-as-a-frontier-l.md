@@ -5,10 +5,10 @@ source: "Latent Space"
 url: "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"
 authors: ["swyx .ai"]
 date: "Wed, 25 Nov 2026 04:29:07 GMT"
-score: 85
+score: 80
 guid: "urn:latent-space:post:post_d721d443-2cdb-44ba-8da8-666b8311df8b"
 image: ""
-generated: "2026-12-04T19:04:14+05:30"
+generated: "2026-12-06T19:58:33+05:30"
 ---
 
-Google DeepMind is back in the frontier race, or at least people are saying so. Three months ago, after senior departures and weak Gemini 3 progress, many had written it off. Now apologies are being issued, and Gemini 4 Neon is the talk of the town. The newsletter highlights Neon's unusually strong breakout in adoption. It gives no adoption numbers, and the writer doubts the buzz is a coordinated campaign. Why it matters: a lab's comeback changes who people expect to lead next.
+Google DeepMind was written off as a frontier lab about three months earlier. That followed key departures and disappointing Gemini 3 progress. Now Gemini 4 Neon is the talk of the town, with a strong breakout trend in adoption. The newsletter says the buzz probably isn't a coordinated campaign, since the names it features can't be bought.

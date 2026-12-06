@@ -8,7 +8,7 @@ date: "2026-12-02"
 score: 8
 guid: "10.1038/s41586-026-11447-x"
 image: ""
-generated: "2026-12-04T19:04:14+05:30"
+generated: "2026-12-06T19:58:33+05:30"
 ---
 
 Author Correction: Virus reactivation in acute and long COVID-19

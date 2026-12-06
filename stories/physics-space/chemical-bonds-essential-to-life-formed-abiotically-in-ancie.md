@@ -5,10 +5,10 @@ source: "Nature"
 url: "https://www.nature.com/articles/d41586-026-03611-0"
 authors: ["Valentine Megevand", "Sylvain Bernard"]
 date: "2026-12-02"
-score: 55
+score: 50
 guid: "10.1038/d41586-026-03611-0"
 image: ""
-generated: "2026-12-04T19:04:14+05:30"
+generated: "2026-12-06T19:58:33+05:30"
 ---
 
-The discovery of simple compounds, known as phosphoesters, in samples collected from an asteroid has far‑reaching implications for the origin of life.
+Scientists found simple compounds called phosphoesters in samples from an asteroid. These are chemical bonds essential to life. The finding suggests they can form without biology, in ancient celestial bodies. That has far-reaching implications for how life began.

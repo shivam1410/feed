@@ -8,7 +8,7 @@ date: "2026-12-02"
 score: 35
 guid: "10.1038/d41586-026-03686-9"
 image: ""
-generated: "2026-12-04T19:04:14+05:30"
+generated: "2026-12-06T19:58:33+05:30"
 ---
 
-Plants depend on microbes to get nutrients such as nitrogen. A new finding shows a fungus and a bacterium together boost plant growth when nitrogen is scarce. Yet the two stay rivals. It is a neat example of partners that still compete underground.
+Plants depend on microbes for nutrients like nitrogen. Now a fungus and a bacterium have been seen teaming up to boost plant growth when nitrogen runs short. Yet the two stay rivals. That mix of cooperation and conflict, happening below ground, is what makes it striking.

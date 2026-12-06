@@ -8,7 +8,7 @@ date: "2026-12-02"
 score: 40
 guid: "10.1038/d41586-026-03433-0"
 image: ""
-generated: "2026-12-04T19:04:14+05:30"
+generated: "2026-12-06T19:58:33+05:30"
 ---
 
-A molecular version of an Archimedes screw can conduct electricity in a surprising way. When an electric current is applied, the molecule rotates in a direction set by the voltage. That rotation boosts its electrical conductance. The machine also works in reverse, where fluid flow can make it spin.
+Rotation of a machine known as an Archimedes screw can cause fluid to flow; conversely, a fluid stream can induce its rotation. When an electric current is applied to a molecular version of an Archimedes screw, the molecule rotates in a voltage-dependent direction, and this rotation enhances electrical conductance.

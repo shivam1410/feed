@@ -5,10 +5,10 @@ source: "Nature"
 url: "https://www.nature.com/articles/d41586-026-03685-w"
 authors: ["Steven D. Allison"]
 date: "2026-12-02"
-score: 50
+score: 48
 guid: "10.1038/d41586-026-03685-w"
 image: ""
-generated: "2026-12-04T19:04:14+05:30"
+generated: "2026-12-06T19:58:33+05:30"
 ---
 
-Permafrost is melting in the Arctic, but the microbes in thawed soils are staying stable. Their communities are not shifting much even as temperatures rise. That matters because these microbes have consequences for greenhouse-gas emissions.
+Permafrost is melting, but microbial communities in thawed soils are remaining stable as temperatures rise, with consequences for greenhouse-gas emissions.

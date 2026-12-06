@@ -8,7 +8,7 @@ date: "2026-12-02"
 score: 40
 guid: "10.1038/s41586-026-11343-4"
 image: ""
-generated: "2026-12-04T19:04:14+05:30"
+generated: "2026-12-06T19:58:33+05:30"
 ---
 
-An analysis of polymer topology, meaning the shape of polymer networks, shows enzymes take these networks apart in a shape-dependent way. The mechanism could inspire synthetic catalysts that copy the process. The text is technical and gives no numbers.
+Enzymes take apart polymer networks, and the way they do it depends on the network's topology, or shape. The study analyzes that topology and explains the mechanism. That mechanism informs efforts to mimic the process in synthetic catalysed systems.

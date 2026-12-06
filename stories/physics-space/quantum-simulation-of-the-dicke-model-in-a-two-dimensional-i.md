@@ -8,7 +8,7 @@ date: "2026-12-02"
 score: 40
 guid: "10.1038/s41586-026-11346-1"
 image: ""
-generated: "2026-12-04T19:04:14+05:30"
+generated: "2026-12-06T19:58:33+05:30"
 ---
 
 A two-dimensional crystal of approximately 100 trapped ions realizes the Dicke model, providing a scalable platform to study nearly unitary, non-equilibrium light–matter dynamics and explore entangled states for next-generation quantum sensors.

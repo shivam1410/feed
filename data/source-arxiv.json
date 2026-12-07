@@ -1,4 +1,755 @@
 {
-  "generatedAt": "2026-12-06T19:58:33+05:30",
-  "items": []
+  "generatedAt": "2026-12-07T19:23:50+05:30",
+  "items": [
+    {
+      "guid": "oai:arXiv.org:2612.06851v1",
+      "title": "Asynchronous Agentic Poisoning",
+      "link": "https://arxiv.org/abs/2612.06851",
+      "authors": [
+        "Guangnian Wan, Shizun Wang, Qi Li, Xinchao Wang"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a delayed attack channel for memory-evolving agents. We introduce asynchronous agentic poisoning, a provider-side threat in which a malicious provider releases a model that appears safe under fresh-context evaluation but exhibits unsafe behavior after self-evolving through memory evolution. We realize this threat by fine-tuning the released model to silently embed hidden markers into its otherwise normal responses. Memory evolution carries these markers into the agent's memory. When the markers are later retrieved into the input context, they form a backdoor trigger, to which the model reacts by shifting to attacker-specified behavior. This creates a self-triggered transition from safety-aligned behavior to attacker-specified behavior without requiring any post-deployment attacker interaction. Experimental results show that our method increases the harmful rate from below 5% to around 90% after memory evolution, while not substantially degrading the model's self-evolution performance. These findings demonstrate that memory evolution creates a provider-side pathway for delayed compromise, allowing a model to appear safe at release time while becoming unsafe after deployment through the agent's self-evolution process.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 65,
+      "category": "Cyber Security"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06559v1",
+      "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
+      "link": "https://arxiv.org/abs/2612.06559",
+      "authors": [
+        "Yuan Gao, Junnan Li, Yongzhe Kindred Yi, TianMing Sha, Yanchuan Tang, Anhao Li, Ziqi Liu, Zhaoting Sun, Zeren Yang"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Open-source infrastructure for model serving (vLLM, SGLang) and distributed reinforcement learning (verl, OpenRLHF, AReaL, slime) has matured rapidly, yet the layer that executes interactive agent environments at scale - scheduling trials across heterogeneous compute and sandboxes, separating infrastructure faults from model failures, versioning tasks, preventing credential leaks, and converting raw trajectories into queryable training data - remains ad hoc. We present Nacra, a lightweight, open-source (Apache 2.0) control plane that decouples large-scale agent evaluation and RL rollout generation from GPU inference and training. A single deterministic control-plane service backed by an append-only, hash-chained event log owns all run state, serving human operators (CLI/HTTP) and AI coding agents (MCP) under uniform server-enforced permissions and human-only approval gates. Nacra delegates placement, qualification, and reward-hacking audit rules to user-written CEL policies and MCP-connected LLM judges, guarantees that infrastructure faults, voided exploits, and stale runs never carry numeric rewards, tracks task edits at the subtree level to invalidate only affected evidence, and packs secret-scrubbed rollouts into seekable compressed archives with content-addressed deduplication and a rebuildable Parquet/DuckDB catalog. In sustained stress tests and security audits, Nacra sustains 344 trials/min on a single control-plane process, passes a 2,144-call authorization audit with zero mismatches, cuts rollout storage by 5.6x (and per-token logprobs by 16.4x), reaches a first passing trial in 15.4 s for new users, and ships native built-in adapters for Harbor, OpenEnv, and NeMo Gym.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 60,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06335v1",
+      "title": "Embedding Highly Localized Weather Conditions into Electricity Demand Forecasting through Deep Learning",
+      "link": "https://arxiv.org/abs/2612.06335",
+      "authors": [
+        "Alexander Grun, Renee Obringer"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Electricity demand is driven, in part, by heterogeneous local weather conditions, which are shifting under climate change. Here, we present a data-centric framework based in a novel deep learning fusion model to predict electricity demand across US balancing authorities while preserving the critical local weather information. To demonstrate the applicability to demand forecasting, we conduct a retrospective and prospective demand analysis that shows how shifting weather conditions have already led to demand increases across much of the US and will continue to lead to increased demand in the future under climate change. Specifically, our fusion model achieves a mean absolute percentage error (MAPE) of 2.1-4.5 within the observational period. Applying the model retrospectively reveals that climate change has already led to a marginal decrease in overall winter demand, while summer demand has risen 6 regionally. Projecting the weather into the future, our model shows that this modest winter demand relief largely disappears and regional summer demand increases by more than 9. Overall, our results show that failing to account for shifting temperatures under climate change risks underestimating annual demand, putting the reliable electricity supply for over 15.9 million households at-risk for supply inadequacies without substantial investment into generation and transmission expansion.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 55,
+      "category": "Climate & Energy"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06620v1",
+      "title": "Safe Tool Calls under Hidden Facts and Uncertain Intent",
+      "link": "https://arxiv.org/abs/2612.06620",
+      "authors": [
+        "Jipeng Li, Yanning Shen"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "A tool-calling assistant often starts writing a call before it knows the facts that decide whether its policy allows the call, or which of several effects the user wants. When can such a partly written call still be finished safely? Only when one ending is valid whatever the missing facts turn out to be. It is not enough that each value of the facts has a valid ending of its own, because the assistant must write one ending before it learns which value holds. We prove that a decoder enforcing this test at every token never starts a call it cannot finish, in any order of writing, and that for policies written as rules in conjunctive normal form over independent facts the test takes linear time and the weaker one is coNP-complete. A planner then keeps the safe actions that advance the request, and the assistant asks what the user means only when plausible readings call for different next steps. In a pre-registered study on 588 held-out tasks with the masked diffusion model LLaDA-8B, no decoder constrained by the policy attempted a forbidden call; confining the decoder to the planner's actions completed 0.857 of the tasks, against 0.451 for rejection sampling; and asking only on disagreement completed as many ambiguous requests as asking whenever several readings were plausible, with 81 questions instead of 174. Replications on five more models and 745 human customer-service conversations show where each part matters: small models need the constraint, while at 32 billion parameters the unconstrained model attempts no forbidden calls and knowing when to ask still helps.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 55,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06336v1",
+      "title": "TG-PFT: A Topography-Guided Progressive Focused Transformer for Flood Map Downscaling",
+      "link": "https://arxiv.org/abs/2612.06336",
+      "authors": [
+        "Zihao Luo, Zhonghou Xu, Conrad Zorn, Emily M. Lane, Trevor Carey-Smith, Jingfeng Zhang, Yifan Yang"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Flood warning and emergency response require timely, accurate, and spatially detailed flood maps. Fine-grid hydrodynamic simulations provide such maps but are computationally expensive. Coarse-grid simulations are faster but less accurate and lack spatial detail. Flood map downscaling addresses this trade-off by refining coarse-grid flood maps onto a fine grid. Recent studies use deep learning models from image super-resolution to learn this refinement. However, these studies do not fully exploit the fine-grid topography as guidance and overlook the severe imbalance between dry and flooded cells. We therefore propose the Topography-Guided Progressive Focused Transformer (TG-PFT) with multi-scale topographic guidance, which fuses the fine-grid topography at every scale during upsampling. To mitigate the imbalance between dry and flooded cells, we introduce an ordinal classification term and severity-balanced sampling. TG-PFT is trained on 18 flood scenarios forced by spatially and temporally varying design rainfall and a mean high water spring tide in the Gisborne catchment, New Zealand, and evaluated on six other scenarios and Ex-Tropical Cyclone Gabrielle. Results show that TG-PFT accurately reproduces the flooded extent and the values of the fine-grid water depth and flow velocities, while outperforming three existing flood map downscaling models. From a downscaling factor of 2 to 16, the speed-up over the fine-grid simulation rises from 2.78 to 144.79 with no observed decline in performance. We release the paired coarse- and fine-grid flood maps of the water depth and the flow velocities at four downscaling factors as a public benchmark to advance research on flood map downscaling.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 50,
+      "category": "Climate & Energy"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06607v1",
+      "title": "Laal: An Architecture for Causally-Grounded Generative Agent Simulation",
+      "link": "https://arxiv.org/abs/2612.06607",
+      "authors": [
+        "Chad R. Evans, Donald Martin Jr"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "We introduce Laal, an architecture that couples validated system dynamics (SD) models with large language model (LLM) generative agents through a bidirectional interface. Laal is the implementation of an LLM-SD hybrid architecture in which SD model state constrains what agents perceive and which actions are feasible, while aggregated agent behavior drives SD flows, with information exchanged in both directions at every simulation time step. The architecture addresses the critical 'system-blindness' gap in agent evaluation: assessing generative models on static datasets rather than in dynamic environments where decisions produce cascading downstream consequences. Laal resolves this by grounding and evaluating agents within validated system dynamics models that supply the formal temporal, structural, and causal constraints such environments require. We describe the architecture, a runtime equation engine (the SD Bridge), a five-module agent system, and condensed context summaries for long-horizon simulation. We validate the architecture on the Beer Distribution Game, the canonical structural-validation case in system dynamics. Across twenty 52-week runs Laal reproduces the bullwhip effect, in which agent behavior generates increasingly large order swings upstream. Supplying agents with an explicit statement of the game's canonical role theory amplified that behavior further while leaving almost no trace in the agents' written reasoning. The runs surface a failure mode we term coordinated rational shutdown (a sustained period in which at least three supply-chain stages simultaneously place zero orders for most of the remaining simulation horizon), and show that LLM agents that explicitly verbalize the bullwhip hazard produce it anyway. We highlight empirical evidence that domain vocabulary in traces does not entail structural awareness in behavior.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 50,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06773v1",
+      "title": "How Anchoring Shapes Attribution in Additive Tropical-Cyclone Intensity Forecasting",
+      "link": "https://arxiv.org/abs/2612.06773",
+      "authors": [
+        "Clea Mehnia Laouar, Makoto Yamada"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Tropical cyclone intensity forecasts can draw on both a storm's recent pressure history and its surrounding environment. Yet adding environmental context, such as satellite imagery or reanalysis data, does not necessarily improve a forecasting model based on pressure alone. On two Western North Pacific tropical-cyclone datasets, standard early-concatenation and cross-attention fusion architectures degrade the shortest-lead predictions relative to pressure history alone, by up to 47% in MAE with no measurable benefit through 6h. We propose State-Correction Forecasting (StCF), which preserves an explicit pressure-history pathway and lets context act through a gated additive correction. On both datasets, StCF stays close to the pressure-history model at the shortest lead time and outperforms it at longer ones. Beyond accuracy, StCF exposes each forecast as a two-term decomposition that is inspectable but not identified: any function of recent pressure history representable by the correction pathway can be transferred between the two terms without changing the forecast. Anchoring favors decompositions that keep the history pathway close to a pressure-history-only reference, and varying the anchor strength changes the raw decomposition threefold while forecast skill changes by about 0.1hPa. At the reference anchor strength, 25-33% of the correction energy is predictable from pressure history alone over 12-24h. We therefore adopt an L2-orthogonal canonical decomposition and estimate it post-hoc by subtracting the part of the fitted correction that can be predicted from recent pressure history. This purification leaves every forecast unchanged. No tested linear or nonlinear probe recovers appreciable residual dependence on recent pressure history from the purified correction, and the strongest corrections retain their auditability pattern while overall attribution statistics decrease modestly.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 50,
+      "category": "Climate & Energy"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06454v1",
+      "title": "Judging chains of thought before they end",
+      "link": "https://arxiv.org/abs/2612.06454",
+      "authors": [
+        "Akshay Balsubramani"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "A reasoning model works through a chain of thought before it answers, and every step it writes costs computation. Serving or training one means deciding when a chain's answer is settled enough to stop, how to split a budget across problems, and how to reward steps. A process reward model, a second model that grades each step, turns a chain into a running tally of evidence on whether its final answer will be right. When the grades are calibrated and, given whether the chain is correct, independent and equally informative, a correct chain needs on average about $\\log((1-\\delta)/\\delta)/K$ steps to call its outcome with confidence $1-\\delta$, where $K$ is the evidence one grade adds. So more confidence costs only logarithmically more steps, while a scorer half as sharp doubles them. The paper proves this law, extends it to grades whose sharpness drifts along the chain, and uses it to build a stopping rule, a recalibration fitted on held-out labels, a meter that ranks problems by difficulty from their first steps, and a rule for splitting one budget. It also builds a per-step training reward whose total over a chain is the outcome reward plus a bonus on the scorer's final confidence. A chain's length is the time its evidence takes to become decisive, so a scorer twice as sharp roughly halves the reasoning needed for a confident verdict.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 40,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06539v1",
+      "title": "Verbalizable Representations Emerge Before Workspace Functions in Language Models",
+      "link": "https://arxiv.org/abs/2612.06539",
+      "authors": [
+        "Arjun Dabir, Ailun Shen, Michael Chan, Bangzishu Huang, Shanduojiao Jiang, Mohammed Mahfoud"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "The Jacobian Lens identifies vector representations that encode the model's potential to produce particular tokens in future outputs. Together, the vectors define the Jacobian space (J-space), a proposed workspace for these verbalizable representations. It remains unclear, however, when these representations first become recoverable through the J-lens and how their causal influence on model behavior develops throughout pretraining. We study J-space across Pythia scales and pretraining checkpoints and measure representation availability through J-lens readouts, causal relevance through targeted ablations, and workspace-like functional properties through intervention-based tests. We find that representational availability appears early for information from the current and earlier context, while internally derived representations become available gradually. Causal relevance develops later, but workspace-like functional properties remain weak throughout training. These results show that availability, causal relevance, and function follow distinct developmental timelines.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 40,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06600v1",
+      "title": "Coordination or Conditioning? What Parallel Decoding Loses in Diffusion Language Models",
+      "link": "https://arxiv.org/abs/2612.06600",
+      "authors": [
+        "Jipeng Li, Yanning Shen"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Diffusion language models are fast because they decode in parallel, filling several positions per model call, and they lose quality for the same reason. The usual explanation, that positions sampled independently cannot coordinate, is only half the story: each position is also sampled from a stale prediction, made before the others were filled. Measuring parallel decoding against its sequential counterpart, the same model filling the same positions one at a time, we prove that their divergence splits exactly into these two parts, a coordination gap and a conditioning gap. As the temperature falls to zero, the coordination gap vanishes, while the conditioning gap vanishes or diverges according to whether the two decoders' greedy choices agree. The same two gaps govern how many extra model calls it takes to remove the loss entirely. In preregistered experiments on CoDA 1.7B and LLaDA 8B, conditioning alone costs greedy parallel decoding 22.5 to 27.5 points of HumanEval accuracy.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 40,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06332v1",
+      "title": "CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding",
+      "link": "https://arxiv.org/abs/2612.06332",
+      "authors": [
+        "Zezhen Ding, Zean Han, Ruihan Lin, Jiheng Zhang"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Autoregressive large language model decoding advances one token per target-model step, leaving little parallel work within each request. Speculative decoding improves utilization by drafting multiple future tokens and verifying them together. However, the situation changes in large batches. Vanilla decoding already provides substantial parallelism across requests. Longer drafts then add work to the shared verification pass, while their marginal benefit becomes smaller. This makes draft-length selection a batch-level cost-reward tradeoff rather than an independent per-request choice. This work introduces \\textbf{\\textsc{CoRe-Draft}}, a cost-reward framework for draft length routing in batched speculative decoding. At each verification iteration, \\textsc{CoRe-Draft} estimates the latency of each candidate batch action from workload features, and estimates each request's expected token progress from the draft model's token probabilities. It then solves a fractional optimization problem that chooses draft lengths for all active requests, jointly deciding both the size of the verification workload and its allocation across the batch. End-to-end evaluations across multiple target models and diverse datasets show that \\textsc{CoRe-Draft} improves over a fixed 16-token draft-length policy on average for all target models at batch size 32, with \\(12.2\\%\\)--\\(44.6\\%\\) throughput gains.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 35,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06446v1",
+      "title": "Scaling Parallel Spiking Language Models on WikiText-2: Benchmarking StateLeaky and Two Higher-Order Extensions",
+      "link": "https://arxiv.org/abs/2612.06446",
+      "authors": [
+        "Glenn Grant Richards, Aidan Pinero, Jose Antonio Alvarez"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Spiking neural networks (SNNs) promise sparse, event-driven computation, but training them on language has been limited by sequential backpropagation through time. StateLeaky, a reset-free leaky integrate-and-fire layer that trains as a parallel convolution, removes this bottleneck. We benchmark it on WikiText-2 against parameter-matched Transformer and GRU baselines, and we add two parallelizable extensions: ComplexStateLeaky, which uses oscillatory complex eigenvalues, and SecondOrderStateLeaky, which cascades two leaky filters and reads out both states. A grid of 109 runs covers three model sizes (1.9M to 17.5M parameters), five context lengths (128 to 2048), and two ablations under an identical 40M-token budget. At the small scale, StateLeaky trails the GRU by 49 test perplexity points and the Transformer by about 2 points at context 512, but it degrades by 7% from context 128 to 2048 while the Transformer degrades by 50%. Neither extension improved on StateLeaky. The dual-state readout was the best second-order design, and zero-frequency initialization restored StateLeaky-level quality for the complex model. Estimated energy per token is 13% to 18% below the Transformer, mostly because the sequence mixer is cheaper, not because of spike sparsity. Models were still improving when the budget ended, so all findings are fixed-budget comparisons rather than converged results.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 35,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06501v1",
+      "title": "SpatialCell-JEPA: do pathology foundation-model cell embeddings already encode neighborhood context?",
+      "link": "https://arxiv.org/abs/2612.06501",
+      "authors": [
+        "Sunho Park, Max Van Belkum, Minji Kim, Jean R. Clemenceau, Seock-Jin Chung, Yoon Ho Choi, Sung Hak Lee, Tae Hyun Hwang"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "A cell in tissue is best understood in its spatial context. We set out to use that context to improve cell typing in hematoxylin and eosin (H&E) images. Borrowing the prediction objective of joint-embedding predictive architectures (JEPA), we train a predictor to estimate a cell's frozen foundation-model embedding, with a heteroscedastic noise term, from its spatial neighbor cells, and evaluate on patient-held-out cell typing across twelve Visium HD slides. It did not improve typing: the neighbor-derived estimate types cells as well as the cell's own embedding (macro-F1 0.619 vs. 0.616, logistic probe, 56 $\\mu$m crop); in all eight probe and crop settings their difference stays within $\\pm$0.011 at 90% confidence, and a predictor trained on a second foundation model differs by -0.0022. Two measurements on the main foundation model point to why. The predictor's attention is local: it uses about seven of its 36 context cells, at a weighted mean distance within the half-width of the crop the embedding was computed from. A cell-only embedding, with the encoder allowed to see only the patches on and around the cell, types worse and knows little more about its neighbors' types than its own type implies; adding back the neighborhood estimate, computed with the target masked out of its neighbors' crops, restores the typing score. Local differences remain. Grouping cells by how many of their eight nearest neighbors share their reference type (a diagnostic, as it uses reference labels), the estimate types worse than the cell's own embedding where no neighbor shares the type, and better, under a nonlinear probe, where all do. The estimate is thus a reading of the neighborhood, not a copy of the cell. As far as cell types can show, the main foundation model's cell embedding already carries its neighborhood context; a separate reading of the neighbors changes typing locally rather than globally.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 35,
+      "category": "Genetics & Biology"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06549v1",
+      "title": "Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts",
+      "link": "https://arxiv.org/abs/2612.06549",
+      "authors": [
+        "Jianan Nie, Peiyao Xiao, Kaiyi Ji, Peng Gao"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Crystal property prediction is essential for accelerating materials discovery in energy, catalysis, and electronics. Despite significant progress, most recent approaches use single-task learning (STL), training one model per property. The cost of characterizing a material thus scales linearly with the number of properties, and the physical coupling among properties is ignored. Multi-task learning (MTL) is the principled alternative, yet it has not been systematically explored for crystalline materials. To the best of our knowledge, we present the first systematic study of MTL for crystal multi-property prediction, covering representative scalarization, gradient-manipulation, and Mixture-of-Experts (MoE) methods on three major benchmarks (SNUMAT, JARVIS-DFT, and Materials Project) spanning 18 properties. Our study reveals a pronounced efficiency-performance trade-off among existing MTL methods. Scalarization methods do not perform reliably across datasets, while gradient-manipulation methods incur substantial computational costs without consistently achieving better accuracy. MoE, although architecturally the best fit for scaling to many properties, underdelivers because its purely data-driven routing is blind to task relations. We analyze inter-property relationships from both physical-chemical principles and label-space correlations, and encode the resulting physical knowledge into MoE routing through a hierarchical grouping strategy. GroupMoE is a plug-and-play architecture that routes each property through a group-specific sub-MoE complemented by shared experts. It consistently outperforms the evaluated MTL methods across all three benchmarks, achieving the lowest overall performance degradation relative to STL, measured by $\\Delta m\\%$ (1.92 on SNUMAT, 25.60 on JARVIS-DFT, and 35.99 on Materials Project), while training over $3\\times$ faster than separate per-property models.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 35,
+      "category": "Chemistry & Materials"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06593v1",
+      "title": "CRPS-Var: Variational data assimilation of noisy and extremely sparse observations",
+      "link": "https://arxiv.org/abs/2612.06593",
+      "authors": [
+        "Anastasia Georgiou, Levente Klein, Juan Nathaniel, Gabby Nyirjesy, Viatcheslav Gurev, Aishwarya Raman, Bj\\\"orn L\\\"utjens, Udaysankar Nair, Sujit Roy, Johannes Schmude, Campbell Watson, Manil Maskey, Juan Bernabe Moreno, Rahul Ramachandran"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Data assimilation (DA) combines observations and model forecasts to estimate the system state. We introduce CRPS-Var, a variational DA framework that leverages a stochastically forced forward model representing a conditional distribution over physically plausible future states. This allows DA to be reinterpreted as a search problem: identifying the forcing whose forecast best agrees with observations. Concretely, we implement our forward model as a generative model trained with the Continuous Ranked Probability Score (CRPS), a strictly proper scoring rule widely used in probabilistic state-of-the-art AI weather models. We find that CRPS-Var is particularly effective in the presence of sparse or noisy observations. That is, we obtain meaningful analysis increments from observation densities as low as 0.01%, corresponding to a handful of measurements. Beyond robustness to sparse and noisy observations, the approach naturally yields state-dependent analyses without requiring difficult, explicit background-error covariance estimation. We evaluate CRPS-Var on several nonlinear dynamical systems, including Euler, shear flow, and shallow-water equations, and compare against variational baselines and architecture-matched diffusion- and flow-based baselines. In sparse and noisy regimes, CRPS-Var achieves the lowest analysis RMSE in 10 of 15 settings, surpassed only by FlowDAS on PlanetSWE, where FlowDAS has a substantially stronger forecast prior. CRPS-Var remains competitive at higher observation densities, with stable analyses over long autoregressive rollouts.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 35,
+      "category": "Climate & Energy"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06661v1",
+      "title": "Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery",
+      "link": "https://arxiv.org/abs/2612.06661",
+      "authors": [
+        "Onur Boyar, Lisa Hamada, Seiji Takeda"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Bayesian optimisation (BO) can find better molecules and materials from fewer costly experiments, but it ignores what decades of chemical literature already know about which molecular features drive a target property. We propose Literature-Grounded Bayesian Optimisation (Literature-BO), which channels that published knowledge into the optimisation loop: a retrieval-augmented LLM mines a corpus for verified claims about which interpretable descriptors drive the target, and those claims reshape the GP kernel and, through a partition of the candidates whose influence the labelled data alone switch on, steer the acquisition rule along the descriptors the literature flags. Across three scarce, expensive-to-label domains (PFAS acute toxicity, polymer membrane CO2 permeability, and FreeSolv hydration free energy) and three local LLMs (Mistral-7B-Instruct, Llama-3.1-8B, Qwen2.5-3B), Literature-BO reaches the highest top-found property value on most of the benchmarks, clearly on the two where the fingerprint surrogate is signal-starved, and level with plain BO on the third, where every GP-based method already sits at the pool optimum. This holds under a strict scarcity constraint that prior LLM-in-BO methods break: obtaining one measured label can take days or weeks, yet existing approaches lean on many oracle queries or long in-context histories, exactly the resource that is unavailable when labels are scarce. Literature-BO's LLM never spends an oracle query; it acts only inside the surrogate and acquisition rule, so Literature-BO keeps exactly the label budget of plain BO. Every claim is kept faithful to a citable passage, so the domain knowledge that enters the loop is grounded and verifiable.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 35,
+      "category": "Chemistry & Materials"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06801v1",
+      "title": "SEE: Size-Extrapolative Efficient Geometric Model for Structure Prediction of Amorphous Materials",
+      "link": "https://arxiv.org/abs/2612.06801",
+      "authors": [
+        "Anyi Li, Jiacheng Cen, Ning Lin, Xingyu Wang, Junyi Yue, Jianwen Liang, Wenbing Huang"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Generative models have transformed crystalline structure prediction by exploiting periodicity, which enables compact representations through repeating unit cells. In contrast, amorphous materials lack such periodicity and must be represented by explicit large-scale atomic realizations, making size extrapolation, the ability to learn transferable structural principles from small systems and generalize to substantially larger ones, the central challenge for generative modeling of amorphous structures. We propose SEE, a generative model built on a unified locality principle. A hierarchical geometric architecture combines cutoff-based message passing for recurring local structural motifs with global attention through sparse virtual nodes for long-range communication. Both components operate at fixed physical length scales, enabling the model to preserve transferable structural rules across system sizes while maintaining computational efficiency. To align the learning objective with this principle, we introduce an element-wise local optimal transport coupling that restricts atom matching to chemically compatible local neighborhoods. Since amorphous materials admit multiple valid configurations for the same composition, we construct dedicated benchmarks with distributional metrics that evaluate structural fidelity at the ensemble level. Extensive experiments show that SEE outperforms diverse baselines in structural fidelity and agreement with reference energy and force distributions at large extrapolated sizes, while achieving substantial inference speedups, with increasingly pronounced advantages as system sizes grow. Our code is available at https://github.com/GLAD-RUC/SEE.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 35,
+      "category": "Chemistry & Materials"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06905v1",
+      "title": "NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization",
+      "link": "https://arxiv.org/abs/2612.06905",
+      "authors": [
+        "Chathura J. Gamage, Asela Hevapathige, Yu Xia, Sachith Seneviratne, Saman Halgamuge"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Prioritizing candidate genes is an important step in identifying disease-causing genes. While existing machine learning methods effectively learn disease-specific patterns, they require known disease genes and are trained per disease. Consequently, such methods fail on new or under-investigated diseases that lack this data. We therefore study zero-shot disease-gene prioritization, ranking genes for diseases the trained model has never encountered. NovaRank uses a disease-conditioned cross-attention model trained with a set-level contrastive objective on positive-unlabeled data. During training on well-studied diseases, the model learns to map a disease's clinical nature to the general mechanisms of genes. At inference, given only a short clinical description of a new disease, the model performs disease-specific prioritization. Evaluated over ten repeated holdouts, our model leads all methods whose zero-shot status is verifiable on whole-list AUPRC and on the Recall@100 shortlist, and the top $1\\%$ of its ranking is $16.7\\times$ enriched for known disease-associated genes on diseases the model has never seen, and $24.5\\times$ on diseases it has. Permutation and cross-disease specificity controls confirm the shortlists are disease-specific, and Gene Ontology enrichment shows they are aligned with disease-appropriate biology.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 35,
+      "category": "Genetics & Biology"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06328v1",
+      "title": "Mixture-of-Chains: Learning Causal Graphs from Human Knowledge",
+      "link": "https://arxiv.org/abs/2612.06328",
+      "authors": [
+        "Yuantao Wei, Huiling Liao, Ryan Feng Lin, Xiaoning Qian, Shuai Huang"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Human causal knowledge offers a valuable yet underexplored source of structural information for causal discovery. However, eliciting and using such knowledge can be nontrivial, since causal beliefs are typically heterogeneous across individuals and human judgments can be noisy. Existing methods tend to treat human input as auxiliary constraints or priors, failing to capture the underlying causal structure and frequently yielding unreliable or cyclic graphs. In this paper, we propose Mixture-of-Chains (MOC), a framework for directly learning causal graphs from human causal judgments by modeling them as a mixture of latent causal chains. Each chain represents a coherent pathway within human belief structures, which allows MOC to capture variations across individuals and reasoning contexts. The framework adaptively extracts these chains from noisy inputs and integrates them into a globally consistent causal graph. Experiments on synthetic Bayesian network benchmarks and real human data show that MOC can effectively recover the ground-truth causal structures with strong robustness to input noise and inter-subject variability, supported by the theoretical analysis for recovery conditions. These results suggest that human knowledge can serve not merely as a supplement to data-driven methods, but as a primary source for causal structure learning, and highlight the promise of chain-level modeling for reliable causal discovery.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 30,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06330v1",
+      "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
+      "link": "https://arxiv.org/abs/2612.06330",
+      "authors": [
+        "Daniel Goldstein, Masahiro Shimose, Eugene Cheah"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax normalization. We introduce Level of Detail (LoD) Attention, a training-free approximation to dense softmax attention that represents less important keys and values at reduced resolution instead of discarding them. For language inference, LoD requires no changes to pretrained model weights and achieves $O(N^{3/2})$ prefill work and $O(N^{1/2})$ work per decode step. Experiments on Qwen3.8 and K2 Horizon show that LoD largely preserves aggregate quality. On Qwen3.8, two-tier LoD accelerates attention computation by over 6x during both prefill and decode in our 128K prompt batch size 8 benchmarks. Its similarity-based grouping scheme also permits the reduction of the LLM key-value cache to a compact INT4 representation, saving VRAM with little additional aggregate quality loss. To show the versatility of our method across modalities we also demonstrate LoD for MiniMax-H3 video generation. We release our code under the Apache 2 license at https://github.com/featherless-ai/LoD-paper",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 30,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06459v1",
+      "title": "Few-shot Task Learning via Compositional Concept Inference",
+      "link": "https://arxiv.org/abs/2612.06459",
+      "authors": [
+        "Hanming Ye, Yiding Song, Yilun Du"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Humans can learn new tasks from just a few demonstrations. Prior methods like behavior cloning struggle to replicate this ability because they imitate demonstrations without learning the underlying concepts, such as goals, positional relations, and constraints. To address this challenge, we propose COIN, an approach that solves novel tasks by inferring familiar concepts from contextual demonstrations then composing them. We implement this approach with a diffusion model, and show that it is effective at few-shot learning across diverse domains. On tasks including object rearrangement and goal-oriented navigation, COIN recombines previously seen concepts to solve novel tasks at inference time. On the LIBERO robotics benchmark, COIN achieves a 96.6% average success rate on LIBERO-90, matching pretrained policies such as $\\pi_0$ with roughly $7\\times$ fewer parameters. When fine-tuning on unseen tasks with limited demonstrations, COIN outperforms baselines by an increased margin, highlighting the advantage of concept inference over end-to-end policy adaptation in the few-shot regime. The website and code for this paper can be found at https://compositional-concepts.github.io/.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 30,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06461v1",
+      "title": "Bridging the Training-Inference Gap in Steady-State Solar Wind Neural Surrogates",
+      "link": "https://arxiv.org/abs/2612.06461",
+      "authors": [
+        "Reza Mansouri, Vignesh Kumar Pandian Sathia, Sukirti Bhattarai, Dustin Kempton, Pete Riley, Rafal Angryk"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Machine learning surrogates offer a computationally efficient alternative to physics-based solar wind simulations. However, autoregressive models can accumulate errors because their predictions become inputs to subsequent steps. In this work, we investigate push-forward training for an autoregressive Spherical Fourier Neural Operator (SFNO) that propagates steady-state solar wind radial velocity from $30\\,R_{\\odot}$ to $\\approx 1$ AU. Unlike teacher forcing, which uses ground-truth inputs during training, push-forward training progressively exposes the model to its own predictions. Experiments using the Magnetohydrodynamics Algorithm outside a Sphere (MAS) model's simulation data show that push-forward training substantially reduces prediction error and improves spatial agreement compared with teacher forcing and the physics-reduced baseline model, Heliospheric Upwinding eXtrapolation (HUX). The results demonstrate that training with model-generated inputs can improve the stability of autoregressive neural surrogates for long-range solar wind propagation. The source code and additional visual results are available at https://github.com/rezmansouri/pf-sfno.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 30,
+      "category": "Physics & Space"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06512v1",
+      "title": "Reinforcement Learning by Change of Measure: A BSDE Perspective for Generative Policies",
+      "link": "https://arxiv.org/abs/2612.06512",
+      "authors": [
+        "Zihao Wang"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Online reinforcement learning with generative policies requires translating scalar critic values into changes in the multi-step stochastic dynamics that generate actions. Existing online generative-policy methods typically focus on actor-side objectives based on value reweighting, importance sampling, or critic action gradients. We seek a unified formulation that also identifies the soft continuation value used in the Bellman update. We introduce a BSDE-based actor--critic formulation for online RL with generative policies. An offline generative policy defines a fixed reference process, and critic-induced improvement is recast as a controlled change of its path law toward the desired Gibbs endpoint distribution. Under the reference law, the Gibbs endpoint tilt defines a positive martingale whose logarithm satisfies a quadratic backward stochastic differential equation (QBSDE). This QBSDE couples the soft Bellman continuation with the actor's Doob--Girsanov drift correction. This equivalence converts Boltzmann policy improvement into a QBSDE estimation problem under the reference process. Building on this principle, we develop Value-Only BSDE-Controlled Diffusion Policies (VBCDP), which learns the value and policy drift directly from scalar critic evaluations without requiring critic action gradients. Controlled experiments recover analytic Gibbs--Doob solutions, while results on six DeepMind Control Suite tasks show consistent improvement over matched frozen references, with mean gains of $13.5\\%$-$63.2\\%$, and competitive performance against modern generative-policy baselines.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 30,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06605v1",
+      "title": "CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations",
+      "link": "https://arxiv.org/abs/2612.06605",
+      "authors": [
+        "Frederic Saab, Valentyn Melnychuk, Jonas Schweisthal, Stefan Feuerriegel, Dieter Saur"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Large-scale single-cell RNA-seq perturbation datasets provide detailed measurements of how interventions alter cellular state. However, existing perturbation models typically focus on either genetic or chemical perturbations, while causal methods for jointly modeling both perturbation types are missing. Here, we introduce CrispyDrug, a novel causal framework for learning joint representations of genetic and chemical perturbations from single-cell transcriptomic data. CrispyDrug treats both perturbation types as interventions on a shared cellular outcome and learns representations through their effects on post-treatment gene expression. Our framework proceeds in two stages. (1) First, it learns perturbation representations by predicting post-treatment expression and, at the same time, balances the representations wrt. to the perturbation type. (2) Second, it trains perturbation-type-specific decoders that map the joint representations back to genetic or chemical perturbations. Across large-scale experiments in the K562 leukemia cell line, we find that CrispyDrug captures heterogeneous transcriptional responses and achieves stronger predictive performance than existing perturbation models. By analyzing the learned latent space and cross-perturbation retrieval, we further find that the joint representation links genetic and chemical perturbations through similarities in their transcriptional effects. To the best of our knowledge, CrispyDrug is the first framework to jointly model both genetic and chemical perturbations in single-cell transcriptomics with an explicit causal interpretation.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 30,
+      "category": "Genetics & Biology"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06880v1",
+      "title": "LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization",
+      "link": "https://arxiv.org/abs/2612.06880",
+      "authors": [
+        "Mingyuan Hou, Qiaozhu Zhai, Wenkai Zhang, Yuhang Zhu, Hongbin Pei, Haozhe Li, Xiaohong Guan"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "LLM-assisted Bayesian optimization (BO) has shown promise for accelerating expensive black-box optimization by leveraging semantic and contextual knowledge that standard BO often ignores. Existing methods typically use LLMs to propose candidates, initialize the search, or provide preferences, but rarely validate or calibrate hypotheses against observations, potentially leaving hallucinated knowledge to undermine optimization performance and surrogate reliability. To address these challenges, we propose LIMBO, a BO framework that couples efficient search with optimization-oriented interpretability through a feedback loop: LLM-derived mechanism hypotheses are encoded as human-inspectable basis functions to construct the surrogate and accelerate cold-start search, while observations acquired during BO calibrate the hypotheses that explain high-performing regions, where expert interpretation is most actionable. LIMBO injects LLM-derived domain knowledge into the surrogate as mechanism basis functions and jointly models these with a residual Gaussian process, allowing observations to assess and adjust the contribution of each proposed mechanism hypothesis. It further uses the KL divergence between the mechanism-only posterior and the full mechanism-residual posterior as a discrepancy signal to guide sampling toward regions where the mechanism branch and the data-driven surrogate disagree. After each evaluation, the resulting evidence is fed back to the LLM to revise the mechanisms for the next iteration. Comprehensive experiments on 6 synthetic benchmarks, hyperparameter optimization tasks, and chemical optimization problems demonstrate that LIMBO improves optimization efficiency and surrogate prediction accuracy in high-performing regions while remaining robust to unreliable LLM-generated mechanism hypotheses.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 30,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06329v1",
+      "title": "Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants",
+      "link": "https://arxiv.org/abs/2612.06329",
+      "authors": [
+        "Ziqian Zhang"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "AutoLogi grades open-ended logic-puzzle answers with a program verifier for each puzzle. While using the English test set in our own experiments, we found answers that the official verifier accepts although they break a rule stated in the puzzle text, and correct answers that it rejects. We read the official verifier code of the 93 base puzzles behind the 698 tasks we use, without executing it, and wrote an independent checker for each puzzle from its text. 38 of the 93 base puzzles have a demonstrated verifier error, that is, an inconsistency with the text on at least one complete task (39 if we include base puzzle 139, whose official exemption we treat as a relaxation of the printed rule); 43 have a finding under our classification, and in 37 at least one of our labels changes. The findings include global scenario rules that the format check never tests, constraints encoded differently from their text, format checks stricter or looser than the text, and task variants with no solution. On the 13,262 outputs of three Qwen3 models in our experiments, the checker changes 695 labels, a net change of -2.68 points in pass rate; the official labels credit the two smaller models with arrangements our checker rejects and fail some answers of the largest that it accepts. These are effects on our outputs under the current checker, not an AutoLogi-wide error rate. We release the checker, the per-puzzle findings and the corrected labels of our outputs under Apache-2.0, and we thank the AutoLogi authors for a benchmark whose open, program-based design made this audit possible.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06495v1",
+      "title": "Revisiting Doob's Lagrangian for Underdamped Langevin Dynamics",
+      "link": "https://arxiv.org/abs/2612.06495",
+      "authors": [
+        "Trung Nguyen, Chandrajit Bajaj"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "The Transition Path Sampling (TPS) problem in computational chemistry asks for the most probable transition paths between two molecular conformations. Du et. al. (2024) show that TPS is equivalent to a variational problem that can be solved approximately and efficiently using a Gaussian parameterization. However, under underdamped Langevin dynamics (ULD), their parameterization violates both the kinematic constraint (velocities equal the derivatives of positions) and the boundary constraints (transition paths start and end at given conformations). These violations, in turn, might affect the quality of the output paths. Building on Du et. al. (2024)'s construction, we develop a parameterization that retains efficiency and respects constraints. Our key innovations are necessary and sufficient conditions for a parameterization to be a feasible candidate solution of the variational problem. For practitioners, our construction eliminates the need to choose two hyperparameters: the covariance floor and the artificial spatial diffusion coefficient. Our construction generalizes to mixture-of-Gaussian approximations. Numerical examples agree with the theory and demonstrate improvements of the new construction.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "Chemistry & Materials"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06640v1",
+      "title": "Differentiation-Fourier Duality:Frequency-Resident Training for Fourier Neural Operators",
+      "link": "https://arxiv.org/abs/2612.06640",
+      "authors": [
+        "Xinyang Wen"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Fourier neural operators (FNOs) are a standard tool for learning surrogates of partial differential equations, yet training them is limited by GPU memory and memory bandwidth rather than arithmetic. Every spectral layer moves several full-resolution tensors through high-bandwidth memory (HBM), and automatic differentiation keeps full-resolution activations of every layer until the backward pass. We observe that the gradient of a truncated spectral layer is itself a truncated spectral computation: the adjoint of the truncated real DFT is the truncated inverse DFT and vice versa, up to a diagonal Hermitian weight on the retained modes. The backward pass can therefore stay in the truncated spectrum and leave it only inside tiles held in on-chip memory. We build DFD on this observation: fused GPU kernels in which the truncated transforms are FP16 matrix products on Tensor Cores, the forward and backward passes share the same tiled transforms, only truncated spectra and layer inputs are stored, and spatial pre-activations are recomputed tile by tile on chip. On the nine 2D datasets of The Well, on A100 and H200 GPUs, DFD is 2.4-3.5x faster than the neuraloperator library. Frequency residency and the fused adjoint backward make the Fourier layers 1.54-1.58x faster than the same transforms under automatic differentiation and cut the memory they keep for the backward pass from 7.1 to 4.2 activation sizes. On four stacked Fourier layers at $1024^2$, a DFD training step is 16x faster with 22x less memory than FP32 PyTorch; fusion accounts for 2.5x of the time and 6x of the memory. With head-only checkpointing, DFD trains the full model 2.3-3.3x faster than neuraloperator in FP32 with 3.5-3.8x less memory, and fits 3.4-3.8x larger batches. On 2D Navier-Stokes, DFD matches the final test error of FP32 training to within 0.2% on three seeds and reaches it 3.7x sooner in wall-clock time.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06690v1",
+      "title": "Bridging the Gap Between Predictiveness and Steerability on Verifiable Tasks",
+      "link": "https://arxiv.org/abs/2612.06690",
+      "authors": [
+        "Ian Li, Loris D'Antoni, Rose Yu"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Activation steering usually builds its vector from activation statistics, such as the mean difference between activations on successful and failed outputs, on the premise that a direction that predicts success will also produce it. On the verifiable tasks we study, this premise often fails: directions built from activation statistics yield little improvement in accuracy and are nearly orthogonal to the direction that improves it. We explain this gap between predictiveness and steerability with a first-order account. To first order, an edit changes expected reward by its inner product with the reward gradient with respect to the edit parameters. One backward pass over scored completions estimates this gradient. The estimate predicts initial steering effects across 58 settings that span behavioral and verifiable tasks, and factoring the inner product separates two ways a direction can fail: it may barely move the output (low potency), or move it in a way unrelated to the reward (low Fisher alignment). Statistic directions fall short of the gradient in both factors: their potency is about that of random directions, and their absolute Fisher alignment is about a fifth of the estimated gradient's, the larger of the two deficits. Steering along the estimated gradient closes much of the gap without iterative optimization. Across five verifiable tasks and nine models from 0.6B to 14B parameters, steering along this one-pass estimate improves the accuracy point estimate in all 45 task-model pairs, by 13.9 percentage points on average, and recovers a median 50% of the gain of LoRA at the same layers, against 7% for the best activation statistic.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06695v1",
+      "title": "Conflict-Aware Neuro-Symbolic Fusion for Interpretable Multi-Omics Cancer Prognosis",
+      "link": "https://arxiv.org/abs/2612.06695",
+      "authors": [
+        "Ahmad Hussein, Mukesh Prasad, Ali Braytee"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Multimodal cancer prognosis integrates molecular and histopathological evidence, yet disagreement between modality-specific predictions remains poorly characterised. We present a conflict-aware neuro-symbolic framework to quantify patient-level disagreement, examine its biological associations, and assess constrained refinement. Twelve predefined cancer-related concepts guide interpretable representations of five molecular modalities, complemented by histopathology embeddings. Modality-specific subtype and survival predictions are combined using Reliability, Confidence and Agreement (RCA) fusion. High-conflict cases undergo bounded deterministic or large language model (LLM)-guided weight refinement. Across four TCGA-derived cohorts (breast cancer, glioma, kidney cancer and lung adenocarcinoma), RCA achieved subtype macro F1-scores of 0.390, 0.488, 0.900 and 0.329, respectively, and survival C-indices of 0.641, 0.755, 0.753 and 0.617. Refinement changed fusion weights for 282 of 352 high-conflict survival patients but only one of 368 subtype patients. Some survival cases showed modest reductions in disagreement, without consistent improvements in discrimination; deterministic and LLM-guided variants yielded equivalent reported outcomes. Model-derived biological concept contributions differed between conflict and non-conflict patients, including significant inflammation enrichment in kidney survival prognosis (log2 fold-change = 1.00, FDR < 0.001). These findings support quantifying and interpreting cross-modal disagreement as potentially informative evidence, without assuming a biological cause or improved predictive accuracy.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "Health & Medicine"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06821v1",
+      "title": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles",
+      "link": "https://arxiv.org/abs/2612.06821",
+      "authors": [
+        "Abdelrahman Sayed Sayed"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Self-driving cars, robots and underwater vehicles are increasingly making decisions using AI models. They work remarkably well, but nobody can guarantee how they react to a situation they have never encountered before, and no amount of testing could cover every case. This thesis develops mathematical tools that prove how such AI models behave, instead of only observing them on examples. Rather than checking a single camera image, they examine all its slightly altered versions at once and prove that none changes the answer. The model studied here is a recent kind of AI models in which information evolves continuously, like a physical system. The thesis provides fast ways to compute the range of answers such a model can give, and a verification tool that checks a safety requirement automatically. The tool was experimented on the vision system of an underwater vehicle in Norway that recognizes plankton in images, keeping only those whose identification it can guarantee.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 25,
+      "category": "Robotics & Engineering"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06333v1",
+      "title": "Adversarial stability of null-space and residual networks",
+      "link": "https://arxiv.org/abs/2612.06333",
+      "authors": [
+        "Noah Keltsch, Johannes Schwab, Benjamin Walder, Simon G\\\"oppel, J\\\"urgen Frikel, Markus Haltmeier"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Null-space networks add a learned correction to a regularized reconstruction only in the null space of the forward operator, so their output is consistent with the data. We show that, under adversarial perturbations, the reconstruction error splits exactly into a range and a null-space component. The range component equals that of the pseudoinverse, and its worst case is computable for given noise; the null-space component is identical for a null-space network and a residual network when their inner networks have the same weights, and is bounded by a local cross-calmness constant of this network. Accurate null-space completion forces this constant to be large for images that differ mainly in the null space. Experiments in limited-angle CT illustrate these results: data consistency controls the range but not the null space; attacks on the total error mainly measure the pseudoinverse, and the network is only tested by attacks on the null-space error.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06337v1",
+      "title": "BitECG: Ultra-Compact 1.58-bit Ternary Neural Networks for Real-Time Edge ECG Biometrics",
+      "link": "https://arxiv.org/abs/2612.06337",
+      "authors": [
+        "Youssef Elmir, Larbi Boubchir"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Deep learning models for Electrocardiogram (ECG) biometric identification are accurate, but their memory and energy demands are hard to meet on edge hardware. This paper presents BitECG, an ultra-compact 1.58-bit ternary 1D convolutional neural network trained from scratch with quantization-aware training and edge-preserving signal refinements. Hardware feasibility is assessed without accelerator bias on a single-thread CPU benchmark that profiles memory, single-core latency, operation counts, and a theoretical CMOS energy model; identification is evaluated on ECG-ID, CYBHi, and Heartprint. BitECG reaches 88.46% record identification on Heartprint and 81.48% on ECG-ID, within 2.1~points of its FP32 student on Heartprint and 0.7~points above it on ECG-ID under identical whitened record scoring, with record-level EERs of 2.9%/5.1%, and 91.80%--73.21% on CYBHi under its published within-phase protocol (34.85%--41.54% cross-phase), at or near the FP32 baseline throughout. It converts 97.0%--97.8% of FP32 multiply-accumulate operations into ternary bit operations, and needs only 0.15--0.28~MB of weight storage, 17--66~KB of peak activation RAM, and 1.56--2.50~ms per heartbeat at standard width. These results indicate that high-precision continuous ECG biometrics fit within sub-350~KB budgets on microcontroller-class hardware. Nonetheless, the budgets are estimated on a single-thread CPU proxy; validation on physical edge platforms remains future work.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "Health & Medicine"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06453v1",
+      "title": "Variance Path Diffusion: Per-Region Noise Schedules for Inpainting and Motion In-Betweening",
+      "link": "https://arxiv.org/abs/2612.06453",
+      "authors": [
+        "Seong Jong Yoo, Vaishnavi S Patil, Joseph JaJa, Yiannis Aloimonos, Cornelia Ferm\\\"uller"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Diffusion models corrupt each coordinate on a single, predefined noise schedule, yet most conditional tasks, such as inpainting, local editing, and motion in-betweening, require noise levels that differ across space and time. Existing methods specify such region-wise schedules separately for each task. We study the problem by treating the variance as a random variable. Variance Path Diffusion (VPD) models the cumulative noise as a Gamma process pinned in expectation to a nominal schedule, making variance allocation a free design variable. We show that under a shared rate, a well-behaved low-noise regime forces the path to be nearly deterministic, and repair it with a Time-Varying-Rate (TVR) construction based on Beta thinning, which restores admissible VPD properties while leaving the marginals intact, and show that the randomness of the path is bounded and empirically does not affect quality. What remains is structure. A single allocation parameter $\\gamma$, applied at sampling time to one model trained once, spans unconditional generation, editing, and inpainting. VPD covers temporal allocation for motion. VPD achieves the lowest or tied all-joint keyframe error on HumanML3D in-betweening, and sets a new state of the art for inpainting on FFHQ, LSUN Bedroom, and ImageNet.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06476v1",
+      "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
+      "link": "https://arxiv.org/abs/2612.06476",
+      "authors": [
+        "Claudio Salvatore Arcidiacono, Ryan C. G. Chaves, Roman Y. Enzmann, Georgios Kolovos"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Every card payment processed by a payment service provider must be screened for fraud before it is authorized. Many fraud patterns, such as card-testing bursts and identities reused across unrelated cardholders, only emerge from the stream of payments received by a merchant, and are difficult to capture with per-payment engineered features. In this paper, we present Chopper, a transformer-based model that is pre-trained on merchant-level payment sequences and fine-tuned for credit card fraud detection. Chopper alternates attention within and across payments through a small set of summary tokens per payment, and it introduces two components tailored to payment data: 1) a within-sequence rank tokenization that exposes the repetition of high-cardinality identity attributes, such as card numbers, exactly and with a vocabulary independent of their cardinality; and 2) a leakage-free sequence construction that pairs the merchant's recent payments with a fraud-enriched historical context. On an out-of-time month of approximately 5M payments, Chopper improves over a gradient-boosted tree baseline, whose engineered features include more than 300 context features computed over the same sequences, by 105% in PR-AUC, and by 27% in recall and 12% in partial ROC-AUC at 1% false positive rate.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "Cyber Security"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06608v1",
+      "title": "GOPHERS: UWB-Enabled Soil Compaction Estimation via Classical Machine Learning",
+      "link": "https://arxiv.org/abs/2612.06608",
+      "authors": [
+        "Maansa Krovvidi, Jake Lee, David Glover, Eric Vetha, Colleen Josephson"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Soil compaction, often quantified as soil bulk density (SBD), is a significant challenge in modern agriculture, leading to notable costs for farmers and society. SBD can be quantified wirelessly using radar measurements, but current approaches are bulky and often require near-contact operation, making farm-scale sensing applications difficult and motivating the development of a more practical sensing framework. This work presents GOPHERS, a SBD-sensing system that combines a commodity ultrawideband (UWB) radar with a regression-based machine-learning model to map radar backscatter changes to subsurface compaction while investigating the role of volumetric water content (VWC) in predictive performance. By evaluating models on three field soil conditions against two principled baselines, we perform preliminary tests of in-situ model consistency, an underexplored topic in radar-based soil compaction sensing research. Our model generally outperforms the principled baselines, achieving a 17-28% lower RMSE on fields with the same soil type as the training data and 27% lower RMSE on a field with a different soil type. While our model may pick up on SBD-indicative signals from VWC when it lies within ranges seen in active agricultural settings in our study, the effect of VWC in a fallow plot displays anomalous behavior that must be studied further. All zero-shot transfer results indicate a promising approach to UWB-based SBD sensing, but evaluation with a larger, diverse dataset is required before conclusions about model generalization can be made. GOPHERS establishes a practical foundation for a field-deployable soil health monitoring system using low-cost radar and data-driven inference.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "Nature & Ecology"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06649v1",
+      "title": "High-Probability Generalization Analysis of LoRA Training by SGD",
+      "link": "https://arxiv.org/abs/2612.06649",
+      "authors": [
+        "Cheng Shou, Yunwen Lei"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "We study the optimization and generalization of low-rank adaptation (LoRA) when stochastic gradient descent updates both factors simultaneously on a finite training set. Smoothness of the loss in the weight matrix does not imply global smoothness in the factors, so the analysis must also control their growth during training. For nonnegative, smooth sample losses with bounded stochastic gradient variance, we establish a high-probability rate of $\\widetilde{\\mathcal O}(T^{-1/4})$ for the average squared empirical factor-gradient norm after $T$ iterations depending only logarithmically on the inverse failure probability. Under an additional bounded-sublevel-set condition, the rate improves to $\\mathcal{O}\\bigl(T^{-1/2}\\log(4/\\delta)\\bigr)$ for sufficiently large training samples. To transfer these guarantees to the population gradients, we establish a uniform convergence bound that adapts to the empirical second moment of the factor gradients. Its dimension term reflects the parameter efficiency of LoRA: it depends on the $r(m+n)$ trainable entries of the two factors rather than the $mn$ entries of the full weight matrix. For a suitable training horizon, we obtain high-probability bounds on the average squared population factor-gradient norm of order $\\widetilde{\\mathcal O}\\!\\left(r^{3/2}\\sqrt{(m+n)/N}\\right)$ in the general case and $\\widetilde{\\mathcal O}\\!\\left(r(m+n)/N\\right)$ under the additional uniform bounded-sublevel-set condition. We complement our theoretical analysis with experiments that illustrate factor growth and stationarity along LoRA-SGD trajectories.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06719v1",
+      "title": "KANRoute: Learned Adaptive Expert Routing for Energy-Efficient Mixture-of-Experts Language Models",
+      "link": "https://arxiv.org/abs/2612.06719",
+      "authors": [
+        "Walaa Amer, Fadi Kurdahi"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Mixture-of-Experts language models run a fixed number of experts for every token, although many tokens need fewer. We present KANRoute, a retrofit that adds a small Kolmogorov-Arnold Network layer to the frozen router of a pretrained model. The layer learns a correction to the router scores so that top-p routing stops earlier on easy tokens, while the selected experts keep their original weights and a single threshold sets the quality and computation trade-off at inference time. On Qwen3-30B-A3B, interpolated to a matched five percent perplexity increase, KANRoute runs 6.15 of 8 experts per token, against 7.24 for the best training-free baseline, and it saves the most decoding energy of all methods tested. On an NVIDIA Jetson AGX Orin embedded platform, at about a two percent perplexity increase, it saves 12.0% and 11.3% of the energy per token on Qwen1.5-MoE-A2.7B and OLMoE-1B-7B at batch size 1, and 23.1% and 13.4% at batch size 8, more than every baseline. On an NVIDIA A100 GPU, it removes up to 23%, 36% and 50% of the experts on Qwen3-30B-A3B, Gemma-4-26B-A4B and ERNIE-4.5-21B-A3B at a five percent perplexity increase, and saves up to 13.6%, 19.6% and 32.0% of the decoding energy per token.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06733v1",
+      "title": "Qu-LoRA: Discovering and Overcoming the Frozen-Adapter Bottleneck in LoRA-Based Continual Learning",
+      "link": "https://arxiv.org/abs/2612.06733",
+      "authors": [
+        "Weiwei Ma, Jin Yang, Peijie Qiu, Zhaoqi An, Xiaofeng Liu"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Existing LoRA-based continual learning methods commonly preserve previous knowledge by assigning task-specific adapters and freezing them after each task. While effective for reducing forgetting, this design creates a frozen-adapter bottleneck: earlier adapters cannot benefit from later related tasks, cross-task transfer is structurally blocked, and continual learning becomes adapter accumulation rather than cumulative improvement. We identify this bottleneck and propose Qu-LoRA, a quantum-inspired non-frozen LoRA continual learning framework. Qu-LoRA introduces three operational modules: Quantum Superposition Construction, which combines adapter responses as amplitude-like states before probability formation; Quantum Entanglement Tuning, which uses a classical task-coherence matrix to regulate phase relationships and gradient flow; and Quantum Inference, which performs Born-rule-style squared-amplitude readout without requiring task identity. We emphasize that these terms are used as quantum-probability-inspired modeling analogies, not as claims of physical quantum computation. Across Split CIFAR-100, Split ImageNet-R, CUB-200, and VTAB, Qu-LoRA improves final average accuracy over strong prompt-, adapter-, and LoRA-based baselines while maintaining low forgetting. On Split CIFAR-100, Qu-LoRA reduces forgetting from 4.65% to 1.17% relative to the frozen-adapter variant.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06757v1",
+      "title": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
+      "link": "https://arxiv.org/abs/2612.06757",
+      "authors": [
+        "Yilei Zhao, Wentao Zhang, Xuan Wang, Lei Xiao, Wei Yang Bryan Lim"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "On-policy post-training adapts learning to a model's current behavior, while adaptive curriculum learning adjusts task selection to its evolving competence. Yet adapting responses and selecting from existing tasks still leaves a critical gap: persistent failures reveal capability deficits but do not by themselves create the new practice needed to overcome them. To address this gap, we propose CASE, a Competence-Aware Selection with Error-targeted generation framework for adaptive on-policy post-training. CASE adapts both the response and task distributions: at each round, it retains tasks near the student's current competence boundary and uses a teacher agent to diagnose recurring failures and generate verified intermediate problems targeting the underlying weaknesses. The student then learns from freshly sampled responses on the selected and generated tasks using group relative policy optimization with executable rewards. We evaluate CASE with Qwen-3.5-9B across code, math, and finance, including analyses of task selection, error-targeted generation, and teacher choice. The results show complementary gains from selection and generation, with an average pass@1 improvement of 7.69 percentage points over the base model on out-of-domain benchmarks.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 20,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06331v1",
+      "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+      "link": "https://arxiv.org/abs/2612.06331",
+      "authors": [
+        "Zhaoen Qu, Lei Zhang"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition. Yet standard FL optimizes average predictive loss, whereas a lender consumes probability of default (PD) estimates for decisions in which miscalibration and high-exposure missed defaults can matter more than a small change in average accuracy. We propose FedRACE-P, a risk-aligned personalized FL framework combining exposure-weighted tail learning, Brier regularization, bounded lender-risk-aware aggregation, proximal local adaptation, and local monotone calibration. We evaluate it on three public credit benchmarks plus 216,782 mature U.S. SBA 7(a) loans naturally partitioned across 20 real lending institutions. The SBA study uses a strict out-of-time protocol (2010-2016 train, 2017 validation, 2018-2019 test), while the benchmark suite adds 5-50-client scaling, three Dirichlet heterogeneity levels, ablations, and hierarchical paired inference. On SBA, FedRACE-P improves mean AUPRC from 0.4357 to 0.4557 and AUROC from 0.8330 to 0.8386 over the matched FedAvg-FT personalization baseline; hierarchical 95% intervals exclude zero for both gains. On the 150,000-borrower GMSC benchmark, it also reduces ECE from 0.119 under FedAvg to 0.017 and ES90 exposure-tail loss from 0.672 to 0.415. The results show that scalable federated credit-risk learning should be evaluated on natural institutional boundaries and temporal shift, not only synthetic non-IID partitions or pooled ranking.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 15,
+      "category": "Other"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06338v1",
+      "title": "Improving and Learning to Guide Heuristics for 2-Edge-Connectivity Augmentation: Efficient, Lightweight, and Generalizable",
+      "link": "https://arxiv.org/abs/2612.06338",
+      "authors": [
+        "Kristijan Verovi\\'c, Adrian Satja Kurdija, Stjepan Po\\v{z}gaj, Marin \\v{S}ili\\'c"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "In recent years, improving combinatorial optimization with machine learning has become an active area of research and experimentation. The 2-Edge-Connectivity Augmentation problem, which asks for a minimum-cost subset of candidate edges to add to a graph so that it becomes 2-edge-connected, is a fundamental NP-hard problem with important applications in network reliability and infrastructure design. In this paper, we first improve upon an existing heuristic by integrating structural reductions directly into the solving process while also significantly reducing the time complexity of the reductions. We then introduce the first machine learning approach for this problem, training a lightweight Graph Neural Network (GNN) on 30-node graphs and using its outputs to guide this improved heuristic toward better edge selections. On the unweighted instances, our improved and GNN-guided heuristic reduces the average optimality gap by 68--100\\% on out-of-distribution instances of varying sizes for which optima are known, and shows similarly strong empirical improvements over greedy baselines on graphs with millions of nodes. Tests on weighted instances using the reduction-based heuristic guided by the GNN have shown comparable qualitative improvements. We also derive an unsupervised loss function for use in both learning and per-instance optimization, further improving performance. This combination of learned guidance and an improved algorithm establishes a new state-of-the-art heuristic for the 2-Edge-Connectivity Augmentation problem. These results confirm the utility of machine learning in combinatorial optimization and motivate its continued application to classical algorithms.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 15,
+      "category": "Other"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06381v1",
+      "title": "Clustering-Based Real-Time Traffic Accident Prediction with Explainable AI for Improved Risk Assessment",
+      "link": "https://arxiv.org/abs/2612.06381",
+      "authors": [
+        "Mohamed Mouaici, Fr{\\'e}d{\\'e}ric Royet"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "This paper presents a novel approach for real-time traffic accident prediction that leverages a clustering-based methodology and integrates multiple data sources, including historical accident records, traffic conditions, weather information, and road infrastructure characteristics. The proposed system identifies accident-prone zones by analyzing geospatial patterns in accident occurrences and clusters these zones based on multi-criteria similarities. Subsequently, six predictive models are trained separately on each cluster to capture context-specific risk factors. The performance of the cluster-based models is evaluated against a global model trained on the entire dataset, showing that specialized models outperform the global model in detecting accident occurrences, with significant improvements in recall and F1-score. Further, the generalization ability of the approach is assessed by predicting accident occurrences in previously unseen zones, demonstrating the effectiveness of the clustering approach. To enhance interpretability, the integration of LIME (Local Interpretable Model-agnostic Explanations) is proposed to provide textual explanations for each prediction, supporting informed decision-making and proactive accident prevention.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 15,
+      "category": "Other"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06527v1",
+      "title": "Hybrid ACNs: Unifying Auto-Compressing and Residual Architectures",
+      "link": "https://arxiv.org/abs/2612.06527",
+      "authors": [
+        "Vaggelis Dorovatas, Alexandros Potamianos"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "We propose Hybrid Auto-Compressing Networks (H-ACNs), unifying ACNs and ResNets under a single mathematical formulation controlled by trainable scalar residual weighting parameters per layer. Through theoretical analysis, we show that both architectures represent points on a continuous spectrum, with traditional ACNs and ResNets as special cases. Our key contribution is demonstrating that H-ACNs, when initialized close to ACNs, match ResNets training efficiency while preserving ACN-like robustness and compression capabilities. Experiments across vision transformers, MLP-mixers, and GPT-2 architectures show that H-ACNs achieve training convergence on par with ResNets, while maintaining ACNs superior noise robustness and generalization. Furthermore, we discover that learned residual weights exhibit distinct connectivity patterns across tasks, namely, vision tasks favor local connectivity patterns resembling early visual cortex processing, while language tasks converge to modular hierarchical inter-layer structures similar to hierarchical language processing regions. We also examine how initialization impacts performance and connectivity, challenging the universality of the common ResNet-like initialization of residual weights. Overall, our results establish Hybrid ACNs as a practical framework for efficiently balancing training speed and representation quality, while revealing principles of how functional connectivity patterns should vary across domains, modalities, and tasks.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 15,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06557v1",
+      "title": "Optimal Regret-Inference Tradeoffs in Bandits: A Geometric Characterization",
+      "link": "https://arxiv.org/abs/2612.06557",
+      "authors": [
+        "Wanteng Ma, T. Tony Cai, Yuting Wei"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "In online decision-making problems, regret minimization and uncertainty quantificationvplace competing demands on the same policy: low regret favors near-optimal actions, whereas short confidence intervals require information along inferential directions that may incur large regret. While this tension has been observed in several settings, a general characterization has remained elusive. This paper provides the first unified characterization of this tradeoff under the general stochastic bandit framework. We establish a geometric lower bound on the product of the square root of expected regret and the expected length of confidence intervals with specified coverage. For linear functionals of the reward function, this bound is determined by a regret-priced separation coefficient, which measures how much the target can vary under local perturbations that are difficult to distinguish given the policy's regret budget. We instantiate this lower bound for two-armed and K-armed bandits, fixed-action evaluation, and linear bandits, and its extension to H\\\"older-smooth nonparametric bandits yields a smoothness-dependent power of regret in the corresponding product bound. In each setting, we construct procedures that attain these lower bounds over explicit ranges of target interval lengths, up to constants and confidence-level factors. Together, these results show how the geometry of the action space, the reward class, and the inferential target jointly determine the regret required for valid uncertainty quantification.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 15,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06701v1",
+      "title": "When Does Model Space Strip Nuisance Information? A Feasibility Theory and Closed-Form Mechanisms for Fault Diagnosis",
+      "link": "https://arxiv.org/abs/2612.06701",
+      "authors": [
+        "Ao Chen, Zi Zhang, Pengpeng Chen"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "The parameters of a dynamical model fitted to each segment of a machine's vibration signal form a representation of that segment, but one that encodes the operating condition and the individual unit far more than an incipient fault. When can this model space strip the nuisance without task labels? We answer with a feasibility theory whose two quantities need only healthy data and candidate fault displacements: the component \\emph{transverse} to the orbit that healthy data traces across operating conditions, setting the detection law, and the angular separation between fault classes, diagnosing directional typing. A fault landing on the orbit, the theory shows, is indistinguishable from an unseen operating condition unless that condition is measured. It also proves a floor: no procedure calibrates a new unit's expected false-alarm rate more tightly than the units seen allow, no matter the window count. Each feasible regime gets a closed-form mechanism, no fault labels required. Across four bearing and motor benchmarks under leakage-free protocols, the model-space representation improves on the same geometry applied to signal features, ties the strongest classical and learned baselines in our comparison at a fraction of the learned methods' cost, and warns early where naive thresholds break down. Where the theory marks a regime infeasible, the method fails as predicted.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 15,
+      "category": "Robotics & Engineering"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06845v1",
+      "title": "On Gradient Descent with Stochastic Rounding on Fixed-Point Grids for Quadratic Objectives",
+      "link": "https://arxiv.org/abs/2612.06845",
+      "authors": [
+        "Namjun Kim, Sejun Park"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "We study gradient descent on quadratic objectives whose iterates are constrained to a fixed-point grid with spacing $\\Delta$ via stochastic rounding, by analyzing the hitting time to reach a grid minimizer, i.e., a minimizer over the grid, and the optimization error. We first consider objectives whose minimizer lies on the grid and show that unlike gradient descent over the reals, the hitting time is not determined by the spectrum of the Hessian. Specifically, for a Hessian with a fixed spectrum and a random eigenbasis, the hitting time is $e^{\\Omega(d)}$ in the dimension $d$ with high probability, and the Hamming distance to the grid minimizer and the optimization error remain of order $d$ and $\\Delta^2d$, respectively, e.g., for Gaussian least squares with $n=\\Theta(d)$ samples. In contrast, a diagonal Hessian with the same spectrum gives an $O(\\log d)$ hitting time, which we generalize to a sufficient condition satisfied by diagonally dominant Hessians and by Gaussian least squares with $n=\\Omega(d^2/\\log\\log d)$. This logarithmic upper bound matches an $\\Omega(\\log d)$ lower bound that holds for all Hessians with a unique grid minimizer when the initial Hamming distance is $\\Omega(d)$. However, a large Hamming distance does not always imply a large optimization error: for a class of rank-deficient Hessians, e.g., Gaussian least squares with $n=o(d)$, the optimization error drops to $O(\\Delta^2n)$ within $O(\\log (d/n))$ iterations while the Hamming distance remains of order $d$ for a number of iterations polynomial in $d/n$. Finally, if the minimizer of the objective lies off the grid, the exponential lower bound can persist, whereas the location of the minimizer alone can change the hitting time from logarithmic to exponential.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 15,
+      "category": "AI Research"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06889v1",
+      "title": "Correcting Split-Sample Skill Scores for a Noisy Baseline",
+      "link": "https://arxiv.org/abs/2612.06889",
+      "authors": [
+        "Jinsong Tan"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Predictions are often scored by their improvement over a baseline, estimated from two independent halves of the test data. When the baseline is itself an average of noisy training data, its noise is the same in both halves and stays in the score, so shrinkage of the baseline can score above zero without any data from the new context. Correcting the absolute level, R* = 1 - (1 - R)/(1 - q), is classical disattenuation applied to the reference side of a split-sample skill score, with the noise share q estimated from independent splits of the training data. Around it we make three contributions: (i) the covariance of the error of the q estimate, shared by every context scored against the same training data, with a plug-in estimate and a first-order coverage result under Gaussian context effects (that the plug-in is large enough rests on simulation); (ii) a reporting principle: decisions rest on contrasts with pre-specified training-only comparators, whose sign needs no q estimate; (iii) for leave-one-context-out with few contexts, a variance decomposition and a nested interval built from refits that leave out pairs of contexts. In exchangeable-context simulations the nested interval covered 0.93 to 0.97 with four to ten contexts, where the usual interval covered 0.87 to 0.91, but it under-covered for a panel-rescaled baseline against a comparator selected on the same folds; none of the intervals studied is justified for a new-study target under leave-one-out. In functional MRI data about half of the baseline's item-specific yardstick was noise: with four subjects every predictor scored above the measured group mean and none above the noise-free group mean. In Perturb-seq screens training-only shrinkage alone scored 0.07 to 0.14 over the measured mean.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 15,
+      "category": "Other"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06808v1",
+      "title": "ShuffleSnap: strided windowed exact reassignment for point-to-grid layout",
+      "link": "https://arxiv.org/abs/2612.06808",
+      "authors": [
+        "Kyle McDonald"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Giving each point of a 2D embedding its own grid cell with the least total squared displacement is a linear assignment problem too large for dense solvers at $10^5$ points. ShuffleSnap, inspired by Shellsort, solves small exact assignment problems in windows whose cells lie a stride apart, and shrinks the stride to one. Against certified optima it comes within hundredths of a percent on clustered layouts, including real UMAP embeddings, in seconds. Its errors are loops of one-cell shifts that no window can see, which make uniform points, concave masks and surplus cells hard.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 10,
+      "category": "Other"
+    },
+    {
+      "guid": "oai:arXiv.org:2612.06820v1",
+      "title": "Beyond Isotropic Radii: Granular-Ball Clustering via Directional Quantile Support",
+      "link": "https://arxiv.org/abs/2612.06820",
+      "authors": [
+        "Chuyi Dai, Suping Xu, Witold Pedrycz, Ding Liu, Keyu Liu, Hengrong Ju"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "summary": "Granular-ball clustering summarizes local samples into granular balls and forms clusters at this coarse granularity rather than over individual points. However, most methods measure inter-ball proximity through each ball's center and an isotropic radius set by the farthest member. This radius can grow with spread in other directions and with one outlying sample, so separate clusters may be falsely merged. To overcome this limitation, this article proposes directional-support granular-ball clustering (DS-GBC), based on a pair-facing quantile relation. DS-GBC projects the members of two balls onto the line joining their centers and measures the gap between facing boundaries placed at an upper quantile of the projections. The originality of this study lies in computing the relation between two balls from the distribution of each ball's members toward the other. Every ball thus has a separate boundary toward each neighbor, and this boundary is less sensitive to outlying samples than the radius. To preserve informative local distributions, DS-GBC builds the cover by energy-distance bisection, merges balls in nearest-neighbor rounds, and refines clusters using member distributions. We prove that the quantile boundary can reverse a cross-cluster link caused by an isolated member. With the balls fixed, it raises clustering accuracy (ACC) by 12.8 percentage points on ten held-out real-world datasets. Across 41 benchmarks, DS-GBC achieves the best mean rank among twelve methods in both ACC and the adjusted Rand index, and leads all granular-ball baselines on the held-out datasets without retuning.",
+      "image": "",
+      "source": "arXiv (cs.LG)",
+      "announce": "new",
+      "score": 10,
+      "category": "Other"
+    }
+  ]
 }

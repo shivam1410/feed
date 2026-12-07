@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Wed, 02 Dec 2026 21:00:43 +0530"
-score: 25
+score: 30
 guid: "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
 image: ""
-generated: "2026-12-04T19:04:14+05:30"
+generated: "2026-12-07T19:23:50+05:30"
 ---
 
 Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later. Two of them could be

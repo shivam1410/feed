@@ -5,10 +5,10 @@ source: "DeepMind"
 url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-bio/"
 authors: []
 date: "Wed, 30 Sep 2026 15:00:00 +0000"
-score: 75
+score: 65
 guid: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-bio/"
 image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/BioSynthID_socialshare.max-600x600.format-webp.webp"
-generated: "2026-12-06T19:58:33+05:30"
+generated: "2026-12-07T19:23:50+05:30"
 ---
 
-Google DeepMind has built SynthID Bio, a watermark for AI-designed proteins. The mark is added while the protein keeps its biological function. The announcement links to a full research report.
+Google DeepMind has introduced SynthID Bio. It adds a watermark to AI-designed proteins. The company says the watermark keeps the proteins' biological function intact. The full research report is linked in the original post.

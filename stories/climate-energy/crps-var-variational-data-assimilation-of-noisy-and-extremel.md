@@ -1,0 +1,14 @@
+---
+title: "CRPS-Var: Variational data assimilation of noisy and extremely sparse observations"
+category: "Climate & Energy"
+source: "arXiv (cs.LG)"
+url: "https://arxiv.org/abs/2612.06593"
+authors: ["Anastasia Georgiou, Levente Klein, Juan Nathaniel, Gabby Nyirjesy, Viatcheslav Gurev, Aishwarya Raman, Bj\\\"orn L\\\"utjens, Udaysankar Nair, Sujit Roy, Johannes Schmude, Campbell Watson, Manil Maskey, Juan Bernabe Moreno, Rahul Ramachandran"]
+date: "Mon, 07 Dec 2026 00:00:00 -0500"
+score: 35
+guid: "oai:arXiv.org:2612.06593v1"
+image: ""
+generated: "2026-12-07T19:23:50+05:30"
+---
+
+Data assimilation (DA) combines observations and model forecasts to estimate the system state. We introduce CRPS-Var, a variational DA framework that leverages a stochastically forced forward model representing a conditional distribution over physically plausible future states. This allows DA to be reinterpreted as a search problem: identifying the forcing whose forecast best agrees with observations. Concretely, we implement our forward model as a generative model trained with the Continuous Ranked Probability Score (CRPS), a strictly proper scoring rule widely used in probabilistic state-of-the-art AI weather models. We find that CRPS-Var is particularly effective in the presence of sparse or noisy observations. That is, we obtain meaningful analysis increments from observation densities as low as 0.01%, corresponding to a handful of measurements. Beyond robustness to sparse and noisy observations, the approach naturally yields state-dependent analyses without requiring difficult, explicit background-error covariance estimation. We evaluate CRPS-Var on several nonlinear dynamical systems, including Euler, shear flow, and shallow-water equations, and compare against variational baselines and architecture-matched diffusion- and flow-based baselines. In sparse and noisy regimes, CRPS-Var achieves the lowest analysis RMSE in 10 of 15 settings, surpassed only by FlowDAS on PlanetSWE, where FlowDAS has a substantially stronger forecast prior. CRPS-Var remains competitive at higher observation densities, with stable analyses over long autoregressive rollouts.

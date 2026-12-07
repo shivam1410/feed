@@ -5,10 +5,10 @@ source: "Schneier on Security"
 url: "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
 authors: ["Bruce Schneier"]
 date: "2026-12-03T17:10:39Z"
-score: 90
+score: 70
 guid: "https://www.schneier.com/?p=73093"
 image: ""
-generated: "2026-12-04T19:04:14+05:30"
+generated: "2026-12-07T19:23:50+05:30"
 ---
 
-The NSA wants a fast move to post-quantum cryptography, and this Schneier on Security post quotes its press release. Frontier AI companies told the government about discoveries that affect some cryptography in use today. The release warns that adversaries are already collecting encrypted data to decrypt once the capabilities become available. The excerpt is only the quoted release. Why it matters: data stolen today could be read later, so waiting has a cost.
+The NSA issued a press release urging an immediate move to post-quantum cryptography. Frontier AI companies have engaged with the government to disclose discoveries that affect some cryptography in use now. The post quotes the agency calling it a significant threat. National security systems, critical infrastructure, and nearly every facet of modern technology depend on cryptography. Adversaries are already collecting encrypted information to decrypt once they can.

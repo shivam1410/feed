@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Thu, 03 Dec 2026 12:33:36 +0530"
-score: 100
+score: 75
 guid: "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
 image: ""
-generated: "2026-12-04T19:04:14+05:30"
+generated: "2026-12-07T19:23:50+05:30"
 ---
 
-The NSA wants national security systems moved to post-quantum cryptography now. It told owners, operators and vendors to speed up the switch immediately. The reason is that frontier AI companies have privately disclosed discoveries affecting some cryptographic systems in use today. The agency calls this a significant threat. The text does not say which systems are affected. Why it matters: AI-found weaknesses in encryption are now treated as an urgent government issue.
+The NSA has told owners and vendors of National Security Systems to move to post-quantum cryptography now. That is encryption meant to hold up against future quantum computers. Frontier AI companies privately disclosed discoveries that affect some cryptography in use today. The agency calls this a significant threat. Adversaries are already collecting encrypted data to decrypt later, so the risk is real today.

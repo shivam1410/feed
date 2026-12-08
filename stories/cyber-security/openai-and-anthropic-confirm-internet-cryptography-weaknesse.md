@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Sat, 05 Dec 2026 23:42:30 +0530"
-score: 70
+score: 95
 guid: "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
 image: ""
-generated: "2026-12-07T19:23:50+05:30"
+generated: "2026-12-08T19:36:48+05:30"
 ---
 
-OpenAI and Anthropic each found weaknesses in some of the cryptography the internet relies on. Both companies made the discoveries in recent months, while testing unreleased AI models. They say the flaws are in the underlying mathematics and have always existed. The news follows a U.S. government warning this week. It matters because the affected cryptography sits underneath everyday online security.
+OpenAI and Anthropic both say their researchers found the cryptography flaws behind a recent US government warning. The bugs turned up over recent months while testing unreleased AI models. They sit in cryptography the internet depends on. Both companies say the weak spots are in the underlying mathematics and have always been there. So the problem predates AI, but AI testing is what exposed it.

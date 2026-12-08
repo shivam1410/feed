@@ -5,10 +5,10 @@ source: "DeepMind"
 url: "https://blog.google/innovation-and-ai/technology/health/ai-health-research/"
 authors: ["Yossi Matias", "Pushmeet Kohli"]
 date: "Mon, 12 Oct 2026 17:30:00 +0000"
-score: 40
+score: 45
 guid: "https://blog.google/innovation-and-ai/technology/health/ai-health-research/"
 image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ud-blog_Header.max-600x600.format-webp.webp"
-generated: "2026-12-07T19:23:50+05:30"
+generated: "2026-12-08T19:36:48+05:30"
 ---
 
-Google is working with scientists and research partners on disease. The goal is to make disease easier to detect, treat, and prevent. The text is cut off and names no specific tools or results.
+In collaboration with scientists and research partners, Google is helping to make disease more detectable, treatable, and preventable — with the goal of improving health…

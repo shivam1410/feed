@@ -5,10 +5,10 @@ source: "Nature"
 url: "https://www.nature.com/articles/d41586-026-03876-5"
 authors: ["Kaia Glickman"]
 date: "2026-12-03"
-score: 60
+score: 50
 guid: "10.1038/d41586-026-03876-5"
 image: ""
-generated: "2026-12-06T19:58:33+05:30"
+generated: "2026-12-08T19:36:48+05:30"
 ---
 
-The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems.
+The once-obscure system has been instrumental in validating groundbreaking proofs.

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T19:23:50+05:30",
+  "generatedAt": "2026-12-08T19:36:48+05:30",
   "items": [
     {
       "guid": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
@@ -11,7 +11,7 @@
       "image": "",
       "source": "Simon Willison",
       "announce": "",
-      "score": 85,
+      "score": 80,
       "category": "Cyber Security"
     },
     {
@@ -24,7 +24,7 @@
       "image": "",
       "source": "Simon Willison",
       "announce": "",
-      "score": 82,
+      "score": 75,
       "category": "Cyber Security"
     },
     {
@@ -41,6 +41,19 @@
       "category": "AI Research"
     },
     {
+      "guid": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "authors": [],
+      "date": "2026-12-07T21:46:56+00:00",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui . The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect. Tags: projects , youtube , ai , generative-ai , llms , cohere , vibe-coding , claude-code , speech-to-text",
+      "image": "",
+      "source": "Simon Willison",
+      "announce": "",
+      "score": 35,
+      "category": "AI Research"
+    },
+    {
       "guid": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
       "title": "Lenny's Podcast: Coding is solved—now what do we do?",
       "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -54,19 +67,6 @@
       "category": "AI Research"
     },
     {
-      "guid": "https://simonwillison.net/2026/Dec/1/ty/",
-      "title": "ty 1.0",
-      "link": "https://simonwillison.net/2026/Dec/1/ty/",
-      "authors": [],
-      "date": "2026-12-01T21:53:09+00:00",
-      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
-      "image": "",
-      "source": "Simon Willison",
-      "announce": "",
-      "score": 25,
-      "category": "Other"
-    },
-    {
       "guid": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
       "title": "Quoting Josh Dunsterville",
       "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
@@ -76,8 +76,34 @@
       "image": "",
       "source": "Simon Willison",
       "announce": "",
-      "score": 25,
+      "score": 30,
       "category": "AI Research"
+    },
+    {
+      "guid": "https://simonwillison.net/2026/Dec/7/llm/",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "link": "https://simonwillison.net/2026/Dec/7/llm/",
+      "authors": [],
+      "date": "2026-12-07T23:57:32+00:00",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \\ --model Qwen4-35B-A3B \\ 'describe this photo' -a pelicans.jpg --responses The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes. Tags: youtube , ai , datasette , openai , generative-ai , llms , llm , datasette-agent",
+      "image": "",
+      "source": "Simon Willison",
+      "announce": "",
+      "score": 28,
+      "category": "AI Research"
+    },
+    {
+      "guid": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "authors": [],
+      "date": "2026-12-07T05:33:18+00:00",
+      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <input tye=\"file\"> without uploading to a server. \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top! Performative Marketing Copy , which Taylor describes as \"Every screen reads like an insecure startup landing page\". The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out. Via Hacker News Tags: ai , generative-ai , llms , claude",
+      "image": "",
+      "source": "Simon Willison",
+      "announce": "",
+      "score": 25,
+      "category": "Other"
     },
     {
       "guid": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
@@ -89,8 +115,21 @@
       "image": "",
       "source": "Simon Willison",
       "announce": "",
-      "score": 22,
+      "score": 25,
       "category": "AI Research"
+    },
+    {
+      "guid": "https://simonwillison.net/2026/Dec/1/ty/",
+      "title": "ty 1.0",
+      "link": "https://simonwillison.net/2026/Dec/1/ty/",
+      "authors": [],
+      "date": "2026-12-01T21:53:09+00:00",
+      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
+      "image": "",
+      "source": "Simon Willison",
+      "announce": "",
+      "score": 20,
+      "category": "Other"
     },
     {
       "guid": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
@@ -106,17 +145,43 @@
       "category": "Other"
     },
     {
-      "guid": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "title": "LLM UI Smells & How to Avoid Them",
-      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "guid": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "title": "datasette-llm 0.3a0",
+      "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
       "authors": [],
-      "date": "2026-12-07T05:33:18+00:00",
-      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <input tye=\"file\"> without uploading to a server. \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top! Performative Marketing Copy , which Taylor describes as \"Every screen reads like an insecure startup landing page\". The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out. Via Hacker News Tags: ai , generative-ai , llms , claude",
+      "date": "2026-12-07T07:03:41+00:00",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . It looks like this: Tags: llm , datasette",
+      "image": "",
+      "source": "Simon Willison",
+      "announce": "",
+      "score": 18,
+      "category": "AI Research"
+    },
+    {
+      "guid": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "authors": [],
+      "date": "2026-12-06T21:40:29+00:00",
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette , datasette-apps",
       "image": "",
       "source": "Simon Willison",
       "announce": "",
       "score": 15,
       "category": "Other"
+    },
+    {
+      "guid": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "title": "datasette-llm 0.2a0",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "authors": [],
+      "date": "2026-12-05T23:12:52+00:00",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms",
+      "image": "",
+      "source": "Simon Willison",
+      "announce": "",
+      "score": 15,
+      "category": "AI Research"
     },
     {
       "guid": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
@@ -132,58 +197,6 @@
       "category": "Science & Society"
     },
     {
-      "guid": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "title": "datasette-mcp 0.4",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "authors": [],
-      "date": "2026-11-27T00:26:17+00:00",
-      "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-      "image": "",
-      "source": "Simon Willison",
-      "announce": "",
-      "score": 15,
-      "category": "AI Research"
-    },
-    {
-      "guid": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "title": "Quoting Jack Despain Zhou",
-      "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "authors": [],
-      "date": "2026-11-26T15:09:31+00:00",
-      "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude . — Jack Despain Zhou , Spitting in the Face of Glaude Tags: ai-misuse , claude , generative-ai , ai , llms",
-      "image": "",
-      "source": "Simon Willison",
-      "announce": "",
-      "score": 15,
-      "category": "Science & Society"
-    },
-    {
-      "guid": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "title": "datasette-llm 0.2a0",
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "authors": [],
-      "date": "2026-12-05T23:12:52+00:00",
-      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms",
-      "image": "",
-      "source": "Simon Willison",
-      "announce": "",
-      "score": 12,
-      "category": "Other"
-    },
-    {
-      "guid": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-      "authors": [],
-      "date": "2026-12-06T21:40:29+00:00",
-      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette , datasette-apps",
-      "image": "",
-      "source": "Simon Willison",
-      "announce": "",
-      "score": 10,
-      "category": "Other"
-    },
-    {
       "guid": "https://simonwillison.net/2026/Dec/4/talk-python/",
       "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
       "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
@@ -193,7 +206,7 @@
       "image": "",
       "source": "Simon Willison",
       "announce": "",
-      "score": 10,
+      "score": 12,
       "category": "Other"
     },
     {
@@ -206,7 +219,7 @@
       "image": "",
       "source": "Simon Willison",
       "announce": "",
-      "score": 10,
+      "score": 12,
       "category": "Other"
     },
     {
@@ -216,6 +229,32 @@
       "authors": [],
       "date": "2026-12-04T18:48:52+00:00",
       "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
+      "image": "",
+      "source": "Simon Willison",
+      "announce": "",
+      "score": 12,
+      "category": "Other"
+    },
+    {
+      "guid": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "authors": [],
+      "date": "2026-12-03T23:59:21+00:00",
+      "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet exist, and the --root option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data. Tags: youtube , datasette",
+      "image": "",
+      "source": "Simon Willison",
+      "announce": "",
+      "score": 10,
+      "category": "Other"
+    },
+    {
+      "guid": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "title": "datasette-graphql 3.1a0",
+      "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "authors": [],
+      "date": "2026-12-03T19:04:57+00:00",
+      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one . I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone. Tags: datasette , graphql",
       "image": "",
       "source": "Simon Willison",
       "announce": "",
@@ -236,32 +275,6 @@
       "category": "Other"
     },
     {
-      "guid": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-      "authors": [],
-      "date": "2026-12-03T23:59:21+00:00",
-      "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet exist, and the --root option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data. Tags: youtube , datasette",
-      "image": "",
-      "source": "Simon Willison",
-      "announce": "",
-      "score": 8,
-      "category": "Other"
-    },
-    {
-      "guid": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-      "title": "datasette-graphql 3.1a0",
-      "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-      "authors": [],
-      "date": "2026-12-03T19:04:57+00:00",
-      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one . I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone. Tags: datasette , graphql",
-      "image": "",
-      "source": "Simon Willison",
-      "announce": "",
-      "score": 8,
-      "category": "Other"
-    },
-    {
       "guid": "https://simonwillison.net/2026/Dec/2/datasette/",
       "title": "datasette 1.0a47",
       "link": "https://simonwillison.net/2026/Dec/2/datasette/",
@@ -271,7 +284,7 @@
       "image": "",
       "source": "Simon Willison",
       "announce": "",
-      "score": 8,
+      "score": 10,
       "category": "Other"
     },
     {
@@ -284,7 +297,7 @@
       "image": "",
       "source": "Simon Willison",
       "announce": "",
-      "score": 8,
+      "score": 10,
       "category": "Other"
     },
     {
@@ -297,7 +310,7 @@
       "image": "",
       "source": "Simon Willison",
       "announce": "",
-      "score": 8,
+      "score": 10,
       "category": "Other"
     },
     {
@@ -310,16 +323,55 @@
       "image": "",
       "source": "Simon Willison",
       "announce": "",
+      "score": 10,
+      "category": "Other"
+    },
+    {
+      "guid": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "title": "Week Progress",
+      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "authors": [],
+      "date": "2026-11-30T19:57:27+00:00",
+      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+      "image": "",
+      "source": "Simon Willison",
+      "announce": "",
       "score": 8,
       "category": "Other"
     },
     {
-      "guid": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-      "link": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
+      "guid": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "title": "sqlite-utils 4.2.2",
+      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
       "authors": [],
-      "date": "2026-11-26T06:08:25+00:00",
-      "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attractive characteristics. Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the backup API or VACUUM INTO . In both cases you need enough disk space to create a duplicate copy of your database, so if you're on a small instance and you already use more than half of the available disk you are plain out of luck. sqlite3_rsync can copy a snapshot of your database over an SSH connection to another machine, without first needing to create a full local copy! It's also good for synchronizing an existing copy of a database without re-transmitting the entire thing over the network. It works in a similar way to regular rsync: The core idea behind the protocol is that the replica sends cryptographic hashes for pages or groups of pages over to the origin side. The origin sends back page content that differs, or requests finer-grain hashes if a multi-page hash does not match. If the origin and replica start out being vastly different, the total network bandwidth can exceed the size of the entire database, due to the overhead of exchanging hashes, but the excess bandwidth is not great - a few percent at most. Update : Hah! Turns out I wrote about this application of sqlite_rsync back in October 2024 when the tool was first released. Tags: backups , sqlite",
+      "date": "2026-11-29T22:28:22+00:00",
+      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+      "image": "",
+      "source": "Simon Willison",
+      "announce": "",
+      "score": 8,
+      "category": "Other"
+    },
+    {
+      "guid": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "title": "datasette-charts-pie 0.1a0",
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "authors": [],
+      "date": "2026-11-28T06:28:23+00:00",
+      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+      "image": "",
+      "source": "Simon Willison",
+      "announce": "",
+      "score": 8,
+      "category": "Other"
+    },
+    {
+      "guid": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "title": "datasette-charts 0.5a0",
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "authors": [],
+      "date": "2026-11-28T02:50:55+00:00",
+      "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem. Tags: datasette-charts , datasette , visualization",
       "image": "",
       "source": "Simon Willison",
       "announce": "",
@@ -336,59 +388,7 @@
       "image": "",
       "source": "Simon Willison",
       "announce": "",
-      "score": 6,
-      "category": "Other"
-    },
-    {
-      "guid": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "title": "Week Progress",
-      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "authors": [],
-      "date": "2026-11-30T19:57:27+00:00",
-      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
-      "image": "",
-      "source": "Simon Willison",
-      "announce": "",
-      "score": 5,
-      "category": "Other"
-    },
-    {
-      "guid": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "title": "sqlite-utils 4.2.2",
-      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "authors": [],
-      "date": "2026-11-29T22:28:22+00:00",
-      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
-      "image": "",
-      "source": "Simon Willison",
-      "announce": "",
-      "score": 5,
-      "category": "Other"
-    },
-    {
-      "guid": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-      "title": "datasette-charts-pie 0.1a0",
-      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-      "authors": [],
-      "date": "2026-11-28T06:28:23+00:00",
-      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
-      "image": "",
-      "source": "Simon Willison",
-      "announce": "",
-      "score": 5,
-      "category": "Other"
-    },
-    {
-      "guid": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-      "title": "datasette-charts 0.5a0",
-      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-      "authors": [],
-      "date": "2026-11-28T02:50:55+00:00",
-      "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem. Tags: datasette-charts , datasette , visualization",
-      "image": "",
-      "source": "Simon Willison",
-      "announce": "",
-      "score": 5,
+      "score": 8,
       "category": "Other"
     }
   ]

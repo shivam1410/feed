@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Wed, 02 Dec 2026 11:52:12 +0530"
-score: 70
+score: 76
 guid: "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
 image: ""
-generated: "2026-12-07T19:23:50+05:30"
+generated: "2026-12-08T19:36:48+05:30"
 ---
 
-Microsoft has detailed a fast intrusion at an unnamed internet service provider. The attacker used CyberStrikeAI, an AI-native security testing platform. Within 13 minutes, PHP shells were placed on three peer servers. The operator kept adjusting credentials, tools, and routes. Microsoft says the techniques were largely familiar, but the speed stood out. It matters because AI tools are now part of real intrusions.
+Microsoft has detailed a fast intrusion at an unnamed internet service provider. The operation involved CyberStrikeAI, an AI-native security testing platform. Microsoft says the techniques were largely familiar. Still, the attacker placed PHP shells on three peer servers within 13 minutes. They kept adjusting credentials, tools, and routes. The write-up is cut off before the full story.

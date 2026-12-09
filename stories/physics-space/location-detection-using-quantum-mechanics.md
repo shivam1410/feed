@@ -5,10 +5,10 @@ source: "Schneier on Security"
 url: "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html"
 authors: ["Bruce Schneier"]
 date: "2026-12-02T12:05:09Z"
-score: 30
+score: 35
 guid: "https://www.schneier.com/?p=73047"
 image: ""
-generated: "2026-12-07T19:23:50+05:30"
+generated: "2026-12-10T02:02:35+05:30"
 ---
 
-A new quantum protocol can check whether someone is where they claim to be. Imagine a call from your bank. Two trusted verifiers each send random bits and a photon to the claimed location. Their two photons become entangled, and the correlations can only be fully recovered by measuring both. The post calls it totally impractical, but interesting.
+This is a clever but impractical quantum idea for checking where someone really is. Two checkers send random bits and a special paired photon to the spot a caller claims to be. The photons' links can only be fully recovered by measuring both particles. The example is a call from a supposed bank, where you want to rule out a phishing scam. The article itself calls it totally impractical, but interesting. It is a neat idea, even if it is not ready for real use.

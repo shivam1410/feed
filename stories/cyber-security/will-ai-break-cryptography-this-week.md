@@ -5,10 +5,10 @@ source: "Schneier on Security"
 url: "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"
 authors: ["Bruce Schneier"]
 date: "2026-12-08T02:44:33Z"
-score: 68
+score: 80
 guid: "https://www.schneier.com/?p=73069"
 image: ""
-generated: "2026-12-08T19:36:48+05:30"
+generated: "2026-12-10T02:02:35+05:30"
 ---
 
-Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography. I have no inside knowledge—annoyingly!—but here are my thoughts: One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational traffic. Cryptographers are very conservative algorithm designers. We assume cryptanalytic breakthroughs when we design algorithms...
+Rumors say a frontier AI model may have made a cryptanalytic breakthrough, which means breaking codes. A newly formed group, the Cryptography Incident Review Group, will review any such results from AI systems. The author has no inside knowledge. The expected results seem tied to public-key cryptography more than symmetric cryptography. A publishable result is very different from one that breaks live traffic. Cryptographers design assuming breakthroughs will come, so real-world impact is the question that matters.

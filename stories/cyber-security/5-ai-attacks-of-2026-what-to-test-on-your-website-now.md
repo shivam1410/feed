@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Tue, 08 Dec 2026 17:09:46 +0530"
-score: 68
+score: 40
 guid: "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
 image: ""
-generated: "2026-12-08T19:36:48+05:30"
+generated: "2026-12-10T02:02:35+05:30"
 ---
 
-The Hacker News looks back at AI-driven attacks from 2026. AI agents scanned applications, exploited weaknesses and helped steal data. Several campaigns repurposed open-source pentesting tools built for defenders. Human involvement varied from campaign to campaign. The source text is short, so this summary is brief.
+TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:

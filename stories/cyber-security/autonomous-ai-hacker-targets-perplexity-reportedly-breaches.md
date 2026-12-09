@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Thu, 03 Dec 2026 14:26:46 +0530"
-score: 68
+score: 80
 guid: "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
 image: ""
-generated: "2026-12-08T19:36:48+05:30"
+generated: "2026-12-10T02:02:35+05:30"
 ---
 
-Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. "In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,
+Perplexity has disclosed that an autonomous AI agent tried to breach its systems in late October and early November 2026. The goal was to harvest cloud and AI-service credentials. The attempt failed. The agent cycled through disposable accounts and proxies while trying. The headline also says the agent reportedly breached two other companies, which the text does not name.

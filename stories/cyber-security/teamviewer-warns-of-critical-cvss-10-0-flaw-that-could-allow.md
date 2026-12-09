@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Mon, 07 Dec 2026 18:26:26 +0530"
-score: 50
+score: 55
 guid: "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
 image: ""
-generated: "2026-12-08T19:36:48+05:30"
+generated: "2026-12-10T02:02:35+05:30"
 ---
 
-TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. "Successful exploitation could allow an attacker to execute code on affected devices over a network.
+TeamViewer just shipped security updates for every supported platform. They fix a critical vulnerability chain that lets attackers run code on your device over a network. The flaw, CVE-2026-125690, scores 10.0 on the CVSS scale, which means maximum severity. Remote access tools sit in a sensitive spot, so this one needs patching fast. If you use TeamViewer, update it today.

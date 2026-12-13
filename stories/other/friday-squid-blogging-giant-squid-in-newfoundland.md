@@ -8,7 +8,7 @@ date: "2026-12-04T22:03:25Z"
 score: 5
 guid: "https://www.schneier.com/?p=72977"
 image: ""
-generated: "2026-12-10T02:02:35+05:30"
+generated: "2026-12-12T22:39:48+05:30"
 ---
 
-The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.
+This is the weekly Friday squid post, this time about giant squid in Newfoundland. The excerpt says the two have an interesting history but gives no details. It is an open discussion thread, not new research.

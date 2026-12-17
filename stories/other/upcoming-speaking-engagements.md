@@ -2,13 +2,13 @@
 title: "Upcoming Speaking Engagements"
 category: "Other"
 source: "Schneier on Security"
-url: "https://www.schneier.com/blog/archives/2026/11/upcoming-speaking-engagements-62.html"
-authors: ["Bruce Schneier"]
-date: "2026-11-14T17:02:46Z"
+url: "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html"
+authors: ["B. Schneier"]
+date: "2026-12-14T17:10:06Z"
 score: 5
-guid: "https://www.schneier.com/?p=72935"
+guid: "https://www.schneier.com/?p=73128"
 image: ""
-generated: "2026-11-27T19:03:37+05:30"
+generated: "2026-12-17T20:32:16+05:30"
 ---
 
-This is a current list of where and when I am scheduled to speak: I’m speaking at the Catalyst Summit in Brampton, Ontario, Canada, on Wednesday, November 18, 2026. I’m speaking at QT Qonference 2026 in Toronto, Ontario, Canada, on Thursday, November 19, 2026. The list is maintained on this page .
+This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page .

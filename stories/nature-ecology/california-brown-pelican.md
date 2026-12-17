@@ -2,13 +2,13 @@
 title: "California Brown Pelican"
 category: "Nature & Ecology"
 source: "Simon Willison"
-url: "https://simonwillison.net/2026/Sep/12/sighting-399708714/"
+url: "https://simonwillison.net/2026/Dec/16/sighting-420517649/"
 authors: []
-date: "2026-09-12T21:16:09+00:00"
-score: 20
-guid: "https://simonwillison.net/2026/Sep/12/sighting-399708714/"
+date: "2026-12-16T16:35:00+00:00"
+score: 35
+guid: "https://simonwillison.net/2026/Dec/16/sighting-420517649/"
 image: ""
-generated: "2026-09-22T19:08:22+05:30"
+generated: "2026-12-17T20:32:16+05:30"
 ---
 
-A photograph of a California brown pelican at Pacifica Pier, San Mateo County. The pier closed in June due to concrete walkway cracks making it unsafe for public access. The closed facility has since become entirely inhabited and dominated by pelican populations, transforming a human recreational space into wild bird habitat.
+This California brown pelican, photographed in Pillar Point Harbor, is a sign of trouble. Poor ocean conditions mean food is scarce. These birds should have returned to the south of their range for breeding season by now. International Bird Rescue has many pelican patients and is asking for donations. It matters because it is another sign of a hard year for seabirds.

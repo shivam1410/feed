@@ -1,0 +1,14 @@
+---
+title: "Length-Sensitive Sample Compression for Finite VC Classes"
+category: "AI Research"
+source: "arXiv (cs.LG)"
+url: "https://arxiv.org/abs/2612.25653"
+authors: ["Jianghong Zhou, Hao Rong, Chen Lin"]
+date: "Thu, 17 Dec 2026 00:00:00 -0500"
+score: 12
+guid: "oai:arXiv.org:2612.25653v1"
+image: ""
+generated: "2026-12-17T20:32:16+05:30"
+---
+
+Let $\mathcal H$ be a binary class of VC dimension $d\ge 1$ on a domain of $n$ points. We construct one deterministic sample compression scheme that works for all sample lengths. It sends an unordered subset of the labeled sample with no side information. The reconstructor may predict outside the class. The worst-case size is $O(d\ln(2+\ln(n/d)))$. This bound is subquadratic in $d$ when $\ln\ln(en/d)=o(d)$. For a realizable sample of $m\ge 1$ distinct points, the size is at most $O(\min\{m, d[1+\ln(\ln(en/d)/(1+\max\{0,\ln(m/d)\}))]\})$. In particular, the size is $O_\gamma(d)$ when $m\ge d(n/d)^\gamma$ for fixed $0<\gamma\le 1$. The decoder needs no knowledge of $m$. The proof first counts successful keys of a fixed length using a minimax argument and then chooses a single decoding table for all lengths. We also show how to combine the finite-domain scheme with a second scheme using $k$ labeled points and $b$ auxiliary bits. Adapting Mergen's run pairing and Hall matching, we retain the first scheme's sample-by-sample size guarantee while imposing a cap of $9k+3b+3$ points with no auxiliary bits. We combine this construction with Li's theorem in Lean 4 to impose a simultaneous $O(d^2)$ cap. For $N$ hypotheses on an arbitrary domain we obtain $O(d[1+\max\{0,\ln(\ln(2N)/d)\}])$. A more general bound depends on the prior mass of the consistent hypotheses and the number of sample columns separated under that prior. The linear sample compression conjecture remains open.

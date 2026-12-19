@@ -1,0 +1,14 @@
+---
+title: "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical"
+category: "Other"
+source: "The Hacker News"
+url: "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+authors: ["info@thehackernews.com (The Hacker News)"]
+date: "Thu, 17 Dec 2026 19:54:20 +0530"
+score: ""
+guid: "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+image: ""
+generated: "2026-12-19T08:48:32+05:30"
+---
+
+A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are

@@ -5,10 +5,10 @@ source: "Simon Willison"
 url: "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
 authors: []
 date: "2026-12-15T22:27:05+00:00"
-score: 15
+score: 8
 guid: "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
 image: ""
-generated: "2026-12-19T08:48:32+05:30"
+generated: "2026-12-22T15:39:23+05:30"
 ---
 
 Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette

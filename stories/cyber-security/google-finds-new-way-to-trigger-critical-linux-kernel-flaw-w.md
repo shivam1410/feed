@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Sat, 19 Dec 2026 12:53:54 +0530"
-score: 62
+score: 35
 guid: "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
 image: ""
-generated: "2026-12-22T15:39:23+05:30"
+generated: "2026-12-23T19:04:38+05:30"
 ---
 
-Google Project Zero researcher Jann Horn triggered a critical Linux kernel TCP flaw over one ordinary TCP connection. The lab test shows that turning off Multipath TCP does not protect a server. A kernel fix has been available since October. Horn ran the test on a modified kernel, so unpatched servers remain at risk.
+A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the

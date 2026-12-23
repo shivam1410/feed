@@ -5,10 +5,10 @@ source: "Latent Space"
 url: "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
 authors: ["swyx .ai"]
 date: "Tue, 15 Dec 2026 07:03:53 GMT"
-score: 70
+score: 85
 guid: "urn:latent-space:post:post_0e995492-33e0-404a-86df-4f14a17de875"
 image: ""
-generated: "2026-12-22T15:39:23+05:30"
+generated: "2026-12-23T19:04:38+05:30"
 ---
 
-OpenAI launched Skydive on December 14, a ChatGPT and Codex mode that operates your Mac in real time while you talk or type. Instead of sending screenshots and waiting, the model watches a live video stream of your desktop, and your voice goes straight in as audio. OpenAI says the time to see a change and click fell 17x on Default and 26x on Fastest. On the OSWorld 2.1 benchmark, the same model went from about 11 minutes per task to about 2, at similar accuracy. The app itself still takes time to respond.
+OpenAI launched Skydive on the Mac, a ChatGPT and Codex mode that operates your computer in real time while you talk or type. The old loop took a screenshot, sent it off and waited. Now the desktop streams in as live video and your voice goes in as audio. OpenAI measured response time, which was 17x faster on Default and 26x on Fastest. On OSWorld 2.1, the same model went from about 11 minutes per task to about 2 at similar accuracy.

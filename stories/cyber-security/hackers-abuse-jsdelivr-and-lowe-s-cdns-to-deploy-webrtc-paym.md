@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Thu, 17 Dec 2026 18:27:41 +0530"
-score: 30
+score: 20
 guid: "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
 image: ""
-generated: "2026-12-22T15:39:23+05:30"
+generated: "2026-12-23T19:04:38+05:30"
 ---
 
 Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). "It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap," Reflectiz security researcher Or Sahar said. "The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.

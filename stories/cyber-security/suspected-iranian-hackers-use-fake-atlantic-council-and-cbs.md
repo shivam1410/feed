@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Fri, 18 Dec 2026 17:07:38 +0530"
-score: 35
+score: 25
 guid: "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
 image: ""
-generated: "2026-12-22T15:39:23+05:30"
+generated: "2026-12-23T19:04:38+05:30"
 ---
 
 A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. "The July and December infrastructure point to the

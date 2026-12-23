@@ -5,10 +5,10 @@ source: "Latent Space"
 url: "https://latent.space/p/ainews-claude-conjectures/"
 authors: ["swyx .ai"]
 date: "Fri, 18 Dec 2026 03:39:31 GMT"
-score: 75
+score: 80
 guid: "urn:latent-space:post:post_2faf7659-228a-488b-8f53-918e14ce0c76"
 image: ""
-generated: "2026-12-22T15:39:23+05:30"
+generated: "2026-12-23T19:04:38+05:30"
 ---
 
-Anthropic announced Claude Conjectures, a bid to generate biology research ideas. Over an 11-week campaign on public genomic and protein data, Claude agents produced 2.3 million estimated leads. Scientists narrowed them to 270 curated conjectures, about 0.012% of the original leads. Anthropic reports experimental evidence for four early examples, but the overall success rate is still unknown. The genetic-code section alone holds 44 conjectures, including a marine protist pair that may encode 85% of mitochondrial prolines with four-base codons. The headline also mentions up to $100M to test hypotheses.
+Anthropic says Claude agents generated 2.3 million estimated research leads in an 11-week biology campaign. The team manually curated 270 conjectures for a study, about 0.012% of the original leads. Scientists reviewed 690 highly ranked leads, and 17 scientists took part in that review. Anthropic reports experimental evidence for four early examples. The overall experimental success rate is still unknown. The genetic codes section holds 44 conjectures. One example says a pair of marine protists may encode 85% of mitochondrial prolines with four-base codons.

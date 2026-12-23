@@ -8,7 +8,7 @@ date: "Sat, 19 Dec 2026 06:17:33 GMT"
 score: 80
 guid: "urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9"
 image: ""
-generated: "2026-12-22T15:39:23+05:30"
+generated: "2026-12-23T19:04:38+05:30"
 ---
 
-Several labs just shipped live talking AI that can listen and speak at the same time. Google's Gemini 4 Live reported 0.39 seconds to first audio, more than three times faster than 3.8 Live. Its Duplex model debuted at the top of a speech-to-speech benchmark, scoring 90.9. OpenAI's GPT-Live-1.2 adds video, and its front end can hand requests to a separate reasoning model. Thinking Machines' Inkling can chat while coordinating background tool calls. Faster replies make voice assistants feel more like a real conversation.
+December brought several live, talk-and-listen AI models at once. OpenAI's GPT-Live-1.2 extends full-duplex audio to video, and it hands backend work to a separate reasoning model. Google's Gemini Live Duplex 1 debuted at number one on the Artificial Analysis Speech-to-Speech Index, scoring 90.9. Google reported 0.39 seconds to first audio for Gemini 4 Live, over 3x faster than 3.8 Live. Thinking Machines' Inkling Interaction can converse while coordinating tool calls, and it has a free US playground preview.

@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Tue, 22 Dec 2026 00:03:29 +0530"
-score: 35
+score: 55
 guid: "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
 image: ""
-generated: "2026-12-23T19:04:38+05:30"
+generated: "2026-12-24T19:04:26+05:30"
 ---
 
 A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at

@@ -5,10 +5,10 @@ source: "Nature"
 url: "https://www.nature.com/articles/d41586-026-04135-3"
 authors: ["Jiayou Shi"]
 date: "2026-12-21"
-score: 50
+score: 55
 guid: "10.1038/d41586-026-04135-3"
 image: ""
-generated: "2026-12-23T19:04:38+05:30"
+generated: "2026-12-24T19:04:26+05:30"
 ---
 
-Deaths of children in gene-editing trials have exposed weak ethics oversight in China. The article argues that people who join trials of cell and gene therapies, especially children, need better protection. It matters because it shows how trial oversight can fail the people it is meant to protect.
+Deaths of children in gene-editing trials have exposed gaps in China's ethics oversight. The article argues that people in cell and gene therapy trials, especially children, need better protection. The text doesn't name specific cases or reforms.

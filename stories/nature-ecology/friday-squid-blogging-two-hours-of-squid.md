@@ -5,10 +5,10 @@ source: "Schneier on Security"
 url: "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html"
 authors: ["Bruce Schneier"]
 date: "2026-12-18T22:04:32Z"
-score: 10
+score: 20
 guid: "https://www.schneier.com/?p=72984"
 image: ""
-generated: "2026-12-23T19:04:38+05:30"
+generated: "2026-12-24T19:04:26+05:30"
 ---
 
-The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.
+The Monterey Bay Aquarium has posted a two-hour video of its squid tank, good for background viewing. One viewer's comment flags a moment at 42:59, a slight traffic accident that ends in an ink explosion and zoomies. It's a light post with the usual invitation to discuss security news.

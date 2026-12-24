@@ -1,0 +1,14 @@
+---
+title: "LCRNet: Localized Covariance Representation Learning for EEG Decoding"
+category: "Neuroscience & Mind"
+source: "arXiv (cs.LG)"
+url: "https://arxiv.org/abs/2612.38277"
+authors: ["Dan Yuan, Haozhe Zhu, Yinjie Xie, Yue Wen, Shin'ichi Konomi"]
+date: "Thu, 24 Dec 2026 00:00:00 -0500"
+score: 30
+guid: "oai:arXiv.org:2612.38277v1"
+image: ""
+generated: "2026-12-24T19:04:26+05:30"
+---
+
+Electroencephalography (EEG) decoding remains challenging due to temporal variability and heterogeneous spatial dependencies. Covariance-based methods model EEG signals as symmetric positive definite(SPD) matrices, enabling the exploitation of second-order statistical information. However, existing SPD-based methods often fail to fully exploit localized covariance information, limiting the modeling of fine-grained temporal variations and complex intra-class distributions. To address this issue, we propose LCRNet, a localized covariance representation learning framework for EEG decoding. LCRNet partitions temporal features into overlapping segments and constructs localized SPD representations using trace-normalized learnable shrinkage covariance estimation. The local representations are then mapped into the Log-Euclidean space, where class-wise prototype learning and reliability-aware aggregation jointly perform geometry-aware classification. Experiments on two public motor imagery (MI) datasets show that LCRNet consistently outperforms representative state-of-the-art methods. The same framework also achieves competitive performance on a steady-state visual evoked potential (SSVEP) dataset, demonstrating its applicability across different EEG decoding paradigms.

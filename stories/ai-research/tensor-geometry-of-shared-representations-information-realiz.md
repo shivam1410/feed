@@ -1,0 +1,14 @@
+---
+title: "Tensor Geometry of Shared Representations: Information, Realizability, and Learning"
+category: "AI Research"
+source: "arXiv (cs.LG)"
+url: "https://arxiv.org/abs/2612.37997"
+authors: ["Zhongpai Gao"]
+date: "Thu, 24 Dec 2026 00:00:00 -0500"
+score: 30
+guid: "oai:arXiv.org:2612.37997v1"
+image: ""
+generated: "2026-12-24T19:04:26+05:30"
+---
+
+How much accuracy do tasks lose when they must use the same representation? We measure this cost by comparing the best joint prediction with what each task can achieve on its own. Consider two lists of $d$ independent standard normal variables. One task asks for the table of all products between the lists and the other for its transpose. Either task alone needs one factor per row and one per column. Together they must agree on how to arrange the cells, but each fits its own coefficients. We allow each task to add up to $d^{\alpha+o(1)}$ weighted output patterns and $d^{\omega+o(1)}$ tables of row and column products. If $(\max\{\alpha-1,0\})^2+\omega^2<1$, the smallest average squared error approaches half the error of predicting zero. Solving one task and ignoring the other already achieves this limit. On or above the boundary, exact prediction is possible within these exponents. Both results hold for real coefficients and for integer coefficients with modular corrections. We derive error bounds under limits on observations, memory and training. A separate example shows how a finite test for Gaussian features can miss a cost of sharing. Finally, for systems of linear equations, we give sharp bounds on how far the joint error can vary when smaller experiments agree and how much a decision based on those experiments can cost.

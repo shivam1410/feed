@@ -8,7 +8,7 @@ date: "2026-12-14T17:10:06Z"
 score: 5
 guid: "https://www.schneier.com/?p=73128"
 image: ""
-generated: "2026-12-23T19:04:38+05:30"
+generated: "2026-12-24T19:04:26+05:30"
 ---
 
 This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page .

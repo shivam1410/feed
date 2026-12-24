@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Wed, 23 Dec 2026 15:30:46 +0530"
-score: 40
+score: 55
 guid: "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
 image: ""
-generated: "2026-12-23T19:04:38+05:30"
+generated: "2026-12-24T19:04:26+05:30"
 ---
 
 The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a

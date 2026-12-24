@@ -1,0 +1,14 @@
+---
+title: "TASK: Scalable Task-Aware Training Set Selection with Kernels"
+category: "AI Research"
+source: "arXiv (cs.LG)"
+url: "https://arxiv.org/abs/2612.38090"
+authors: ["Youhui Ye, Liang Shi, Lanxin Xiang, Xueying Liu, Feng Guo"]
+date: "Thu, 24 Dec 2026 00:00:00 -0500"
+score: 30
+guid: "oai:arXiv.org:2612.38090v1"
+image: ""
+generated: "2026-12-24T19:04:26+05:30"
+---
+
+Large-scale datasets often contain many redundant or noisy samples, making training data selection important. We propose Task-aware Selection with Kernels (TASK), a scalable framework that selects training cases using kernel similarities. TASK learns selection weights through a kernel-based objective that balances sample representativeness and diversity across the candidate pool. To improve scalability, TASK builds a low-rank kernel approximation from a small set of landmark cases, yielding linear time complexity under a fixed landmark budget. The learned weights guide stochastic sampling of a training subset. Experiments across diverse downstream tasks and data modalities show that TASK consistently ranks in the top two on most metrics at various budgets, improves coverage of rare and underrepresented classes, and scales to candidate pools of more than $10^{8}$ samples while reducing selection time by orders of magnitude. The TASK Python package and source code will be publicly released.

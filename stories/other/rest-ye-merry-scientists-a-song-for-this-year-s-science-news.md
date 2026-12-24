@@ -8,7 +8,7 @@ date: "2026-12-21"
 score: 10
 guid: "10.1038/d41586-026-04166-w"
 image: ""
-generated: "2026-12-23T19:04:38+05:30"
+generated: "2026-12-24T19:04:26+05:30"
 ---
 
 A scientific year in review, carol-style.

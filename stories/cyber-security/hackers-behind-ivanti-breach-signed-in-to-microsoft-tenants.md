@@ -5,10 +5,10 @@ source: "The Hacker News"
 url: "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
 authors: ["info@thehackernews.com (The Hacker News)"]
 date: "Wed, 23 Dec 2026 13:36:55 +0530"
-score: 50
+score: 75
 guid: "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
 image: ""
-generated: "2026-12-23T19:04:38+05:30"
+generated: "2026-12-24T19:04:26+05:30"
 ---
 
-Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that
+Attackers who got into customers' Microsoft environments used credentials stolen from Ivanti's cloud service desk. They then created their own client secrets for other applications and signed in with them. Microsoft matched key IDs from later successful sign-ins to those secrets. That means replacing the stolen credentials alone can leave attackers a way back in.

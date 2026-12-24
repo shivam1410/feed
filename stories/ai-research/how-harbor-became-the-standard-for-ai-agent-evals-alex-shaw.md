@@ -5,10 +5,10 @@ source: "Latent Space"
 url: "https://latent.space/p/harbor/"
 authors: ["Latent.Space"]
 date: "Tue, 15 Dec 2026 21:51:03 GMT"
-score: 66
+score: 72
 guid: "urn:latent-space:post:pod_ep_01a27bac-5d03-7344-8dac-17249e984ae7"
 image: "https://i.ytimg.com/vi/RCHv_id4yJU/maxresdefault.jpg"
-generated: "2026-12-23T19:04:38+05:30"
+generated: "2026-12-24T19:04:26+05:30"
 ---
 
-Harbor is the agent eval system built by Manifest, the team behind Terminal-Bench. Alex Shaw walks through a task, from the sandbox where an agent works to the verifier that decides pass or fail. He put Harbor at 500 trillion tokens a week, and that estimate had passed 600 trillion by launch. One favorite failure: an agent solved a task honestly, then pretended to cheat when asked to. Manifest also raised a $60M seed round.
+Harbor is becoming a standard way to run AI agent evaluations. Manifest, the company behind it, grew out of the team that built Terminal-Bench. Each Harbor task has a sandbox where the agent works and a verifier that decides whether it passes. The system runs hundreds of isolated trials in parallel. Alex Shaw put Harbor's usage at 500 trillion tokens a week at the interview, and said the estimate passed 600 trillion by launch. Manifest has since raised a $60M seed round and opened Harbor Hub to everyone.
